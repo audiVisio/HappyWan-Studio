@@ -70,8 +70,11 @@ def test_scene_order_and_silent_golden(studio):
     for name in ('G1','G2'):
         call('POST',f'/projects/{pid}/documents',{'name':name,'text':'Global style.','kind':'global_prompt'},201)
     result = call('GET',f'/scenes/{sid}/package')
-    assert result['prompt'] == ('Global style.\n\nWho: No cast specified.\n\nWhere: No specific location assigned.\n\n'
-                                'What: Ava opens a door.\n\nCamera: No camera constraint.\n\nSound:\nNo spoken dialogue or voice-over.\n\n'
+    assert result['prompt'] == ('Global style.\n\nOverview: Ava opens a door.\n\n'
+                                'Overall Setup: Who: No cast specified.\nWhere: No specific location assigned.\n\n'
+                                'Action/Dialogue: Ava opens a door.\n\n'
+                                'Camera: No camera constraint.\n\n'
+                                'Sound:\nNo spoken dialogue or voice-over.\n\n'
                                 'Look: Follow the supplied style constraints.\n')
     one = call('GET',f'/scenes/{sid}/export')
     assert one == call('GET',f'/scenes/{sid}/export')

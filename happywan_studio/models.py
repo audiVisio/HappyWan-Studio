@@ -11,9 +11,24 @@ class Input(BaseModel):
 
 class Project(Input):
     name: Name
+    # Globale Projektanweisungen (unveränderlicher Kern)
+    global_prompt: str = ''           # StoneAige-Global-Prompt-v2.2.txt
+    style_bible: str = ''             # StoneAige-Style-Bible.txt
+    production_guide: str = ''        # StoneAige-Production-Guide.txt
+
+    # Szenen-Prompt-Vorlagen (individuell pro Projekt als Standard)
+    scene_overview: str = ''          # Overview: Zusammenfassung der Szene
+    scene_setup: str = ''             # Overall Setup: Wer/Wo/Wann/Ton
+    scene_action: str = ''            # Action/Dialogue: Handlung + Dialoge + Pointe
+
+    # Automatische Einbindung globaler Dokumente
+    include_global_prompt: bool = True      # Global Prompt automatisch in alle Szenen?
+    include_style_bible: bool = True        # Style Bible Regeln einbeziehen?
+
+    # Legacy-Felder für Abwärtskompatibilität
     instructions: str = ''
-    language: str = 'English'
     style: str = ''
+    language: str = 'English'
     strict: bool = False
     models: dict[str, str] = Field(default_factory=dict)
     approval_points: list[Literal['script', 'dialogue', 'package']] = Field(default_factory=list)

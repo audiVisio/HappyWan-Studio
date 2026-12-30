@@ -133,7 +133,25 @@ def build(db, store, scene, production, project, mode):
         gates.append('Paket-/Technikfreigabe fehlt')
 
     globals_ = list(dict.fromkeys(d['text'] for d in children(db, 'document', pid) if d['kind'] == 'global_prompt' and d['active'] and d['text'].strip()))
-    fields = [scene[k] for k in ('action', 'camera', 'movement', 'direction', 'sound')] + [project['style']]
+
+    # Projekt-spezifische Prompt-Bestandteile
+    global_prompt_text = project.get('global_prompt', '').strip()
+    style_bible_text = project.get('style_bible', '').strip()
+    scene_overview = project.get('scene_overview', '').strip()
+    scene_setup = project.get('scene_setup', '').strip()
+    scene_action_template = project.get('scene_action', '').strip()
+
+    # Automatische Einbindung prüfen
+    if project.get('include_global_prompt', True) and global_prompt_text:
+        globals_ = [global_prompt_text] + globals_
+    elif not globals_ and project.get('include_global_prompt', True):
+        gates.append('Aktiver Global Prompt fehlt')
+
+    if project.get('include_style_bible', True) and style_bible_text:
+        globals_ = globals_ + [style_bible_text]
+
+    fields = [scene_overview, scene_setup, scene_action_template, scene['action']]
+    fields.extend(scene[k] for k in ('camera', 'movement', 'direction', 'sound'))
     if location:
         fields.extend([location['name'], location['description']])
     fields.extend(a['name'] + ' ' + a['description'] for a in used_assets.values())
@@ -149,11 +167,24 @@ def build(db, store, scene, production, project, mode):
     if scene['mode'] == 'silent':
         sound.append('No spoken dialogue or voice-over.')
     sound += [f"{cast[line['speaker_id']]['name']}: {line['text']}" for line in lines]
-    sections = [*globals_, '\n'.join(mapping),
-                'Who: ' + ('; '.join(a['name'] + (': ' + a['description'] if a['description'] else '') for a in cast.values()) or 'No cast specified.'),
-                'Where: ' + ((location['name'] + (': ' + location['description'] if location['description'] else '')) if location else 'No specific location assigned.'),
-                'What: ' + scene['action'], 'Camera: ' + ('; '.join(filter(None, (scene['camera'], scene['movement']))) or 'No camera constraint.'),
-                'Sound:\n' + '\n'.join(sound), 'Look: ' + (project['style'] or 'Follow the supplied style constraints.'), scene['direction']]
+
+    # Prompt-Abschnitte strukturiert zusammenstellen
+    overview_section = scene_overview or scene['action']
+    setup_section = scene_setup or (
+        f"Who: {'; '.join(a['name'] + (': ' + a['description'] if a['description'] else '') for a in cast.values()) or 'No cast specified.'}\n"
+        f"Where: {((location['name'] + (': ' + location['description'] if location['description'] else '')) if location else 'No specific location assigned.')}"
+    )
+    action_section = scene_action_template + ('\n\n' + scene['action'] if scene_action_template and scene['action'] else scene['action'])
+
+    sections = [*globals_,
+                '\n'.join(mapping),
+                'Overview: ' + overview_section,
+                'Overall Setup: ' + setup_section,
+                'Action/Dialogue: ' + action_section,
+                'Camera: ' + ('; '.join(filter(None, (scene['camera'], scene['movement']))) or 'No camera constraint.'),
+                'Sound:\n' + '\n'.join(sound),
+                'Look: ' + (project['style'] or 'Follow the supplied style constraints.'),
+                scene['direction']]
     prompt = '\n\n'.join(filter(None, sections)) + '\n'
     if len(prompt) > 25000:
         errors.append('Prompt länger als 25.000 Zeichen')

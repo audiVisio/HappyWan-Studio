@@ -76,14 +76,56 @@ async function projects() {
 function projectForm(parent, data) {
   const {f,end} = form(parent, async () => {
     await api(data.id ? `/projects/${data.id}` : '/projects', data.id ? 'PUT' : 'POST', {
-      name: name.value, instructions: instructions.value, language: language.value, style: style.value, strict: strict.checked,
-      models: data.models || {}, approval_points: points.filter(([,el]) => el.checked).map(([v]) => v)
+      name: name.value,
+      global_prompt: globalPrompt.value,
+      style_bible: styleBible.value,
+      production_guide: productionGuide.value,
+      scene_overview: sceneOverview.value,
+      scene_setup: sceneSetup.value,
+      scene_action: sceneAction.value,
+      include_global_prompt: includeGlobalPrompt.checked,
+      include_style_bible: includeStyleBible.checked,
+      instructions: instructions.value,
+      style: style.value,
+      language: language.value,
+      strict: strict.checked,
+      models: data.models || {},
+      approval_points: points.filter(([,el]) => el.checked).map(([v]) => v)
     }); await projects();
   });
+
+  // Projektname
   const name = field(f,'Projektname',data.name); name.required = true;
-  const instructions = field(f,'Projektanweisungen',data.instructions,'textarea');
+
+  // Globale Projektanweisungen (unveränderlich)
+  const globalPromptSection = details(f, '📋 Globaler Prompt (unveränderlich)');
+  globalPromptSection.open = true;
+  const globalPrompt = field(globalPromptSection, 'StoneAige-Global-Prompt-v2.2.txt', data.global_prompt || '', 'textarea');
+  const includeGlobalPrompt = field(globalPromptSection, 'Automatisch in alle Szenen-Prompts aufnehmen', data.include_global_prompt ?? true, 'checkbox');
+
+  const styleBibleSection = details(f, '🎨 Stil-Bible (visuelle Regeln)');
+  styleBibleSection.open = true;
+  const styleBible = field(styleBibleSection, 'StoneAige-Style-Bible.txt', data.style_bible || '', 'textarea');
+  const includeStyleBible = field(styleBibleSection, 'Stilregeln in Szenen-Prompts einbeziehen', data.include_style_bible ?? true, 'checkbox');
+
+  const productionGuideSection = details(f, '⚙️ Production Guide (Workflow)');
+  productionGuideSection.open = true;
+  const productionGuide = field(productionGuideSection, 'StoneAige-Production-Guide.txt', data.production_guide || '', 'textarea');
+
+  // Szenen-spezifische Vorlagen (individuell)
+  const sceneTemplateSection = details(f, '🎬 Szenen-Prompt-Vorlage (individuell)');
+  sceneTemplateSection.open = false;
+  const sceneOverview = field(sceneTemplateSection, 'Overview (Zusammenfassung der Szene)', data.scene_overview || '', 'textarea');
+  const sceneSetup = field(sceneTemplateSection, 'Overall Setup (Wer/Wo/Wann/Ton)', data.scene_setup || '', 'textarea');
+  const sceneAction = field(sceneTemplateSection, 'Action/Dialogue (Handlung + Dialoge + Pointe)', data.scene_action || '', 'textarea');
+
+  // Legacy-Felder (für Abwärtskompatibilität, ausgeblendet)
+  const legacySection = details(f, '⚠️ Veraltet (nur für Migration)');
+  legacySection.open = false;
+  const instructions = field(legacySection, 'Projektanweisungen (alt)', data.instructions || '', 'textarea');
+  const style = field(legacySection, 'Stilvorgaben (alt)', data.style || '', 'textarea');
+
   const language = field(f,'Produktionssprache',data.language || 'English');
-  const style = field(f,'Stilvorgaben (Prompt)',data.style,'textarea');
   const strict = field(f,'Strenge Produktionsnachweise',data.strict,'checkbox');
   const points = [['script','Drehbuch'],['dialogue','Dialog'],['package','Paket']].map(([v,label]) => [v,field(f,`Pflichtfreigabe: ${label}`,data.approval_points?.includes(v),'checkbox')]);
   end();
