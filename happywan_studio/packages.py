@@ -71,9 +71,10 @@ def build(db, store, scene, production, project, mode):
         entry = media_entry(ref, role, 'image')
         if entry:
             target = f" ({asset['name']})" if asset else ''
-            description = {'identity': 'character identity only', 'location': 'location identity only', 'prop': 'prop identity only',
-                           'style': 'visual style only; do not copy identities', 'start_frame': 'start frame', 'end_frame': 'end frame'}[role]
-            mapping.append(f'{entry[0]}: {description}{target}.')
+            # Kurze, englische Referenzhinweise für HappyWan
+            short_role = {'identity': 'character', 'location': 'location', 'prop': 'prop',
+                          'style': 'style', 'start_frame': 'start frame', 'end_frame': 'end frame'}[role]
+            mapping.append(f'{entry[0]}: {short_role}{target}.')
 
     speakers = {line['speaker_id'] for line in lines}
     track_speakers = set()
@@ -152,9 +153,7 @@ def build(db, store, scene, production, project, mode):
 
     fields = [scene_overview, scene_setup, scene_action_template, scene['action']]
     fields.extend(scene[k] for k in ('camera', 'movement', 'direction', 'sound'))
-    if location:
-        fields.extend([location['name'], location['description']])
-    fields.extend(a['name'] + ' ' + a['description'] for a in used_assets.values())
+    # Keine Asset-Beschreibungen mehr in den Prompt einfügen (nur Referenzbilder zählen)
     fields.extend(line['text'] for line in lines)
     if any(re.search(r'@(?:Image|Audio|Video)\d+', s, re.I) for s in fields + globals_):
         errors.append('Referenzmarker nicht manuell eingeben; Studio weist sie anhand der Upload-Liste zu')
@@ -171,8 +170,8 @@ def build(db, store, scene, production, project, mode):
     # Prompt-Abschnitte strukturiert zusammenstellen
     overview_section = scene_overview or scene['action']
     setup_section = scene_setup or (
-        f"Who: {'; '.join(a['name'] + (': ' + a['description'] if a['description'] else '') for a in cast.values()) or 'No cast specified.'}\n"
-        f"Where: {((location['name'] + (': ' + location['description'] if location['description'] else '')) if location else 'No specific location assigned.')}"
+        f"Who: {'; '.join(a['name'] for a in cast.values()) or 'No cast specified.'}\n"
+        f"Where: {((location['name']) if location else 'No specific location assigned.')}"
     )
     action_section = scene_action_template + ('\n\n' + scene['action'] if scene_action_template and scene['action'] else scene['action'])
 
