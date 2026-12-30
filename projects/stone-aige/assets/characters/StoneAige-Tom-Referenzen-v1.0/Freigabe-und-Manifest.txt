@@ -1,0 +1,39 @@
+STONE AIGE – TOM (SA-C101) – ASSETFREIGABE V1.0 | 29.12.2026
+
+Status: Alle sieben Bildreferenzen visuell und durch den Nutzer freigegeben.
+Freigaben: Character Sheet im Chat nach Sichtung ausdrücklich bestätigt; danach sechs Zusatzreferenzen einschließlich korrigiertem Hand Reference Sheet gemeinsam ausdrücklich bestätigt. Datum: 29.12.2026.
+Das ist eine Identitäts-/Bildfreigabe, keine Bestätigung der Nutzungsrechte, HappyWan-Registrierung, technischen Testergebnisse, Stimme oder Veröffentlichung.
+
+Ausgangsreferenz: User-Upload Unknown-2.png (sichtbares Stone Aige Core Cast Reference Sheet, Tom links); SHA-256: 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b. Library-ID: libfile_4e798f7974848191bfc055e9950fe5f6.
+Neuer verbindlicher visueller Anker: ärmellose goldorange Fell-Tunika mit V-Ausschnitt über beiden Schultern; unregelmäßige dunkelbraune Flecken, dunkler Ledergürtel, helle Knochen-Gürtelschnalle, braune Sandalen. Diese Bildidentität wurde ausdrücklich freigegeben; frühere einseitige Kostümbeschreibung ist überholt.
+Erzeugung: ChatGPT-Bildgenerierung; Character Sheet aus dem Core-Cast-Upload, sechs Zusatzreferenzen daraus abgeleitet. Technische Modellversion nicht dokumentiert. Alle PNG unverändert übernommen, nur für das Archiv neu benannt.
+Rechtestatus: OFFEN (Provenienz dokumentiert, keine unabhängige Rechteprüfung oder explizite Rechtefreigabe behauptet). HappyWan-Registrierung und visuelle/audiovisuelle Konsistenztests OFFEN.
+
+Dateinachweise (SHA-256 der PNG im Archiv, Version 1.0):
+- Character Sheet: Referenzen/StoneAige-Character-Tom.png | 1672×941 | SHA-256 6ed9e01bedc1ec8440889b91dc37d1f0fe97e43801d30af530bd516070257360
+  Sichtprüfung: Porträt, Frontal- und 3/4-Ganzkörperansicht; zweischultrige V-Ausschnitt-Felltunika; verdeckte Finger und Zähne nicht vollständig beurteilbar.
+  Original in Library: Tom: Charakterblatt in drei Ansichten.png | libfile_5e4c0efd39648191b48f2351f8583e03
+- Side View: Referenzen/StoneAige-Tom-Side-View.png | 1024×1536 | SHA-256 43a25197de43bbc28fbb8df5746057f6ab6b433be44eca8071a2552af4f5f1ae
+  Sichtprüfung: Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt.
+  Original in Library: Tom im rechten Seitenprofil.png | libfile_a8e65397dfdc819196d66b7637f93a00
+- Back View: Referenzen/StoneAige-Tom-Back-View.png | 1086×1448 | SHA-256 2e4ef2c85e24260e93f46c3180f33ae53ff1df411d9ed53209f51102f3b96b9d
+  Sichtprüfung: Ganzkörper-Rückenansicht, Rückseite des Gürtels ohne Knochenschnalle; sichtbare Hände vierstellig.
+  Original in Library: Tom von Stone Aige – technische Rückansicht.png | libfile_5aad2cc9b9248191b619bbecccb9a228
+- Face Close-up: Referenzen/StoneAige-Tom-Face-Close-up.png | 1254×1254 | SHA-256 2caba3cf0a30eb4269bea359c7a0fc830a93752a14a3302079b1aa05b3e901d1
+  Sichtprüfung: Frontales neutrales bis freundliches Gesichtsporträt mit geschlossenem Mund; Zähne nicht sichtbar.
+  Original in Library: Tom im Knetfiguren-Porträt.png | libfile_07b22cf8778881919606b2be170bfa6e
+- Expression Sheet: Referenzen/StoneAige-Tom-Expression-Sheet.png | 1536×1024 | SHA-256 e24666f7f4a9cbe5e4aefca62280d083ba897112a458293b43c54a6d4f15847c
+  Sichtprüfung: 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, lachend, wütend, erschrocken, skeptisch; Zähne und Zunge bei Lachen sichtbar; sichtbare Zahnform und Farbe plausibel, dynamische Konsistenz offen.
+  Original in Library: Tom der Höhlenmensch: Sechs Gesichtsausdrücke.png | libfile_6eac570123e48191914853337890e90f
+- Body Pose Sheet: Referenzen/StoneAige-Tom-Body-Pose-Sheet.png | 1774×887 | SHA-256 0bd58f3ebde418552ac64ae3d0de57098220ae26f23c062d49e945b3198e04ce
+  Sichtprüfung: Gehen, Sitzen, verschränkte Arme und Schulterzucken; durch Pose verdeckte Finger nicht abschließend beurteilbar.
+  Original in Library: Tom aus der Steinzeit: vier Posen.png | libfile_d9726c4d66cc8191b65b9665d8a85e04
+- Hand Reference Sheet: Referenzen/StoneAige-Tom-Hand-Reference-Sheet.png | 1670×941 | SHA-256 ec06985e83c4c59fc00ab2f3104d63148e817322dd692deb571078e6ca35b1f9
+  Sichtprüfung: Korrigierte Fassung; Handfläche und Handrücken mit spiegelgerechter Daumenorientierung, jeweils genau drei Finger plus Daumen.
+  Original in Library: Puppenhand-Referenz mit Handfläche und Handrücken.png | libfile_d74bb43097c88191a06bf14fe646e296
+
+Nicht freigegebene erste Handreferenz: Toms linke Hand: zwei Ansichten.png | libfile_b2b35c464bbc819192ace189241afa30 | SHA-256 5cda22da05667329056135b56be5562747aa7bd612f6ccfd470751a0e7445aad. Nicht im Archiv; ersetzt wegen falscher Daumenorientierung.
+Frühere Tom-Kandidaten vom Inventar 2.3 sind historische Entwürfe und nicht Teil dieser aktiven Mappe.
+
+Nächste Schritte: Rechte bestätigen; Tom unter Type Characters registrieren (Name/Description im Catalog); visuellen T01-Test samt Zusatzreferenzvergleich nach Freigabe durchführen; ElevenLabs-v4-Stimme auswählen und audiovisuelle Tests durchführen.
+Projektdateien/: zwei aktualisierte Austauschdateien für bestehende Projektquellen; manuell ersetzen, Standards unverändert. Sonstige Projektdateien bleiben unverändert.

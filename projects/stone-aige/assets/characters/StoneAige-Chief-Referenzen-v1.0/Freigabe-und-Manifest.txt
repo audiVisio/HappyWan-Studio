@@ -1,0 +1,81 @@
+STONE AIGE – CHIEF | FREIGABE- UND DATEIMANIFEST
+SA-C106 | Referenzmappe v1.0 | 29.12.2026 | SA-C106-REF-v1.0
+
+1. FREIGABE UND HERKUNFT
+Ausgangsreferenz: Unknown-2(7).png; Stone-Aige-Core-Cast-Referenzbild, Position 6 von links / zweite Figur von rechts.
+Library-ID: libfile_53b1148417408191b8020f4980744bc4
+SHA-256: 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b; bytegleich zur dokumentierten ursprünglichen Core-Cast-Vorlage.
+Erstellung: ChatGPT-Bildgenerierung; zuerst Character Sheet direkt aus Core-Cast-Bild erstellt, nach ausdrücklicher Nutzerfreigabe sechs Zusatzbilder daraus abgeleitet.
+Freigabe Character Sheet: Nutzer, 29.12.2026, „Freigabe erteilt“. Akzeptierte Abweichung: Kopfschmuck etwas größer als Core-Cast-Bild; strenge Mimik vor Freigabe benannt.
+Freigabe vollständige Referenzmappe: Nutzer, 29.12.2026, „Freigabe erteilt“ (sieben finale Bilder einschließlich korrigierter Fassungen).
+Status: VOLLSTÄNDIG VISUELL FREIGEGEBEN. Keine technische HappyWan-Abnahme und keine Produktions-/Uploadfreigabe.
+
+2. FREIGEGEBENE DATEIEN UND SICHTPRÜFUNG
+Alle folgenden Dateien sind unveränderte generierte PNG-Originale, lediglich für das Archiv standardisiert benannt. Prüfsummen aus den lokalen Originaldateien nach Erzeugung und nach Kopie abgeglichen. Library-ID-Zuordnung gemäß Erstellungsnachweis/Titel; kein separater Downloadvergleich.
+
+1. Character Sheet: StoneAige-Character-Chief.png
+Format: PNG | Auflösung: 1672×941 | Bytes: 2707922
+SHA-256: 33ded472e3f57ee737ed9dc186d581d35ae4a912e59bba16030469ea872e4dff
+Library-Original: Chief: Technisches Charakter-Referenzblatt.png | libfile_234689e6d1d88191863faff1ce246647
+Sichtprüfung: Character Sheet visuell ausdrücklich freigegeben am 29.12.2026; Kopfschmuck etwas größer als Core-Cast-Quelle; verdeckte Finger und Zähne nicht vollständig beurteilbar.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+2. Side View: StoneAige-Chief-Side-View.png
+Format: PNG | Auflösung: 1024×1536 | Bytes: 2127563
+SHA-256: c013d8cde4455baee4a9a2ff8d80d2c9c2997cb12ee6cd636068e5a28274004c
+Library-Original: Stone-Aige-Häuptling im Seitenprofil.png | libfile_e50fa3312ef88191b99264eeffe91527
+Sichtprüfung: Exaktes Seitenprofil; vier sichtbare Finger (3 + Daumen); abgewandte Hand und Zähne nicht beurteilbar. Knochenperspektive zeigt unterschiedliche sichtbare Höhen; räumliche Position aus Einzelansichten nicht verifizierbar.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+3. Back View: StoneAige-Chief-Back-View.png
+Format: PNG | Auflösung: 1086×1448 | Bytes: 2089451
+SHA-256: 91ee4bc39107fcefafaf083cfac405c12b5d71a0e130782e045da46e8437cdf6
+Library-Original: Rückansicht mit asymmetrischem Knochenornament.png | libfile_5faf7dc1ae4481918006681a9850d92c
+Sichtprüfung: Korrigierte Fassung; asymmetrischer Kopfschmuck in Rückansicht seitenverkehrt zur Front. Rückseitige Fellzeichnung, Haarverlauf und Kleidungsdetails aus Vorderansicht konservativ ergänzt, da nicht abgebildet. Geschlossene Hände nicht vollständig beurteilbar, Gesicht unsichtbar.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+4. Face Close-up: StoneAige-Chief-Face-Close-up.png
+Format: PNG | Auflösung: 1254×1254 | Bytes: 2571899
+SHA-256: cb174e670c8a3d2426eaf0cea16d3ae03c246e874a702b032531c35994ea05db
+Library-Original: Nahporträt des Häuptlings mit Knochenkopfschmuck.png | libfile_194079081b588191aa01448ed3b26285
+Sichtprüfung: Korrigierte Fassung; asymmetrischer Kopfschmuck und Identitätsmerkmale konsistent. Geschlossener Mund, Zähne nicht sichtbar.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+5. Expression Sheet: StoneAige-Chief-Expression-Sheet.png
+Format: PNG | Auflösung: 1536×1024 | Bytes: 2806436
+SHA-256: cb367833e9c642958cfea1f0ebbd3af7caed545fd36d7003615b51c79a3b3745
+Library-Original: Steinzeit-Häuptling in sechs Ausdrücken.png | libfile_4f77878185ac8191b55a1f0f87ec7ba1
+Sichtprüfung: Sechs Ausdrücke im vorgeschriebenen 3×2-Raster; sichtbare Zahnform und Farbe, Mund und Zunge plausibel konsistent; Zahnform ergänzt, da im Character Sheet nicht sichtbar.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+6. Body Pose Sheet: StoneAige-Chief-Body-Pose-Sheet.png
+Format: PNG | Auflösung: 1774×887 | Bytes: 2294057
+SHA-256: f4751de55a157f2f2938dd5647d4c82fa7c5a7d538a7ce472b54c71aae5a9329
+Library-Original: Sitzender Häuptling mit korrekter Handanatomie.png | libfile_b4e78b454fb08191a9dba2e79ce3c726
+Sichtprüfung: Korrigierte Sitzpose; drei Finger plus Daumen an beiden sitzenden Händen und sichtbar in Schulterzuckpose. Verdeckte oder überlagerte Finger beim Gehen und bei verschränkten Armen nicht vollständig beurteilbar. Grauer neutraler Sitzblock als notwendige Posenstütze.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+7. Hand Reference Sheet: StoneAige-Chief-Hand-Reference-Sheet.png
+Format: PNG | Auflösung: 1671×941 | Bytes: 2262447
+SHA-256: c461706f0f8553ebee55506a5f608a5f816a13eb48fa2c36a1bafdad47a279da
+Library-Original: Technische Handreferenz: rechte Hand in zwei Ansichten.png | libfile_893c1091c3cc8191873309c8eefbe171
+Sichtprüfung: Rechte Hand, Handfläche und Handrücken; je drei Finger plus Daumen, anatomisch passende spiegelbildliche Daumenposition, kurze Nägel und Lederband konsistent.
+Bildfreigabe: FREIGEGEBEN | Nutzungsrechte: OFFEN
+
+3. NICHT AKTIVE ENTWÜRFE (NICHT IM ZIP)
+- Frontalporträt eines steinzeitlichen Häuptlings.png | libfile_45b5dcd59188819187956ea8d54397a8 | SHA-256 abdb2764188d5a91bef3898aec99e5f105a24a679de7df0d29f8c7ed1fdbdb26 | Symmetrisch statt asymmetrisch angeordneter Kopfschmuck.
+- Stone Aige: Vier Ansichten des Häuptlings.png | libfile_c30b8b489134819197e27170eac87df1 | SHA-256 156abc15d35227c4f0cd5272910a56015b533b6024a2f15ffc4cdcc7dda75e66 | Zusätzlicher Finger in der Sitzpose.
+- Steinzeitfigur in voller Rückansicht.png | libfile_11b8e87e1ff08191aaba643fdc9641e4 | SHA-256 a351a3db8b5881e4fc6831f2770757c175cc58d1f64e1459c8b8851ca95207f0 | Abweichende Anordnung des Kopfschmucks.
+
+4. GÜLTIGKEITSBEREICH UND OFFENE VORAUSSETZUNGEN
+Die Referenzmappe erfüllt den visuellen Zielstandard der Style Bible §8. Nur eindeutig sichtbare Merkmale sind beurteilt: Handreferenz zeigt drei Finger und einen Daumen; verdeckte Finger bleiben nicht beurteilbar. Zahnfarbe, -form und Mundanatomie sind im Expression Sheet plausibel konsistent; dynamische Konsistenz ist nicht getestet. Rückseitige Details und sichtbare Zahnform wurden mangels ursprünglicher Ansicht konservativ ergänzt und visuell freigegeben.
+Nutzungsrechte: OFFEN. HappyWan-Registrierung und tatsächlicher Assetname: OFFEN. ElevenLabs-v4-Stimmwahl, Voice ID, Einstellungen und Hörprobe: OFFEN. Visueller Konsistenztest (T01), audiovisueller Test (T03), Zusatzreferenz-Nutzentests (T06) sowie sonstige relevante T00–T08-Prüfungen: OFFEN. Kein Test-/Renderauftrag ausgelöst.
+Max und Mia bleiben zurückgestellt. Alle sieben Erwachsenen im Startfokus besitzen nun visuell freigegebene Bildmappen; technische Produktionsbereitschaft ist nicht nachgewiesen.
+
+5. BEIGEFÜGTE PROJEKTDATEIEN
+StoneAige-Character-Catalog.txt | Version 2.11 | 62d0b98ac268e0b9c80c1b6eae79e6dc2b7a0edecc11f6360326222280ab1391
+StoneAige-Test-und-Abnahmeprotokoll.txt | Version 1.6 | a1e97f9bcb564900179d1c6a0353d7af1ab68f7138839351651a629869dc5ff3
+Beide vollständigen Projektdateien basieren auf den aktuell bereitgestellten Projektquellen; Status von Chief und veraltete Ben-/Zoe-Angaben im Abnahmeprotokoll abgeglichen. Historische Nachweise und technische Standards unverändert. Dieses Archiv enthält die aktualisierten Fassungen; die Projektquellen selbst werden nicht automatisch ersetzt.
+
+6. ARCHIVPRÜFUNG
+Erwartete Archivdateien: 7 PNG-Originale + 3 TXT-Dateien (Manifest, Character Catalog, Test- und Abnahmeprotokoll). Keine Ausgangs- oder verworfenen Entwurfsbilder im ZIP.

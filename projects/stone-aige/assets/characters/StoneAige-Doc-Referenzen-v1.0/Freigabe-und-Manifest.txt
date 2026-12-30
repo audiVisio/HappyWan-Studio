@@ -1,0 +1,71 @@
+STONE AIGE – DOC – FREIGABEMANIFEST v1.0
+Datum: 29.12.2026 | Figur: SA-C107 / Doc | Abnahme-ID: SA-C107-REF-v1.0
+
+STATUS: VOLLSTÄNDIG FREIGEGEBEN (VISUELLE IDENTITÄT / SIEBEN STANDBILDER)
+
+1. HERKUNFT UND FREIGABEN
+Ausgangsreferenz: Nutzer-Upload Unknown-2(3).png, Position 7 von links / erste Figur von rechts; Library-ID libfile_8c6f2a873ce081919aa71b9cfd560d93; SHA-256 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b. Bytegleich mit dem im Catalog dokumentierten Original Unknown-2.png. Tatsächlich gesichtet und als Identitätsreferenz verwendet.
+Erstellung: ChatGPT-Bildgenerierung; Character Sheet unmittelbar aus dem Gruppenbild. Alle sechs Zusatzreferenzen jeweils ausschließlich aus dem danach ausdrücklich freigegebenen Doc-Character-Sheet. Keine nachträgliche Bildbearbeitung; PNG unverändert mit standardisierten Namen archiviert.
+Erste Freigabe: Nutzer, 29.12.2026, wörtlich „Freigabe erteilt“ nach Vorlage des Character Sheets und Hinweis auf leicht helleres/voluminöseres Haar, weggelassene Spritze und teilweise nicht eindeutig prüfbare Finger.
+Abschließende Freigabe: Nutzer, 29.12.2026, wörtlich „Freigabe erteilt“ nach Vorlage und Sichtprüfung der sechs Zusatzreferenzen und ausdrücklichem Hinweis auf plausibel ergänzte Rückseite, teilweise verdeckte Finger sowie offene HappyWan-Tests und Registrierung.
+
+2. DATEIEN, SICHTPRÜFUNG UND PRÜFSUMMEN
+Sämtliche Dateien: Version 1.0; visuell FREIGEGEBEN durch den Nutzer, 29.12.2026. Rechtliche Nutzungsfreigabe nicht nachgewiesen. Die Library-IDs und Originaltitel beruhen auf den Erstellungsnachweisen der Bildgenerierung; die Prüfsummen wurden an den lokalen generierten Original-PNG und den archivierten Bytes verifiziert, nicht durch einen separaten Library-Readback.
+
+Character Sheet
+Datei: StoneAige-Character-Doc.png
+Format/Auflösung: PNG / 1672×941 px | 2203661 Bytes
+SHA-256: 451464361ee740802032a19ccbde9e3bc77f628db29b793e6bedeb7c220d8975
+Library-Original: Doc in drei Tonpuppen-Ansichten.png | libfile_81cbf19237bc8191bb837561b00fd31d
+Sichtprüfung: Porträt, Frontal- und 3/4-Ganzkörperansicht. Gegenüber Core-Cast etwas helleres und voluminöseres Haar; vor der Nutzerfreigabe benannt. Spritze als szenenbezogene Requisite weggelassen; übrige Identitätsaccessoires erhalten. Finger teilweise überlagert; nicht überall eindeutig beurteilbar. Sichtbare Zähne in der 3/4-Ansicht plausibel; geschlossene Mundstellungen nicht beurteilbar.
+
+Side View
+Datei: StoneAige-Doc-Side-View.png
+Format/Auflösung: PNG / 1024×1536 px | 1836526 Bytes
+SHA-256: e11a09426b0b311f68c6d34f09de271f65cf8076ee237a4e7e96653b9c887b8b
+Library-Original: Steinzeit-Doktor als Tonfigur im Seitenprofil.png | libfile_4254fc0f653481919db40dacd9307a7a
+Sichtprüfung: Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt. Tasche, Gürtel, Stethoskop, Stirnreflektor und Sandalen erhalten. Zähne nicht sichtbar.
+
+Back View
+Datei: StoneAige-Doc-Back-View.png
+Format/Auflösung: PNG / 1024×1536 px | 1932164 Bytes
+SHA-256: 0300d36b00fd2fc224b4b9c4aaefc025848cd62878e943bbd27929ff4af031a4
+Library-Original: Stone Aige: vollständige Rückansicht.png | libfile_2ffcc07ecb988191b9c7f5f0e138bddc
+Sichtprüfung: 180°-Ganzkörper-Rückenansicht. Nicht in der Ausgangsvorlage sichtbare Rückseite von Frisur, Kopfband, Fellkleidung und Gürtel plausibel ergänzt; Taschenrand an anatomisch rechter Seite. Finger durch Handhaltung teilweise verdeckt; Gesicht/Zähne nicht sichtbar.
+
+Face Close-up
+Datei: StoneAige-Doc-Face-Close-up.png
+Format/Auflösung: PNG / 1122×1402 px | 2222851 Bytes
+SHA-256: c339f71307b2add9e252d95b2493a3bba251031d6e407dcb5f72224ed5ad80e9
+Library-Original: Docs neutrales Studio-Porträt.png | libfile_9eed0687d3c481918bfe0b806e33b3d9
+Sichtprüfung: Frontales neutrales bis freundlich geschlossenes Mundporträt; Gesichtsmerkmale, Haar, Schnurrbart, Kopfband, Reflektor und Stethoskop konsistent. Hände und Zähne nicht sichtbar.
+
+Expression Sheet
+Datei: StoneAige-Doc-Expression-Sheet.png
+Format/Auflösung: PNG / 1536×1024 px | 2399375 Bytes
+SHA-256: 1592281d3c8d1700a9fd88ccb4e9ae00ef7bf0be97573949384943a5bb1c4dc9
+Library-Original: Sechs Ausdrücke des Clay-Doktors.png | libfile_30fdc6ca9e6481919ecc2b7c1702b8bf
+Sichtprüfung: 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, laut lachend, wütend, erschrocken, skeptisch. Zähne und Zunge beim Lachen sichtbar; sichtbare Zahnform und elfenbeinartige Farbe plausibel konsistent. Nicht sichtbare Zahnreihen, dynamische Mundanatomie und Hände nicht beurteilbar.
+
+Body Pose Sheet
+Datei: StoneAige-Doc-Body-Pose-Sheet.png
+Format/Auflösung: PNG / 1774×887 px | 2270363 Bytes
+SHA-256: 979ab737aa37796511bbe63b69235832f9166b12d7fed9ba2ffbe23bbb98c704
+Library-Original: Doc als Tonfigur in vier Posen.png | libfile_53d0c84654d48191ae8de26274616f6b
+Sichtprüfung: Gehen, Sitzen auf neutralem Stein, verschränkte Arme und Schulterzucken in einer Reihe; Identität und Grundkleidung stimmig. Sichtbare Handanatomie plausibel; teils verdeckte oder überlagerte Finger nicht abschließend beurteilbar. Sichtbare Zähne plausibel konsistent.
+
+Hand Reference Sheet
+Datei: StoneAige-Doc-Hand-Reference-Sheet.png
+Format/Auflösung: PNG / 1672×941 px | 1908133 Bytes
+SHA-256: e28662dd86396e18791ae36bdf38bb04b49700e8d0ae1a8c90f60118c31968aa
+Library-Original: Rechte Hand: Innen- und Außenansicht.png | libfile_187cef6a071081918954cba4d78fbe7a
+Sichtprüfung: Handfläche links, Handrücken rechts; spiegelgerechte Daumenorientierung derselben Hand. Jeweils exakt drei Finger plus Daumen, anatomisch plausible Falten, Fingernägel und Hautästhetik.
+
+3. GESAMTBEFUND UND GÜLTIGKEIT
+Visuell stimmig: Gesicht, schlanke Proportionen, Alter, Haar, Schnurrbart, Kleidung, medizinische Identitätsaccessoires, neutrale Studioästhetik. Keine Schrift, Logos oder Wasserzeichen erkennbar. Alle geforderten Referenztypen, die sechs Gesichtsausdrücke und vier Körperposen sind abgebildet. Handblatt eindeutig vierstellig in beiden Ansichten; die Handhaltung verdeckt einzelne Finger anderer Ansichten, die daher NICHT BEURTEILBAR bleiben. Sichtbare Zahnform/Farbe und Mundanatomie plausibel konsistent; nicht sichtbare Zahnreihen sowie dynamische Konsistenz nicht beurteilbar. Die nicht ursprünglich sichtbare Rückenpartie wurde plausibel ergänzt und visuell freigegeben. Keine weiteren erkennbaren kritischen Bildabweichungen.
+Freigabe bezieht sich ausschließlich auf diese sieben konkreten Standbilder. Rechteprüfung OFFEN, HappyWan-Registrierung OFFEN, Zusatzreferenz-Nutzentests OFFEN, ElevenLabs-v4-Stimme/Voice-ID OFFEN, visuelle und audiovisuelle Konsistenztests OFFEN. T00–T08 nicht praktisch durchgeführt; keine Produktions-/Uploadfreigabe und keine Freigabe kostenpflichtiger Tests.
+
+4. BEILIEGENDE PROJEKTDATEIEN
+StoneAige-Character-Catalog.txt – Version 2.7; ergänzt Doc und Dateinachweise, Status der vorherigen Figuren unverändert.
+StoneAige-Test-und-Abnahmeprotokoll.txt – Version 1.4; ergänzt Doc-Standbildabnahme und offenen Teststatus.
+Beide sind vollständige aktualisierte Vorschläge zum Austausch der bisherigen Projektdateien; die Original-Projektquellen wurden nicht überschrieben.

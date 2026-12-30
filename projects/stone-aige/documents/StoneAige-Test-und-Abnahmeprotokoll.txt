@@ -1,0 +1,175 @@
+STONE AIGE – TEST- UND ABNAHMEPROTOKOLL
+Version 1.6 | 29.12.2026 | Chief-Standbildabnahme; Vorproduktionsstand aller sieben Erwachsenen abgeglichen; technische Abnahmestandards unverändert
+
+1. ZWECK UND GELTUNG
+
+Dieses Dokument konkretisiert Production Guide §§2, 9, 10 und Character Catalog §2. Es definiert Prüfziele, Nachweis, Abnahmekriterien, Fehlerklassen und Grenzen der Wiederverwendung technischer Testergebnisse. Es ändert keine Modelllimits, Markenregeln, Identitäten oder freigegebenen Dialoge. Dokumentierte Modellfunktionen sind keine praktische Abnahme.
+
+TESTMODUS: Tests nur nach ausdrücklicher Nutzerfreigabe der vorgesehenen Durchführung. Testziel, konkrete offene Prüfgegenstände, Eingaben, technische Grenzen, Rechte, geschätzter Aufwand und geplante Versuche vorab dokumentieren. Eine Testhandlung genügt; eine freigegebene Veröffentlichungspointe ist nicht erforderlich. Solange konkrete Eingaben fehlen, nur Testplan/Entwurf liefern. Wenn die zur Durchführung benötigten Daten vorhanden und die Testdurchführung genehmigt sind, darf ein tatsächlich ausführbarer englischer TEST-Prompt mit offenem Prüfgegenstand erstellt werden. Er ist mit TEST – NICHT PRODUKTIONS-/UPLOADFREIGABE zu kennzeichnen. Alle nicht selbst zu prüfenden, erforderlichen Voraussetzungen und Limits müssen erfüllt sein. Keine tatsächliche Generierung, Registrierung, Ausgabe oder Freigabe ohne Nachweis behaupten; keine automatische Wiederholung kostenpflichtiger Tests. Ergebnisstatus an die konkreten geprüften Merkmale binden.
+
+Reguläre Hauptfigurenproduktion: freigegebenes Character Sheet, bestätigte Registrierung, bestandener und relevanter visueller Identitätstest; für Sprechrollen zusätzlich freigegebene Stimme, relevanter bestandener audiovisueller Test und konkret geprüfter Dialogtrack. Relevante Zusatzassets freigegeben. Ein Test einer anderen Figur kann den Identitäts-/Stimmtest dieser Figur nicht ersetzen. Eine vollständige Referenzmappe bleibt Zielstandard, nicht pauschales Gate.
+
+2. PRÜFSTATUS UND FEHLERKLASSEN
+
+OFFEN: noch keine verwertbare Durchführung bzw. fehlende Voraussetzungen.
+IN PRÜFUNG: Ergebnis vorhanden, aber nicht abschließend ausgewertet oder erforderliche Freigabe ausstehend.
+BESTANDEN: alle für das konkret definierte Testziel wesentlichen Kriterien beobachtbar erfüllt, keine ungeklärten kritischen Fehler, Nachweis vorhanden und Abnahme dokumentiert. Ein teilweise beobachtetes Merkmal belegt nur den beobachteten Teil, nicht die allgemeine Fähigkeit.
+NICHT BESTANDEN: erforderliches Kriterium verletzt oder geforderter Nachweis/Beobachtbarkeit im abgeschlossenen Versuch nicht erreicht. Fehlerursache darf unbekannt sein; keine Vermutung als Ursache dokumentieren. Korrektur/erneute Prüfung gezielt planen.
+NICHT ANWENDBAR (einzelnes Kriterium): sachlich für diesen Test irrelevant (z. B. LipSync bei wortlosem Identitätstest).
+NICHT BEURTEILBAR (einzelnes Kriterium): im Ergebnis nicht sicher überprüfbar; falls wesentlich für das Testziel, kein BESTANDEN. Bei einem regulären Video sind nicht sichtbare Merkmale kein festgestellter Fehler; sie bestätigen aber auch keine zusätzliche technische Fähigkeit.
+
+KRITISCH: falsche/fehlende Pointe, vorzeitige Enthüllung, missverständliche Handlung, nicht freigegebener Dialog, fehlender/falscher Sprecher, deutlich veränderter Stimmklang, wahrnehmbar asynchroner Dialog, Identitätswechsel, unzulässige Abweichung von harter visueller/akustischer Identität (inkl. eindeutig falscher Fingerzahl, störender Zahn-/Mundanatomie), zusammenhangbrechender Schnitt, unerwünschte globale Veränderung bei gezieltem Edit, wichtige abgeschnittene Vertikalinformation, nicht geklärte Nutzungsrechte, fehlende erforderliche technische oder Upload-Freigabe. Kritische Fehler blockieren die betroffene Freigabe bis zur Behebung. Nur zulässige, konkret bezeichnete und ausdrücklich freigegebene Abweichungen können für das individuelle Ergebnis akzeptiert werden; sie sind kein allgemeiner Testpass oder neuer Standard. Keine Freigabe trotz ungeklärter Rechte oder nicht zulässiger Veröffentlichung.
+KOSMETISCH: geringer, nicht sinntragender Fehler ohne Auswirkung auf Pointe, Identität, Anatomie, Kontinuität, Verständlichkeit oder technische/Veröffentlichungsanforderungen (z. B. minimaler Hintergrund-Texturwechsel, der bei vorgesehener Nutzung nicht ablenkt). Dokumentieren; im Zweifel freigaberelevante Abweichung dem Nutzer vorlegen. Keine Umdeutung kritischer Fehler zu kosmetischen aus Kostengründen.
+
+3. EINHEITLICHE PRÜFMERKMALE
+
+3.1 Bild/Identität: Vergleich mit konkret freigegebener Identitätsreferenz und soweit nötig der Ausgangsidentität. Gesicht, Silhouette, Proportionen, Alter, Haut-/Haarmerkmale, Grundkleidung, charakteristische Accessoires; Material- und Stiltreue. Identität über die gesamte Ausgabe und, wenn Testziel, über verschiedene Ansichten/Auftritte erkennen. Unterschiedliche Emotionen/Posen zulassen; keine ungewollte Übernahme von Sheet-Layout, Hintergründen oder anderen Figuren.
+
+3.2 Anatomie: Sichtbare Hände bei normaler Wiedergabe und bei auffälligen/prüfrelevanten Frames im Einzelbild kontrollieren. Exakt drei Finger + Daumen; keine eindeutige zusätzliche/fehlende Struktur oder störende Verschmelzung. Zähne und Mundanatomie anhand sichtbarer Ausdrücke vergleichen. Verdeckte oder nicht auflösbare Merkmale als NICHT BEURTEILBAR erfassen, nicht als bestanden oder Fehler erfinden. Wenn eine Zusatzreferenz bzw. ein Test gerade ein Merkmal qualifizieren soll, muss dieses in hinreichend klaren Ansichten erscheinen.
+
+3.3 Audio: freigegebenen Dialog und Originalaufnahme abgleichen, gesamte Ausgabe anhören, auf ausgelassene/zusätzliche Wörter, Sprecherwechsel, Stimmklang, Pausen, Aussprache, Störlaute und Überlagerung mit SFX/Musik prüfen. Zuordnung zum vorgesehenen Sprecher und seine Lippenbewegung an Redeanfang, auffälligen Lauten, Pausen, Sprecherwechsel und Redeende prüfen. Bei Unsicherheit Einzelbild/Timeline und vergleichende Wiedergabe nutzen. Keine starre universelle Millisekundentoleranz ohne belastbare lokale Testdaten. Keine Behauptung bitgenauer Reproduktion, wenn diese nicht gemessen wurde. Originaldialog nur lokal ersetzen, wenn Timing, LipSync und notwendige SFX erhalten bzw. wiederherstellbar sind; Endmix erneut prüfen.
+
+3.4 Dramaturgie: Setup, klare Ereignisabfolge, Timing und vollständige erste Enthüllung der Pointe. Ausreichende sichtbare/akustische Reaktionszeit. Keine vorzeitigen Spoiler durch Bild, Dialog, Sound, Titel oder Schnitt. Der Test darf eine vereinfachte Testhandlung verwenden.
+
+3.5 Technik/Export: tatsächlich verwendetes Modell/Frontend, Dateiformate und -längen, Datei- und Auflösungsgrenzen, endgültige Prompt-Zeichenzahl (inkl. Global Prompt), Referenzzuordnungen, Modus, Ausgabedauer, Seitenverhältnis, tatsächliche fps und Audio kontrollieren. Native Ausgabe und lokale Upscaling-/Crop-/Exportparameter unterscheiden. Master und beabsichtigte Zielfassung in tatsächlicher Auflösung anschauen, vertikale Lesbarkeit, Personen, Pointe und störende Artefakte bewerten. Exportprofile weiterhin nicht pauschal vorgeben.
+
+3.6 Abnahme: Das konkrete Testziel, die hierfür relevanten Kriterien und erforderlichen Ansichten vor dem Versuch festlegen. Vollständiges tatsächlich erzeugtes Ergebnis prüfen, nicht allein Beispielbilder/Einzelshots. Korrekturen vollständig neu kontrollieren. Bei einer Testserie jeden Versuch gesondert bewerten, positive und negative Resultate vergleichen und nur den tatsächlich beobachteten Gültigkeitsbereich freigeben. Nutzer entscheidet über Freigaben; technische Sichtung allein ist keine Nutzerfreigabe.
+
+4. TESTMATRIX (PROJEKTWEITE GRUNDVALIDIERUNG)
+
+Die Test-IDs sind geplante Kategorien, keine durchgeführten Tests. Umfang und Kosten vor Ausführung konkret freigeben. Mehrere Prüfziele können in einem geeigneten Versuch kombiniert werden, wenn unabhängig bewertbar. Geeignete Mehrsprecher-/Editing-/Export-Setups müssen nicht für jede Figur vollständig wiederholt werden. Figurenbezogene Identität und Stimme separat nachweisen.
+
+T00 – Asset- und Frontend-Vorprüfung (zunächst kein kostenpflichtiger Render)
+Ziel: vorhandene Charakterreferenzen, Identitätsfreigabe, HappyWan-Registrierung/Assetnamen, tatsächliche Uploadfelder und Formate, Modell-/Frontendstand, Eleven-v4-Zugriff und Voice-Auswahl, Rechte und Parameter verifizieren. Direkte Audiozuordnung, mögliche Sprechertrennung und verfügbare Bearbeitungsmodi feststellen. Keine Funktion aus dem Namen einer UI-Schaltfläche ableiten.
+Pass: konkrete Nachweise mit Zuordnung zur gewählten Figur/Datei und bestätigtem Status; nicht verfügbare Funktionen als solche markieren. Fehlende Voraussetzungen blockieren die betroffene reguläre Nutzung. Benötigte Alternative nach Nutzerfreigabe testen.
+
+T01 – Einzelidentität (je regulär einzusetzender Hauptfigur)
+Ziel: wohlerkennbare Figur bei Kopf-/Körperbewegung, mindestens zwei geeigneten Ansichten und klar sichtbaren Händen; Gesicht und relevante Mundmerkmale sichtbar. Anhand unterschiedlicher, vergleichbarer Auftritte Erhalt der Identität beurteilen, soweit für die projektweite Wiederverwendung nötig. Keine Sprechpflicht beim visuellen Test.
+Eingabe: freigegebenes Character Sheet; relevante freigegebene Zusatzbilder nur bei Bedarf. Registrierung und tatsächliche Referenzzuordnung prüfen.
+Pass: relevante Merkmale aus §3.1–3.2 durchgängig erfüllt; unabhängige Ausgaben/Ansichten tragen die behauptete Gültigkeit. Ein guter Einzelclip belegt nur den getesteten Auftritt, nicht die Zuverlässigkeit aller künftigen Generierungen.
+
+T02 – Mehrfiguren-Identität
+Ziel: zwei oder mehr klar zugeordnete Figuren in einem kurzen wortlosen oder gesprochenen Setup mit Interaktion, Perspektiven und unterscheidbaren Silhouetten.
+Pass: keine Vertauschung/Vermischung, konstante Gesichter, Kleidung und Größenrelationen, keine ungebetenen Referenzfiguren; relevante Kriterien aus §3.1–3.2. Dokumentieren, welche Besetzung und Referenzkombination geprüft wurden.
+
+T03 – Eine feste Stimme / konkrete Dialogaufnahme (je Sprechfigur)
+Ziel: Eleven-v4-Aufnahme mit eindeutig zugeordneter Voice ID und nachvollziehbaren Einstellungen. Klarer kurzer US-englischer Dialog mit unterschiedlichen Sprechmomenten, tatsächlichen Pausen und sichtbarem Mund. Externe Aufnahme als konkreten Dialogtrack, nicht bloß als Timbre-Referenz, zuordnen.
+Pass: §3.3, richtige Figur, freigegebener Wortlaut, erkennbare Stimmidentität, korrekte Lippenbewegung. Änderungen der Originalaufnahme separat beschreiben; keine Garantie exakter Audioübernahme.
+Hinweis: Bei Verwendung einer noch nicht freigegebenen Stimmprobe als ausdrücklich genehmigter Vorproduktionstest kann dieser Versuch die Stimmfreigabe vorbereiten, aber nicht automatisch ersetzen.
+
+T04 – Mehrsprecher A/B (gleicher Dialog, gleiche Einzelaufnahmen)
+A: separate, eindeutig zugeordnete Sprecherdateien mit Sprecher-/Zeitplan. B: lokal montierter, zeitlich abgestimmter Mehrsprechertrack mit demselben Sprecher-/Zeitplan. Dateien je Variante inkl. eingefügter Stille/Padding auf die dokumentierten HappyWan-Grenzen prüfen (je 2–45 s, Summe pro Medientyp max. 45 s, max. 10 Audios, WAV/MP3, max. 15 MB je Audiodatei; tatsächliches Frontend kontrollieren). Andere Parameter und Referenzen möglichst konstant. Kurze, natürliche Sätze und explizite Sprecherwechsel; keine unnötigen simultanen Passagen, falls nicht Prüfziel.
+Pass je Variante: jeder Sprecher zur richtigen Zeit, richtige Stimme, Wörter, Pausen, LipSync und Gestik; kein ungewolltes Sprechen stummer Figuren; keine kritischen Folgen durch Dauer/Audio. Beide Varianten einzeln statusführen; eine bestandene Variante erlaubt nicht automatisch die andere. Wenn keine besteht, Alternativen planen (z. B. separate Shots, lokaler Dialogschnitt bei passendem LipSync), nicht blind wiederholen.
+
+T05 – Audio-Driven Generation mit visueller Schlusswendung
+Ziel: anhand realer Audiodauer eine Handlung mit noch sichtbarer stummer Schlussaktion und ausreichend Reaktionszeit. Auto Duration -1 bevorzugen; benötigte Stille bewusst planen. Prüfen, ob entscheidende Bildinformation bis zum vorgesehenen Ereignis verborgen bleibt.
+Pass: Sprecher/LipSync korrekt, geplante Pointe vollständig, erstmalige Enthüllung richtige Reihenfolge, Szene nicht gehetzt oder abgeschnitten. Tatsächliche Laufzeit und Abweichung vom Plan erfassen; kein Anspruch auf exakte Auto-Dauer.
+
+T06 – Zusatzreferenz A/B (nach konkretem Erkenntnisbedarf)
+A: freigegebenes Character Sheet. B: dieselbe Grundlage plus eine relevante Zusatzreferenz oder begründete Kombination; vergleichbare Handlung, Prompt (nur notwendige Mapping-Unterschiede), Modell und Parameter.
+Pass bzgl. sicherer Wiederverwendung: relevante Identitäts-/Anatomie-/Mimik-/Pose-/LipSync-Kriterien erfüllt, keine kritische Verschlechterung. Nutzen separat klassifizieren: beobachteter Vorteil / kein erkennbarer Mehrwert / Nachteil / unklar. Auch ein sauberer Test kann keinen Mehrwert zeigen. Nicht jede Zusatzreferenz automatisch im Standard erzwingen. Ableitung einer Referenzpflicht oder Änderung nur nach Nutzerentscheidung und hinreichender Evidenz.
+
+T07 – Gezieltes Video-Editing
+Ziel: eine lokale, eindeutig freigegebene Änderung an einem vorhandenen rechtmäßig nutzbaren Testclip. Modus Auto -1 + Adaptive laut Dokumentation; eigenes Frontend prüfen. Global Prompt unverändert einmal einbinden, Edit-Scope hinterlegen: Zieländerung hat nur im erlaubten Bereich Vorrang; vorhandene Identität, Bildkomposition, Handlung, übrige Dialoge/Audio und Umgebung außerhalb der Änderung erhalten.
+Pass: Zieländerung erreicht, keine kritischen ungewollten Änderungen außerhalb des Zielbereichs; vollständigen Input/Output vergleichen, ggf. Laufzeit-/Schnittabweichung dokumentieren. Keine bit-/framegenaue Identität behaupten, sofern nicht gemessen; bei Bedarf lokale Korrektur wählen.
+
+T08 – 720p vs. 1080p und Vertikalableitung
+Ziel: vergleichbare kurze Szene mit mehreren relevanten Figuren; je Auflösung tatsächlichen nativen Output, lokale Upscaling-/Reframing-Einstellungen und resultierende Zielfassung getrennt erfassen. 16:9 vollwertig komponieren; keine fest erzwungene Center-Safe-Regel. Bei 720p ist der bildhohe 9:16-Ausschnitt rechnerisch 405 × 720, bei 1080p ca. 608 × 1080 (Pixelrundung beim Crop). Upscaling erzeugt keine originären Details.
+Pass: Master und vertikale Fassung lesbar und stiltreu, kein wichtiger Ausschnittverlust, keine störenden Schärfe-/Anatomie-/Upscalingartefakte. Entscheidung nach realer Qualität und Aufwand. Nur horizontale Fassung zulässig, wenn vertikale Pointe nicht erhalten werden kann; eine neue native 9:16-Generierung nur nach Freigabe. Kein Exportprofil automatisch als freigegeben behandeln.
+
+5. GÜLTIGKEIT UND WIEDERHOLUNG
+
+Freigaben immer an dokumentierten Testgegenstand und Gültigkeitsbereich koppeln:
+- Figur: neue/ändernde Identitätsreferenz, Grundkleidung außerhalb erlaubter Variation, Voice ID oder relevante Voice-Modell-/Parameteränderung -> figurenspezifisch neu prüfen.
+- Setup: anderes Modell, Frontend mit relevanten Änderungen, Aufgabenmodus, Referenzrollen/-kombinationen, Audio-Layout, zusätzliche Sprecher, neue Stimmquelle, wesentliche Dauer-/Aktionskomplexität oder Edition -> betroffene Funktion erneut prüfen, wenn bisheriger Nachweis nicht übertragbar.
+- Export: neue Auflösung, Upscaling-/Crop-Strategie, Zielformat oder relevante Einstellungen -> betroffene Qualität erneut prüfen.
+- Gleiches freigegebenes Setup darf ohne redundante Wiederholung genutzt werden, wenn die konkrete Anforderung innerhalb des nachgewiesenen Gültigkeitsbereichs liegt und keine neuen Hinweise auf Fehler vorliegen. Jede Episode benötigt weiterhin Gate 2/3 für tatsächliche Inputs und Gate 4/5 für das tatsächliche Ergebnis.
+- Bei unklarem Unterschied oder ungenügender Vergleichbarkeit als OFFEN behandeln; einmalige gute Ausgabe nicht als statistische Erfolgsrate oder Garantie interpretieren. Die Zahl weiterer Vergleichsversuche richtet sich nach Erkenntnisbedarf und Nutzerfreigabe, kein pauschales Kostenlimit.
+
+6. AUSFÜLLBARE VORLAGE (PRO TESTDATENSATZ)
+
+Test-ID / Versuch / Datum:
+Kategorie(n) T00–T08:
+Testzweck / geplante Handlung / wesentliche Kriterien:
+Genehmigte Testdurchführung (Nutzer, Datum, Umfang); Kosten-/Aufwandsrahmen sofern vereinbart:
+Explizit offene Prüfgegenstände / übrige Voraussetzungen:
+Figuren / Character-Sheet-Version und Quelle / Zusatzreferenzen / Freigaben / Rechte:
+HappyWan-Modell, Frontend, Modus, Assetnamen und tatsächliche Mapping-Reihenfolge:
+Global-Prompt-Version / vollständiger Prompt-Pfad oder archivierter Wortlaut / Zeichenanzahl:
+Parameter (Dauer, Auto/Custom, Seitenverhältnis, Auflösung, Audio, weitere):
+ElevenLabs-Modell / Voice ID / Einstellungen / Originaldateien, Formate, Größen, Laufzeiten:
+Sprecher-/Zeitplan (ggf. Start, Ende, Pausen, Überlappungen) / gesamte Audioreferenzdauer:
+Eingabe- und Ausgabedateien, Versionskennung oder SHA-256:
+Tatsächliche Generierung/Outputdauer/Auflösung/fps/Audio / Kosten & Aufwand soweit erhoben:
+Auswertung je Kriterium (BESTANDEN / NICHT BESTANDEN / NICHT ANWENDBAR / NICHT BEURTEILBAR), konkrete Beobachtungen und ggf. Timecode:
+Kritische Fehler:
+Kosmetische Fehler:
+Korrektur oder bewusste zulässige Einzelfallentscheidung; erneute Sichtung:
+A/B-Nutzen (ggf.):
+Gesamtstatus (OFFEN / IN PRÜFUNG / BESTANDEN / NICHT BESTANDEN):
+Gültigkeitsbereich (Figur, konkrete Referenzen, Modell/Frontend, Modus, Audioaufbau, Parameter, Szenenumfang):
+Nicht getestete Bereiche / relevante Änderungen mit Wiederholungsbedarf:
+Nutzerfreigabe und Datum (oder OFFEN):
+Ablage-/Testnachweis im Character Catalog / Sketch und Assetreferenzen:
+
+7. STARTSTAND UND VORPRODUKTIONSPLAN
+
+Stand 29.12.2026: T00 teilweise vorbereitet; Core-Cast-Gruppenbild als Nutzer-Upload Unknown-2.png gesichtet. Die jeweils sieben Referenzbilder v1.0 von Tom, Lisa, Grandma und Doc wurden erzeugt, visuell geprüft und durch den Nutzer freigegeben (Character Catalog §3/4 und jeweiliges Archivmanifest). Grandmas größerer Haarknochen wurde vor Freigabe benannt; die individuelle visuelle Identität und sechs Zusatzreferenzen sind freigegeben. Lisas neues Character Sheet einschließlich voluminöserer Hochsteckfrisur und größerer Knochenhaarspange bzw. Accessoires wurde ausdrücklich als neue Identitätsbasis akzeptiert; die Zahnform und nicht sichtbare Rückseite wurden in den Zusatzreferenzen plausibel ergänzt und mit freigegeben. Docs etwas helleres und voluminöseres Haar sowie der Verzicht auf die Spritze als szenenbezogene Requisite wurden vor der Freigabe benannt; die individuelle visuelle Identität und alle sechs Zusatzreferenzen sind freigegeben. Die zuvor nicht sichtbare Rückenpartie wurde plausibel ergänzt. Zusätzlich sind die sieben Referenzen von Ben und Zoe (eigenständige Identitäten, siehe Character Catalog v2.10) sowie Chief (Core-Cast-Position 6, siehe §11) jeweils v1.0 visuell freigegeben. Bei teilweise verdeckten Fingern bleiben diese Merkmale nicht beurteilbar; die dynamische Beurteilung bleibt bei allen sieben Erwachsenen offen. Rechte, HappyWan-Registrierung, Stimmen und tatsächliche Tool-Funktionen sind noch nicht belegt. T00 bleibt OFFEN, T01–T08 OFFEN; keine HappyWan-Testgenerierungen oder ElevenLabs-Testaudio durchgeführt. Sämtliche regulären Ensemble-Produktions- und Uploadfreigaben bleiben offen.
+
+Startfokus nach Nutzerentscheidung vom 29.12.2026: Tom, Lisa, Ben, Zoe, Grandma, Chief und Doc. Max und Mia bleiben feste Ensemblefiguren, ihre Vorproduktion ist zunächst zurückgestellt. Alle sieben Erwachsenen im Startfokus besitzen eine vollständig visuell freigegebene Referenzmappe v1.0. Nutzungsrechte, HappyWan-Registrierung, Stimmen und sämtliche relevanten praktischen Tests bleiben OFFEN. Bestehende Standbildfreigaben bleiben unverändert gültig, soweit deren Gültigkeitsbereich reicht.
+
+Vorgesehener Pilot, kein bereits genehmigter kostenpflichtiger Test:
+1. Tom: Core-Cast-Abgleich, Character Sheet, Kostümschnitt und sechs Zusatzreferenzen visuell freigegeben. Nutzungsrechte bestätigen und HappyWan-Registrierung nachweisen; ausschließlich freigegebene PNG v1.0 aus dem Archiv verwenden und nur benötigte Zusatzreferenzen zur jeweiligen Testaufgabe einsetzen. Historische Entwürfe und erste fehlerhafte Handreferenz nicht verwenden.
+2. Visuelle T01-Testhandlung planen: Tom betrachtet im Studio/Höhlenraum einen neutralen Gegenstand, dreht sich kontrolliert, zeigt eine offene Hand und wechselt von neutraler zu erstaunter Mimik. Keine Sprechrolle erforderlich. Testumfang und tatsächliche Assets vor ausführbarem Testprompt bestätigen.
+3. Eleven-v4-Stimmprobe auswählen und anhören. T03-Testdialog-Vorschlag (nicht freigegeben): "Hold on. That was my idea." Kurze Pause/visuelle Reaktion einplanen; tatsächliches Audio und Zeitplan abwarten. Bei Bedarf geeignete Länge/Padding prüfen.
+4. Lisa als zweite Figur: Character Sheet und sechs Zusatzreferenzen visuell freigegeben (29.12.2026). Rechte, Registrierung, Einzelidentität T01, Stimme und ggf. T03 absichern; danach T02/T04 mit Tom und Lisa nach ausdrücklicher Testfreigabe planen. Dieselbe Dialogaufnahme für getrennte und montierte A/B-Spuren nutzen.
+5. T05–T08 im Anschluss nach konkretem Bedarf prüfen. Freigabestatus je Test, Figur und betroffenem Workflow aktualisieren.
+6. Grandma: sieben Bildreferenzen v1.0 freigegeben (29.12.2026). Rechte, Registrierung, Einzelidentität T01 und Zusatzreferenz-Nutzentests absichern; bei Sprechrollen feste Stimme auswählen, freigeben, T03 durchführen und konkreten Dialogtrack prüfen. Keine Ausführung ohne ausdrückliche Testfreigabe.
+7. Doc: sieben Bildreferenzen v1.0 freigegeben (29.12.2026). Rechte, Registrierung, Einzelidentität T01 und Zusatzreferenz-Nutzentests absichern; bei Sprechrollen feste Stimme auswählen, freigeben, T03 durchführen und konkreten Dialogtrack prüfen. Keine Ausführung ohne ausdrückliche Testfreigabe.
+
+8. Chief, Ben und Zoe: Je sieben Bildreferenzen v1.0 visuell freigegeben. Chief wurde direkt aus dem Core-Cast-Bild abgeleitet; Ben und Zoe besitzen eigenständig entwickelte, freigegebene Identitätsvorlagen. Rechte und tatsächliche Registrierung prüfen; nur die finalen freigegebenen Referenzen verwenden. Relevante visuelle Tests und bei Sprechrollen Stimm-/Audio- und LipSync-Tests mit dokumentiertem Gültigkeitsbereich durchführen. Geeignete Mehrsprecher-Konstellationen beider Paare nur bei konkretem Erkenntnisbedarf und nach ausdrücklicher Testfreigabe prüfen. Max und Mia derzeit nicht zur Vorproduktion vorsehen.
+
+Beispielhandlungen und englische Testdialoge sind Entwürfe. Kein ausführbarer HappyWan-Prompt, solange notwendige Eingaben, Rechte, Parameter und Testfreigabe nicht bestätigt sind. Keine laufenden Kosten auslösen.
+
+8. VISUELLE REFERENZABNAHME LISA (STANDBILDER, KEIN HAPPY WAN-TEST)
+
+Abnahme-ID: SA-C102-REF-v1.0 | Datum: 29.12.2026
+Prüfgegenstand: sieben tatsächlich erstellte PNG-Referenzen. Core-Cast-Position 2; Tom-Mappe nur Layout, Studio, Licht und Material. Nutzerfreigabe Character Sheet ausdrücklich („Ja, Freigabe erteilt. Behalte die neue Frisur und Accessoires bei“); abschließende visuelle Freigabe der sechs Zusatzreferenzen ausdrücklich („Freigabe erteilt“).
+Sichtprüfungsbefund je Referenz: siehe Freigabe-und-Manifest.txt und Character Catalog v2.5. Vier Finger einschließlich Daumen im Hand Reference Sheet beidseitig eindeutig sichtbar; teilweise verdeckte Finger anderer Ansichten NICHT BEURTEILBAR. Zähne im Expression Sheet sichtbar und plausibel konsistent; in geschlossenen Mundstellungen nicht beurteilbar. Ausgangsbild zeigte weder Zahnform noch Rückseite vollständig; diese Details wurden plausibel ergänzt und visuell freigegeben. Keine weiteren erkennbaren kritischen Bildabweichungen.
+Abnahmeumfang: ausschließlich visuelle Identität und die sieben konkreten Standbilder v1.0, einschließlich freigegebener Frisur- und Accessoireänderung. Keine praktische technische Abnahme. Rechteprüfung, HappyWan-Registrierung, Modell-/Frontendstand, ElevenLabs-Stimme und alle relevanten Tests (T00–T08) OFFEN. Keine reguläre Produktions-/Uploadfreigabe.
+
+9. VISUELLE REFERENZABNAHME GRANDMA (STANDBILDER, KEIN HAPPY WAN-TEST)
+
+Abnahme-ID: SA-C105-REF-v1.0 | Datum: 29.12.2026
+Prüfgegenstand: sieben tatsächlich erstellte PNG-Referenzen. Core-Cast-Position 5 (Unknown-2(2).png, bytegleich mit Original); freigegebenes Tom-Character-Sheet nur Layout, Studio, Licht und Material. Nutzerfreigabe des Character Sheets ausdrücklich („Freigabe erteilt“); abschließende visuelle Freigabe sämtlicher sieben Referenzen ausdrücklich („Freigabe erteilt“).
+Prüfverfahren: Sichtprüfung der konkreten Standbilder mit freigegebenem Grandma-Character-Sheet und Abgleich mit ursprünglicher Core-Cast-Vorlage; Sichtprüfungsbefunde je Datei im Freigabe-und-Manifest.txt und Character Catalog v2.6.
+Ergebnis: VISUELLE BILDFREIGABE ERTEILT. Identität, Silhouette, Frisur, Brille, Schmuck, Grundkleidung und Materialstil konsistent. Die sichtbaren Finger im Hand Reference Sheet sind jeweils exakt drei Finger plus Daumen, spiegelgerechte Orientierung der gleichen linken Hand (automatischer Library-Titel nennt rechte Hand); teilweise verdeckte Finger NICHT BEURTEILBAR. Zähne im Expression Sheet sichtbar und plausibel konsistent; Zahnform und Rückseite waren im Core-Cast-Bild nicht vollständig sichtbar und wurden für die Referenzen plausibel ergänzt und visuell freigegeben. Nicht sichtbare Zahnreihen und dynamische Mundanatomie NICHT BEURTEILBAR. Geringe Variationen des Fellmusters; größerer Haarknochen bei erster Freigabe ausdrücklich benannt. Keine weiteren erkennbaren kritischen Bildabweichungen.
+Gültigkeitsbereich: ausschließlich die sieben freigegebenen Standbilder v1.0. Keine Aussage über praktische HappyWan-Konsistenz, LipSync, Stimmidentität oder Wirksamkeit zusätzlicher Referenzen.
+Offen: Nutzungsrechte, HappyWan-Registrierung/Assetnamen, Modell-/Frontendstand, ElevenLabs-v4-Stimme, relevanter Dialogtrack und sämtliche relevanten T00–T08-Tests. Keine reguläre Produktions-/Uploadfreigabe.
+
+
+10. VISUELLE REFERENZABNAHME DOC (STANDBILDER, KEIN HAPPY WAN-TEST)
+
+Abnahme-ID: SA-C107-REF-v1.0 | Datum: 29.12.2026
+Prüfgegenstand: sieben tatsächlich erstellte PNG-Referenzen. Core-Cast-Position 7 (Unknown-2(3).png, bytegleich mit Original); Character Sheet direkt daraus erzeugt; ausschließlich das freigegebene Doc-Character-Sheet als Identitätsbasis für alle sechs Zusatzreferenzen. Nutzerfreigabe des Character Sheets ausdrücklich („Freigabe erteilt“); abschließende visuelle Freigabe aller sieben Referenzen ausdrücklich („Freigabe erteilt“).
+Prüfverfahren: Sichtprüfung der konkreten Standbilder mit freigegebenem Doc-Character-Sheet und Abgleich mit ursprünglicher Core-Cast-Vorlage; Dateihashes, Größen und Sichtprüfungsbefunde je Datei im Freigabe-und-Manifest.txt und Character Catalog v2.7.
+Ergebnis: VISUELLE BILDFREIGABE ERTEILT. Gesicht, Silhouette, Frisur, Schnurrbart, Stirnreflektor, Stethoskop, Arzttasche, Grundkleidung und Studio-/Materialstil stimmig. Im Hand Reference Sheet exakt drei Finger plus Daumen in beiden Ansichten eindeutig sichtbar; sichtbare Hand im Seitenprofil vierstellig; teilweise verdeckte oder überlagerte Finger NICHT BEURTEILBAR. Zähne in offenen Mundstellungen plausibel konsistent; nicht sichtbare Zahnreihen und dynamische Mundanatomie NICHT BEURTEILBAR. Leicht helleres, voluminöseres Haar gegenüber der Core-Cast-Vorlage sowie Verzicht auf die szenenbezogene Spritze vor erster Freigabe benannt; Rückseite und nicht vollständig sichtbare anatomische Details plausibel ergänzt. Keine weiteren erkennbaren kritischen Bildabweichungen.
+Gültigkeitsbereich: ausschließlich die sieben freigegebenen Standbilder v1.0; keine Aussage über praktische HappyWan-Konsistenz, LipSync, Stimmidentität oder Wirksamkeit zusätzlicher Referenzen.
+Offen: Nutzungsrechte, HappyWan-Registrierung/Assetnamen, Modell-/Frontendstand, ElevenLabs-v4-Stimme, relevanter Dialogtrack und sämtliche relevanten T00–T08-Tests. Keine reguläre Produktions-/Uploadfreigabe.
+
+
+11. VISUELLE REFERENZABNAHME CHIEF (STANDBILDER, KEIN HAPPY WAN-TEST)
+
+Abnahme-ID: SA-C106-REF-v1.0 | Datum: 29.12.2026
+Prüfgegenstand: sieben tatsächlich erstellte PNG-Referenzen. Core-Cast-Position 6 (Unknown-2(7).png, bytegleich mit Original); Character Sheet direkt daraus erzeugt; ausschließlich das freigegebene Chief-Character-Sheet als Identitätsbasis für alle sechs Zusatzreferenzen. Korrigierte Endfassungen von Back View, Face Close-up und Body Pose Sheet. Nutzerfreigaben ausdrücklich („Freigabe erteilt“ für Character Sheet und für vollständige Mappe).
+Prüfverfahren: Sichtprüfung aller konkreten Standbilder und Abgleich mit freigegebenem Chief-Character-Sheet sowie ursprünglicher Core-Cast-Vorlage; verifizierte Maße und SHA-256-Prüfsummen in Freigabe-und-Manifest.txt und Character Catalog v2.11.
+- Character Sheet: Character Sheet visuell ausdrücklich freigegeben am 29.12.2026; Kopfschmuck etwas größer als Core-Cast-Quelle; verdeckte Finger und Zähne nicht vollständig beurteilbar.
+- Side View: Exaktes Seitenprofil; vier sichtbare Finger (3 + Daumen); abgewandte Hand und Zähne nicht beurteilbar. Knochenperspektive zeigt unterschiedliche sichtbare Höhen; räumliche Position aus Einzelansichten nicht verifizierbar.
+- Back View: Korrigierte Fassung; asymmetrischer Kopfschmuck in Rückansicht seitenverkehrt zur Front. Rückseitige Fellzeichnung, Haarverlauf und Kleidungsdetails aus Vorderansicht konservativ ergänzt, da nicht abgebildet. Geschlossene Hände nicht vollständig beurteilbar, Gesicht unsichtbar.
+- Face Close-up: Korrigierte Fassung; asymmetrischer Kopfschmuck und Identitätsmerkmale konsistent. Geschlossener Mund, Zähne nicht sichtbar.
+- Expression Sheet: Sechs Ausdrücke im vorgeschriebenen 3×2-Raster; sichtbare Zahnform und Farbe, Mund und Zunge plausibel konsistent; Zahnform ergänzt, da im Character Sheet nicht sichtbar.
+- Body Pose Sheet: Korrigierte Sitzpose; drei Finger plus Daumen an beiden sitzenden Händen und sichtbar in Schulterzuckpose. Verdeckte oder überlagerte Finger beim Gehen und bei verschränkten Armen nicht vollständig beurteilbar. Grauer neutraler Sitzblock als notwendige Posenstütze.
+- Hand Reference Sheet: Rechte Hand, Handfläche und Handrücken; je drei Finger plus Daumen, anatomisch passende spiegelbildliche Daumenposition, kurze Nägel und Lederband konsistent.
+Ergebnis: VISUELLE BILDFREIGABE ERTEILT. Gesicht, Silhouette, Frisur, Vollbart, Kopfschmuck, Schmuck, Grundkleidung und Studio-/Materialstil stimmig. Größerer Kopfschmuck gegenüber Core-Cast vor Freigabe benannt und akzeptiert. Asymmetrischer Kopfschmuck im Porträt und der Rückansicht korrigiert, Sitzhände in korrigierter Endfassung vierstellig. Verdeckte oder überlagerte Finger sowie unsichtbare Zähne NICHT BEURTEILBAR. Rückseite und Zahnform auf Basis der Vorlage plausibel ergänzt; räumliche Übereinstimmung der Knochenpositionen und dynamische Mundanatomie nicht verifiziert. Keine weiteren erkennbaren kritischen Bildabweichungen.
+Gültigkeitsbereich: ausschließlich die sieben konkreten, visuell freigegebenen Standbilder v1.0; keine Aussage über praktische HappyWan-Konsistenz, LipSync, Stimmidentität oder Wirksamkeit zusätzlicher Referenzen.
+Offen: Nutzungsrechte, HappyWan-Registrierung/Assetnamen, Modell-/Frontendstand, ElevenLabs-v4-Stimme, relevanter Dialogtrack und sämtliche relevanten T00–T08-Tests. Keine reguläre Produktions-/Uploadfreigabe.

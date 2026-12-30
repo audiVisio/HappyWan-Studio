@@ -1,0 +1,58 @@
+STONE AIGE – BRAND BIBLE
+Version 2.4 | 29.12.2026 | Erweitertes Ensemble und Startfokus auf Erwachsene
+
+1. MARKENIDENTITÄT
+
+Markenname: Stone Aige
+Handle: @stoneaige (YouTube und TikTok gesichert).
+Die Schreibweise Stone Aige macht das Wortspiel aus Stone Age und AI lesbar. Ein offizieller Claim ist noch nicht festgelegt.
+Stone Aige ist eine eigenständige, KI-gestützte animierte Comedy-Marke mit einer unverwechselbaren, stilisierten Steinzeitwelt. Moderne menschliche Probleme, Berufe, Beziehungen, Technologien und gesellschaftliche Strukturen treffen auf eine archaische visuelle Welt. Historische Genauigkeit ist nicht erforderlich.
+
+2. VISION UND POSITIONIERUNG
+
+Stone Aige wird als übergeordnetes Comedy-Universum entwickelt, vergleichbar mit einem Comedy-Sender mit unterschiedlichen Sendungsformaten unter einer gemeinsamen Marke. Kurze, pointierte Sketche sind der Ausgangspunkt. Die Steinzeitwelt und ein festes, erweiterbares Comedy-Ensemble mit vertrauten Gesichtern und Stimmen bilden gemeinsam die zentralen Wiedererkennungsmerkmale. Sketche können unabhängig voneinander funktionieren; zusammenhängende Geschichten sind ebenfalls möglich.
+Die Entwicklung orientiert sich an kreativen Möglichkeiten, tatsächlichen Produktionsresultaten und Publikumsreaktionen. Keine vorzeitige Festlegung auf ein starres Serienkonzept.
+
+3. ZIELGRUPPE UND SPRACHE
+
+Internationales Comedy-Publikum. Der Humor darf erwachsen, bissig, absurd und schwarz sein; die Marke ist nicht als Kinderunterhaltung positioniert. Eine feste Alterszielgruppe ist noch nicht beschlossen. Die Eignung einzelner Episoden für Altersgruppen, Plattformen und Werbung wird separat beurteilt.
+Produktionen, Dialoge und Veröffentlichungen zunächst auf Englisch (US). Kommunikation und kreative Abstimmung mit dem Nutzer auf Deutsch. Weitere Sprachfassungen erst später nach gesonderter Entscheidung; keine Einschränkung der kreativen Gestaltung zugunsten einer möglichen Synchronisation.
+
+4. HUMORISTISCHE IDENTITÄT
+
+Bissige Gesellschaftssatire, Ironie, Sarkasmus, schwarzer Humor, absurde Situationen, Fehlleitungen und überraschende Pointen prägen die Marke. Themen sind frei wählbar. Keine einseitige politische Ausrichtung als redaktioneller Grundsatz (Vorschlag zur Freigabe).
+Cyanide & Happiness und ASDF-Movies dienen als Inspiration für Humor, Dramaturgie und Erzählgeschwindigkeit. Keine Übernahme fremder Figuren oder unverwechselbarer Geschichten. Eigene Sketche entwickeln.
+Leitprinzip: Erst die Pointe, dann die passende Besetzung. Details siehe StoneAige-Comedy-Guide.txt.
+
+5. VISUELLE IDENTITÄT
+
+Hochwertige 3D-Claymation-Ästhetik, haptische Knetoberflächen, überzeichnete Proportionen, ausdrucksstarke Gesichter, organische Formen und filmische Beleuchtung. Orange-gelbes Tierfell mit unregelmäßigen dunkelbraunen Flecken ist das charakteristische Kleidungsmaterial. Moderne Rollen werden durch die Steinzeitästhetik interpretiert.
+Stone Aige soll möglichst bereits am ersten Bild erkennbar sein. Verbindliche Details stehen in StoneAige-Style-Bible.txt und StoneAige-Global-Prompt-v2.2.txt.
+
+6. WELT UND CHARAKTER-MANIFEST
+
+Stone Aige nutzt ein hybrides Casting-System mit einem bevorzugt eingesetzten festen Hauptensemble: Tom, Lisa, Max, Mia, Grandma, Chief, Doc, Ben und Zoe (neun Figuren). Das aktive Startensemble umfasst die sieben Erwachsenen Tom, Lisa, Ben, Zoe, Grandma, Chief und Doc. Max und Mia bleiben konzeptionell Teil des Ensembles, werden zunächst nicht eingesetzt und können nach Nutzerentscheidung später aktiviert werden. Weitere feste Figuren können bei Bedarf hinzukommen. Das Ensemble ist als Konzept beschlossen; die vollständigen individuellen Referenzmappen und Stimmen sind je nach tatsächlichem Assetstand fertigzustellen, freizugeben und zu testen. Reguläre Einsätze setzen die relevanten, bestandenen Konsistenztests voraus; Konzeptfreigabe ist keine Produktionsfreigabe. Der tatsächliche Stand je Figur wird im Character Catalog dokumentiert; vorhandene Entwürfe sind keine freigegebenen Assets. Das Test- und Abnahmeprotokoll regelt Nachweis und Übertragbarkeit technischer Freigaben. Es gibt keine feste Einsatzquote und keinen Zwang, sämtliche Hauptfiguren in jedem Sketch zu verwenden.
+Die zwei befreundeten Nachbarpaare Tom/Lisa und Ben/Zoe schaffen wiederkehrende Beziehungskonstellationen. Tom (Pragmatiker) und Ben (Idealist) sind beste Freunde; Lisa (Strategin) und Zoe (Impulsgeberin) verstehen sich hervorragend. Wechselnde Allianzen, unterschiedliche Rollen und unerwartete Verhaltensweisen bleiben möglich. Die Beziehungen sind ein komisches Angebot, keine verpflichtende Serienkontinuität.
+Archetypen statt Psychogramme: Jede Hauptfigur besitzt eine leicht erkennbare komische Grundhaltung, aber keine starre Biografie oder verpflichtende Charakterentwicklung. Rule of Funny: Die Pointe hat Vorrang vor psychologischer Konsistenz. Intelligenz, Verhalten, Beruf, emotionale Reaktion und Beziehungen dürfen variieren, wenn die Geschichte es verlangt. Bewusste Erwartungsbrüche sind willkommen.
+Harte Anker sind die visuelle Identität (Gesicht, Proportionen, Alter, Haare, charakteristische Kleidung) und die akustische Identität (fest zugeordnete ElevenLabs-Stimme). Sprechtempo, Tonfall und Emotion dürfen sich situationsgerecht verändern; ein erkennbarer Grundklang und typische Sprechweise bleiben erhalten. Abweichungen von der Identität nur nach ausdrücklicher Freigabe. Die Rule of Funny hebt diese Anker nicht auf.
+Jede wiederkehrende Figur erhält eine einheitliche vollständige Referenzmappe als angestrebten Standard: Character Sheet und sechs darauf aufbauende Zusatzreferenzen gemäß Style Bible, Abschnitt 8, sowie eine feste ElevenLabs-v4-Stimme und eine eindeutige HappyWan-Registrierung für Hauptfiguren. Nur produktionsrelevante Referenzen einsetzen. Der Nutzen einzelner Zusatzreferenzen ist praktisch zu testen. Grundprinzip: Maximale Identitätskonsistenz bei maximaler schauspielerischer Freiheit.
+Casting: Zuerst passende Figuren aus dem aktiven Startensemble im Character Catalog prüfen; Max und Mia zunächst nicht besetzen. Wenn eine neutrale Gegenfigur, eine neue Silhouette oder eine besondere Rolle nötig ist, neue Nebenfiguren frei gestalten. Erfolgreiche Nebenfiguren können nach Nutzerfreigabe in das feste Ensemble aufgenommen werden. Jede einzelne Geschichte soll grundsätzlich ohne Vorwissen funktionieren.
+
+7. CONTENT- UND KANALSTRATEGIE
+
+YouTube und TikTok sind die primären Kanäle. YouTube bietet sowohl eigenständige Videos und Compilations im Querformat als auch Shorts; TikTok erhält geeignete vertikale Fassungen. Instagram und X sind optionale spätere Erweiterungen.
+Mögliche Formate: sehr kurze absurde Sketche, Sketch-Compilations, Nachrichtensatire, zusammenhängende Comedy-Geschichten und experimentelle Formate. Wortlose Gags sind ebenfalls möglich. Alle Formate teilen die visuelle Identität. Ein rotierender monatlicher Programmplan ist eine Testidee, keine feste Verpflichtung.
+Details siehe StoneAige-Publishing-Guide.txt.
+
+8. PRODUKTIONSPHILOSOPHIE
+
+KI-gestützte Produktion mit HappyWan als regulärem Video-, Animations-, LipSync- und Soundwerkzeug. ElevenLabs v4 ist für die Dialoge fester Ensemblefiguren regulärer Bestandteil des Workflows; einmalige Nebenfiguren dürfen HappyWan-Stimmen erhalten. Möglichst viel kreative Freiheit bei konsistenter visueller Identität und geringem notwendigem Produktionsaufwand. Standardansatz: Querformat-Master, lokale Nachbearbeitung und vertikale Ableitungen statt doppelter Generierung. Technische Details siehe StoneAige-Production-Guide.txt.
+
+9. WACHSTUM UND MONETARISIERUNG
+
+Priorität ist der Aufbau einer wiedererkennbaren Marke und eines Publikums. Formate, Figuren und Running Gags anhand von kreativer Qualität und tatsächlichen Ergebnissen entwickeln. Keine Erfolgsgarantien, starren Wachstumsziele oder vorab festgelegten Monetarisierungsmodelle. Konkrete Entscheidungen folgen nach ausreichenden Erfahrungswerten.
+
+10. DOKUMENTENHIERARCHIE UND WEITERENTWICKLUNG
+
+Die Brand Bible definiert die strategische Ausrichtung; Style Bible, Comedy Guide, Production Guide, Publishing Guide und Character Catalog konkretisieren ihre jeweiligen Fachbereiche. Der separate Global Prompt ist die verbindliche englische Stilvorgabe für HappyWan. HappyWan-Quick-Reference-v4.0.txt ist die technische Routinegrundlage; HappyWan-Practical-Guide.txt ist bei technischen Unklarheiten und Konflikten maßgeblich. Elevenlabs-V4-Guide.txt regelt die technischen Möglichkeiten zur regulären externen Sprachproduktion für Ensemblefiguren; ausdrücklich modellspezifische Eleven-v4-Hinweise haben Vorrang. Die freigegebenen Stone-Aige-Regeln bestimmen den projektbezogenen Einsatz. StoneAige-Test-und-Abnahmeprotokoll.txt konkretisiert die technische Grundvalidierung und die Fehler-/Freigabelogik des Production Guide; keine eigenständige Änderung von technischen Modellgrenzen oder kreativen Standards.
+Neuere ausdrückliche Nutzerentscheidungen haben Vorrang. Bei Widersprüchen keine eigenmächtigen Änderungen verbindlicher Regeln vornehmen. Neue Empfehlungen und offene Entscheidungen sind bis zur Freigabe nicht verbindlich. Änderungen versionieren. Version 2.3 ergänzt den Abnahmenachweis und ersetzt Version 2.2 dieser Datei. Noch offene Entscheidungen und praktische Testergebnisse bleiben als solche gekennzeichnet.

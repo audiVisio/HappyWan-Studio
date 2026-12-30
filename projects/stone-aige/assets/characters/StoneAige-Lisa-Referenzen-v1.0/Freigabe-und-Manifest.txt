@@ -1,0 +1,85 @@
+STONE AIGE – LISA: FREIGABE UND MANIFEST
+Referenzmappe v1.0 | SA-C102 | 29.12.2026
+Status: VOLLSTÄNDIG VISUELL FREIGEGEBEN (7 von 7 Standbildern)
+Archiv: StoneAige-Lisa-Referenzen-v1.0.zip
+
+1. QUELLEN UND FREIGABE
+- Ausgangsidentität: vom Nutzer bereitgestelltes Stone-Aige-Core-Cast-Gruppenbild (Unknown-2(1).png; zweite Figur von links, Lisa).
+  Library-ID: libfile_d4618e69bc348191acd4f9c30f665701
+  SHA-256: 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b
+  Bytegleich mit dem im Projektkatalog dokumentierten Core-Cast-Bild Unknown-2.png.
+- Stil/Layout: Toms freigegebene Referenzmappe v1.0, ausschließlich Bildaufbau, neutraler Studiohintergrund, Beleuchtung und Materialästhetik. Keine Übernahme seiner Identität oder Kleidung.
+- Verfahren: ChatGPT-Bildgenerierung; zuerst Character Sheet direkt aus Core-Cast-Referenz, dann sechs Zusatzreferenzen jeweils auf Basis des freigegebenen Character Sheets. Alle sieben tatsächlich erzeugten PNG unverändert kopiert.
+- 29.12.2026, erste Freigabe: Nutzer ausdrücklich: „Ja, Freigabe erteilt. Behalte die neue Frisur und Accessoires bei“.
+  Akzeptierte Abweichung vom Core-Cast-Bild: etwas voluminösere rotbraune Hochsteckfrisur und größere cremefarbene Knochenhaarspange; neue Frisur und Accessoires verbindlich beibehalten. Fachliche Grundlage für alle Zusatzbilder ist das freigegebene Sheet.
+- 29.12.2026, abschließende Freigabe: Nutzer ausdrücklich „Freigabe erteilt“ auf die Frage nach abschließender visueller Freigabe der vollständigen Mappe.
+- Geltungsbereich: visuelle Identitäts-/Bildfreigabe der konkreten sieben PNG v1.0; keine Nutzungsrechts-, technische Produktions- oder Uploadfreigabe.
+
+2. BILDDATEIEN
+Alle Dateien: PNG, v1.0, FREIGEGEBEN (visuell durch Nutzer am 29.12.2026), Rechteprüfung OFFEN.
+Library-Originalnamen und IDs entsprechen den gemeldeten Erstellungsnachweisen. Hashes beziehen sich auf die lokal erzeugten, unverändert archivierten PNG.
+
+Character Sheet
+  Datei: StoneAige-Character-Lisa.png
+  Bildgröße: 1671×941 px | 2206549 Byte
+  SHA-256: f1e12f29770bbf75dcf42a0f46131de1d41521b23b84257026bc2bd7443bc94c
+  Library-Original: Lisa: Steinzeit-Charakterbogen.png | libfile_46c870d9acb08191a56899127f0038cb
+  Sichtprüfung: Porträt, Frontal- und 3/4-Ganzkörperansicht. Hochsteckfrisur etwas voluminöser, Knochenhaarspange größer als im Core-Cast-Bild; vom Nutzer ausdrücklich übernommen. Finger teilweise verdeckt; Zähne nicht sichtbar.
+
+Side View
+  Datei: StoneAige-Lisa-Side-View.png
+  Bildgröße: 1024×1536 px | 1813928 Byte
+  SHA-256: 25eff414694339dc1487fcc1ad3eeb5593ec16cf167d8a7668606cad63ea5872
+  Library-Original: Lisa im handgefertigten Seitenprofil.png | libfile_f1966747341081918319a8f65379311a
+  Sichtprüfung: Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt. Zähne nicht sichtbar.
+
+Back View
+  Datei: StoneAige-Lisa-Back-View.png
+  Bildgröße: 1086×1448 px | 1875888 Byte
+  SHA-256: 7f1ec3cdb7584ecebc3fd873d5c1d02b92ca699d25a03a1e3898df00ff27fcf4
+  Library-Original: Lisa in Rückansicht im Fellkleid.png | libfile_c512c4eb256c81918c4cf948b035f1f2
+  Sichtprüfung: Ganzkörper-Rückenansicht; Rückseite der Hochsteckfrisur, Fellkleid und Gürtel plausibel ergänzt; kein dazu erfundener rückseitiger Frontverschluss. Finger durch Handhaltung teilweise verdeckt; Gesicht/Zähne nicht sichtbar.
+
+Face Close-up
+  Datei: StoneAige-Lisa-Face-Close-up.png
+  Bildgröße: 1254×1254 px | 2173017 Byte
+  SHA-256: 9d3d9dc3212f5674c4c2758a0bec69f4d7bd404c49e9c0bf75833ed2f355a7d1
+  Library-Original: Lisa im Tonlook mit Knochenhaarspange.png | libfile_f16b4dd609d481919d2dd3ba53fc9af0
+  Sichtprüfung: Frontales freundlich-neutrales Nahporträt mit geschlossenem Mund; Gesichtsmerkmale und Accessoires konsistent. Hände und Zähne nicht sichtbar.
+
+Expression Sheet
+  Datei: StoneAige-Lisa-Expression-Sheet.png
+  Bildgröße: 1536×1024 px | 2392720 Byte
+  SHA-256: c400a8a4796c64d580f3ad4790596ea7899b7e65b0e798a70b0587a6908ce9a8
+  Library-Original: Lisas sechs Gesichtsausdrücke.png | libfile_6cf2bfe4c82c8191b635c39dbf666229
+  Sichtprüfung: 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, laut lachend, wütend, erschrocken, skeptisch. Zähne und Zunge beim Lachen sichtbar; sichtbare Zahnform und Farbe über Ausdrücke plausibel konsistent. Zahnform war im Core-Cast-Bild und Character Sheet nicht sichtbar und wurde hier ergänzt. Hände nicht sichtbar; dynamische Konsistenz offen.
+
+Body Pose Sheet
+  Datei: StoneAige-Lisa-Body-Pose-Sheet.png
+  Bildgröße: 1774×887 px | 2182513 Byte
+  SHA-256: 725fe28eabe111b069001e72ab2231377652b9970c665e37a7ba3a454ad88ce3
+  Library-Original: Lisa: Vier Posen im Studioblatt.png | libfile_03cc07b25fa08191a792aed8d8690e7b
+  Sichtprüfung: Gehen, Sitzen, verschränkte Arme und Schulterzucken in einer Reihe. Identität und Grundkleidung konsistent. Sichtbare Handanatomie plausibel; durch Pose verdeckte Finger nicht abschließend beurteilbar. Zähne nicht sichtbar.
+
+Hand Reference Sheet
+  Datei: StoneAige-Lisa-Hand-Reference-Sheet.png
+  Bildgröße: 1672×941 px | 1909785 Byte
+  SHA-256: d6a1c075c5e524f3fa5e66c9aa30c023d232d821c89b41e885536c616f708c3f
+  Library-Original: Lisas rechte Hand in zwei Ansichten.png | libfile_01f10a48ee008191b0bad35254ed2d22
+  Sichtprüfung: Dieselbe rechte Hand: Handfläche links und Handrücken rechts, spiegelgerechte Daumenorientierung; jeweils genau drei Finger plus Daumen, stimmige Fingernägel und Hautästhetik. Keine andere Handanatomie behauptet.
+
+3. ZUSAMMENFASSUNG UND GRENZEN DER SICHTPRÜFUNG
+- Identität, Gesicht, Alter, Proportionen, Haut-/Haarmerkmale, neue Frisur, Accessoires, Grundkleidung, Studiohintergrund und Claymation-Materialästhetik: durch Sichtvergleich soweit sichtbar konsistent; keine weiteren erkennbaren kritischen Bildabweichungen.
+- Handreferenz: genau drei Finger plus Daumen pro Ansicht; spiegelgerechte Ansichten derselben rechten Hand. Partiell verdeckte Finger in anderen Referenzen bleiben NICHT BEURTEILBAR.
+- Expression Sheet: sechs vorgeschriebene Ausdrücke in korrekter Reihenfolge; sichtbare Zähne, Zunge und Mundanatomie plausibel konsistent. Zahnform und hintere Haar-/Kleidungsansicht waren in der Ausgangsvorlage nicht hinreichend sichtbar; plausible Ergänzungen, mit dieser Mappe visuell freigegeben. Dynamische Konsistenz nicht nachgewiesen.
+- Keine Schrift, Logos oder Wasserzeichen erkennbar. Keine nachträgliche Retusche oder Skalierung vorgenommen.
+
+4. PROJEKTSTATUS UND DATEIEN
+- Character Catalog: Version 2.5, aktualisiert für Lisa (Tom unverändert).
+- Test- und Abnahmeprotokoll: Version 1.2, aktualisierter Assetstatus und Standbild-Abnahme SA-C102-REF-v1.0.
+- Andere Projektregeln und Projektquellen bleiben unverändert. Die zwei aktualisierten TXT-Dokumente sind Ersatzkopien für die bestehenden Projektquellen; keine automatische Änderung der aktiven Projektquellen erfolgt.
+- Nutzungsrechte: OFFEN. HappyWan-Registrierung: OFFEN. ElevenLabs-Stimme inkl. Voice ID, Einstellungen und Hörprobe: OFFEN. Visueller und audiovisueller Konsistenztest: OFFEN. Zusatzreferenz-Nutzentests: OFFEN. T00–T08: OFFEN, keine HappyWan-Testgenerierung oder ElevenLabs-Testaufnahme ausgeführt.
+- Reguläre Produktion und Upload: NICHT FREIGEGEBEN. Vor regulärer Nutzung Rechte, Registrierung und relevante Tests gemäß Projektstandard absichern.
+
+5. TECHNISCHE ARCHIVPRÜFUNG
+Alle sieben archivierten PNG sind bytegleich mit den erzeugten Arbeitskopien. SHA-256 und Abmessungen geprüft. Zwei aktualisierte TXT-Projektquellen plus dieses Manifest enthalten.

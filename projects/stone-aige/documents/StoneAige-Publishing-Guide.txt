@@ -1,0 +1,72 @@
+STONE AIGE – PUBLISHING GUIDE
+Version 2.1 | 29.12.2026 | Vorläufige Risikoprüfung vor Generierung
+
+1. VERÖFFENTLICHUNGSSTRATEGIE
+
+Stone Aige ist eine übergeordnete Comedy-Marke mit mehreren möglichen Sendungsformaten. Ziel ist eine wiedererkennbare Marke mit internationalem Publikum, nicht ausschließlich eine Sammlung isolierter Shorts. Kreative Qualität, Wiedererkennbarkeit und nachhaltige Produktion haben Vorrang vor kurzfristiger Monetarisierung.
+Vertraute Hauptfiguren und Stimmen bilden neben der visuellen Welt einen zusätzlichen Markenanker. Die Frequenz bleibt flexibel, bis belastbare Erfahrungswerte zu Produktionskapazität und Zuschauerreaktionen vorliegen. Keine festen Reichweitenziele, Veröffentlichungstage oder Mindestfrequenzen ohne weitere Abstimmung.
+
+2. PLATTFORMEN
+
+YouTube (@stoneaige): Querformat-Videos, Sketch-Compilations, ggf. Specials sowie einzelne vertikale Shorts. Ein normales Querformat-Video kann bewusst kurz sein; eine Mindestlänge wird nicht allein aus dem Veröffentlichungsformat abgeleitet.
+TikTok (@stoneaige): geeignete vertikale Fassungen einzelner Sketche. Keine obligatorische Drehung des Smartphones und keine verzerrte Skalierung des Querformats.
+Instagram Reels und X: mögliche spätere Erweiterungen, keine derzeitige Pflicht. Aufwand, Publikumsstruktur und Nutzen zunächst prüfen.
+Bei Veröffentlichung aktuelle Plattformregeln, technische Anforderungen und jeweilige Video-Klassifizierung prüfen. Dieser Guide schreibt keine möglicherweise veralteten Plattformgrenzwerte fest.
+
+3. FORMATARCHITEKTUR
+
+Micro-Sketche: sehr kurze, unmittelbar verständliche Einzelgags. Dauer nach Pointe.
+Sketch-Compilations: mehrere eigenständige Sketche in einem 16:9-Video. Schnelle Übergänge oder bewusst harte Cuts können verbindendes Stilmittel sein; Wiederholungen und unnötige Übergangsanimationen vermeiden.
+Nachrichtensatire: mögliche wiederkehrende Sendung mit satirischem Studio und/oder Reportagen. Ein fester Moderator ist optional.
+Zusammenhängende Comedy-Geschichten: längere Erzählungen, ggf. aus mehreren konsistenten Segmenten. Eine künstliche Verlängerung nur zugunsten der Laufzeit vermeiden.
+Experimentelle Formate: z. B. Fake-Werbung, Pantomime oder neue Gagmechanismen. Erfolgreiche Experimente können später zu eigenen regelmäßigen Formaten werden.
+Alle Formate behalten dieselbe visuelle Markenidentität, können sich aber in Erzählweise und Länge unterscheiden.
+
+4. PROGRAMMPLAN (OPTIONALES TESTMODELL)
+
+Ein möglicher monatlicher Rhythmus aus der bisherigen Projektplanung:
+- Erster Dienstag: Compilation aus sehr kurzen, absurden Sketchen.
+- Zweiter Dienstag: satirisches Nachrichtenformat.
+- Dritter Dienstag: zusammenhängende Comedy-Geschichte.
+- Vierter Dienstag: experimentelles Format.
+Zwischen Hauptveröffentlichungen einzelne Sketche als YouTube Shorts und TikTok-Videos verwenden.
+Dieser Plan ist ein Vorschlag, kein bereits verbindlicher Kalender. In der Startphase kann ein einfacheres Programm aus Sketchen und Compilations effizienter sein. Den tatsächlichen Rhythmus anhand Qualität, Kapazität und Publikum festlegen. Wochentage, Uhrzeiten und Reihenfolge dürfen sich ändern.
+
+5. PRODUKTION EINMAL, VERÖFFENTLICHUNG MEHRFACH
+
+Regulär in 16:9 produzieren; Querformat-Master und vertikale Fassungen aus demselben Material erstellen (siehe Production Guide). Einzelne Sketche aus Compilations können separat veröffentlicht werden; umgekehrt können bereits veröffentlichte Einzelgags zu einer Compilation kombiniert werden. Keine verpflichtende Reihenfolge.
+Shorts und TikTok dienen auch als eigenständige Inhalte und mögliche Zugänge zur Marke. Sie müssen ohne Verweis auf das Hauptvideo verständlich funktionieren. Hinweise auf weitere Sketche oder Compilations nur, wenn sinnvoll und ohne die Pointe zu stören.
+Die Querformatfassung soll vollwertig bleiben. Vertikale Fassungen separat durch Schnitt und Reframing optimieren. Wenn eine Pointe nur im Querformat verständlich ist, keine mangelhafte Hochformatfassung erzwingen. Keine pauschale Pflicht zur Veröffentlichung jedes Sketches auf allen Plattformen.
+
+6. BRANDING UND VERÖFFENTLICHUNGSTEXTE
+
+Markenname Stone Aige, Handle @stoneaige auf YouTube und TikTok. Einheitlicher Kanalauftritt; Profilbild, Banner, Cover und ggf. Logo an die Style Bible anlehnen. Kein offiziell festgelegter Claim. Wasserzeichen, Position, Logoanimation, Titelgrafik und Themenmusik sind offen und nicht als vorhanden vorauszusetzen.
+Unnötige Intros vermeiden. Eine wiedererkennbare kurze Trennung zwischen Compilation-Sketchen ist optional und praktisch zu testen.
+Titel, Beschreibungen, Untertitel und Veröffentlichungsinhalte in Englisch (US). Titel kurz, aufmerksamkeitsstark, zutreffend und ohne Spoiler. Cover sollen die Neugier fördern, ohne die Auflösung zu verraten. Relevante Hashtags plattformspezifisch wählen, keine feste Hashtagzahl. Keine Wasserzeichen anderer Veröffentlichungsplattformen in finalen Uploads.
+Untertitel sind als Testoption sinnvoll, insbesondere bei Nutzung ohne Ton. Eine allgemeine Pflicht ist nicht beschlossen. Falls eingesetzt, lokal hinzufügen und in beiden Fassungen auf korrekte Sprecherzuordnung, Lesbarkeit, Timing und sichere Position außerhalb verdeckender Bedienelemente prüfen.
+
+7. VERÖFFENTLICHUNGSEIGNUNG UND RECHTE
+
+Kreative Qualität, Altersangemessenheit, Plattformtauglichkeit und Werbefreundlichkeit getrennt beurteilen. Schwarzer Humor ist Teil der Marke, rechtfertigt aber nicht automatisch jede Veröffentlichungsform. Bei sensiblen Inhalten den konkreten Kontext und die aktuell gültigen Regeln prüfen, ggf. Altersbeschränkung oder alternative Fassung vorschlagen. Freigegebene Dialoge und Pointen nicht eigenmächtig abändern. Vor kostenpflichtiger Generierung auf erkennbare Rechte-, Alters-, Plattform- und Werberisiken prüfen, insbesondere bei Max/Mia oder sensiblen Themen. Offene wesentliche Risiken vor Generierung klären; bei einer nicht zulässigen geplanten Darstellung eine andere Umsetzung abstimmen. Diese Vorprüfung ist weder eine Plattformfreigabe noch eine Garantie für spätere Monetarisierung; Gate 5 bleibt zwingend.
+Vor Veröffentlichung tatsächliche Fassung inklusive Bild, Ton, vollständiger Pointe, ggf. Untertitel, Bildausschnitt und Branding kontrollieren. Erforderliche KI-Kennzeichnungen nach aktuellen Plattformvorgaben setzen. Rechte an Referenzen, Musik, Stimmen und anderen Assets prüfen. Vor kommerzieller Nutzung die markenrechtliche Verfügbarkeit von Stone Aige sowie einschlägige Nutzungs- und Lizenzbedingungen der KI-Dienste prüfen. Gesicherte Handles ersetzen keine Markenrechtsprüfung. Keine rechtliche oder plattformbezogene Freigabe ohne Prüfung behaupten.
+
+8. PERFORMANCEANALYSE
+
+Bei ausreichender Datenlage plattformspezifisch auswerten:
+- Reichweite, Aufrufe, Impressionen bzw. verfügbare vergleichbare Kennzahlen.
+- Durchschnittliche Wiedergabedauer, Zuschauerbindung, Abschlussrate und verfügbare Hinweise auf Wiederholungsansichten.
+- Likes, Kommentare, Shares und gespeicherte Inhalte.
+- Abonnenten- und Followerwachstum, ggf. Übergänge zu weiteren Videos.
+- Bei YouTube-Querformat-Videos zusätzlich Klickrate und Wiedergabezeit, sofern verfügbar.
+Kennzahlen im Kontext von Format, Videolänge, Veröffentlichungszeit und Plattformdefinitionen interpretieren. Shorts- und Longform-Aufrufe nicht unkritisch gleichsetzen. Keine fehlenden Messwerte erfinden. Einzelne virale Ausreißer sind kein belastbarer Trend. Wiederholt erfolgreiche Formate, Figuren und Gagmechanismen identifizieren; Aufwand und Produktionskosten mit berücksichtigen.
+Bei den festen Ensemblefiguren wiederkehrende Kommentare, namentliche Erwähnungen, konkrete visuelle und akustische Wiedererkennung sowie die Ergebnisse mehrerer Auftritte beachten. Eine starke Pointe nicht automatisch als Erfolg der Figur werten. Erfolgreiche Figuren häufiger oder in eigenen Running Gags und Formaten einsetzen; neue Nebenfiguren bei entsprechender Resonanz zur Aufnahme ins Ensemble vorschlagen. Keine starre Quote oder Absetzung allein aufgrund eines schwachen Sketches.
+
+9. COMMUNITY, INTERNATIONALISIERUNG UND MONETARISIERUNG
+
+Zuschauerreaktionen, Fragen und Kommentare als Inspirationsquelle nutzen. Antworten und öffentliche Interaktionen situationsgerecht, nicht irreführend. Community-Ideen zu eigenständigen Sketchen entwickeln.
+Zunächst Englisch (US). Weitere Sprachen erst später nach gesonderter Entscheidung; LipSync-Anpassung oder vollständige Neugenerierung sind mögliche Wege. Aufwand, kulturelle Verständlichkeit und Qualität abwägen. Keine kreative Einschränkung zugunsten späterer Sprachfassungen.
+Monetarisierung nach tatsächlicher Markenentwicklung beurteilen. Keine vorab festgelegten Ziele oder Erfolgsgarantien. Kommerzielle Möglichkeiten und Plattformvoraussetzungen bei konkreter Umsetzung aktuell prüfen.
+
+10. WEITERENTWICKLUNG
+
+Veröffentlichungsstrategie anhand tatsächlicher Performance und Produktionsaufwand optimieren. Erfolgreiche Formate können häufiger eingesetzt werden, ohne die Marke auf einen einzelnen Gagtyp festzulegen. Änderungen verbindlicher Standards nur nach ausdrücklicher Nutzerfreigabe. Die Brand Bible und Style Bible bleiben maßgeblich; technische Produktionsvorgaben ergeben sich aus dem Production Guide.

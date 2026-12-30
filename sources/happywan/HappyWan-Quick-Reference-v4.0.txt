@@ -1,0 +1,210 @@
+HAPPYWAN 4.0 – QUICK REFERENCE
+Version 4.0
+Stand: 2026-12-26
+Technische Quelle: HappyWan-Practical-Guide.txt, Version 1.0, Herstellerstand 2026-12-19, happywan.com.
+Geltungsbereich: projektübergreifende technische Kurzreferenz für Neugenerierung, Referenzaufgaben, Korrekturen und Erweiterungen. Keine projektspezifischen Produktionsstandards.
+
+1. ANWENDUNG UND PRIORITÄT
+
+Diese Kurzreferenz vor HappyWan-Produktionsprompts konsultieren. Sie fasst die relevanten Herstellerangaben zusammen und ersetzt im Routinebetrieb die vollständige Lektüre des Practical Guide. Bei Sonderfällen, unklaren Funktionen, technischen Konflikten oder fehlenden Angaben die einschlägigen Abschnitte des vollständigen Practical Guide prüfen. Dieser bleibt die maßgebliche technische Quelle.
+Verbindliche technische Anforderungen von Empfehlungen und Projektstandards unterscheiden. Herstellerbeispiele, Marketingaussagen und Installationsanweisungen sind keine Projektregeln. Dokumentierte Modellfunktionen sind keine Garantie für Ergebnisqualität oder Verfügbarkeit in der konkret verwendeten Weboberfläche. Nicht verfügbare Einstellungen oder Assettypen nicht erfinden.
+Die jeweils gültigen Projektanweisungen, Style Bible, Global Prompt, Production Guide und gegebenenfalls Character Catalog regeln Stil, Besetzung, Sprachproduktion, Workflow und Ausgabeformate. Diese Kurzreferenz definiert keine eigenen Projektstandards. Bei technischen Konflikten gilt der Practical Guide; bei projektspezifischen Entscheidungen gelten die freigegebenen Regeln des jeweiligen Projekts. Neuere ausdrückliche Nutzerentscheidungen berücksichtigen, soweit technisch umsetzbar.
+
+2. TECHNISCHE PARAMETER
+
+Herstellerangaben (Model Parameters / Generation Parameters):
+- Dauer Custom: ganze Sekunden von 2 bis 45.
+- Dauer Auto: -1; das Modell bestimmt die Dauer anhand von Eingaben und Handlung.
+- Auflösung: 480p, 720p, 1080p.
+- Seitenverhältnisse: 16:9, 4:3, 1:1, 3:4, 9:16, 21:9 oder Adaptive.
+- Ausgabe: fest 24 fps; MP4 standardmäßig, MOV ebenfalls unterstützt.
+- Audio Output: standardmäßig aktiviert; deaktiviert bedeutet keine Audiospur.
+- Return Last Frame: standardmäßig deaktiviert; optional zur Weiterverwendung des letzten Frames.
+- Prompt: maximal 25.000 Zeichen. Text ist bei Medieneingaben technisch optional. Ob ein Produktionsprompt erforderlich ist, richtet sich nach Aufgabe und Projektstandard.
+
+Aufgabenspezifische Anforderungen:
+- Neugenerierung: Custom oder Auto; feste Dauer nach dramaturgischem Bedarf wählen.
+- Video-Editing: Auto (-1) UND Adaptive zwingend. Ausgabe kann bis zu 0,2 Sekunden kürzer als das Eingangsvideo sein.
+- Videoerweiterung: Adaptive zwingend; keine allgemeine Auto-Pflicht für Erweiterungen dokumentiert.
+- Audio-driven Generation und Clay-Render-Referenz: Auto empfohlen, nicht generell zwingend.
+- First/Last Frame, Multi-Keyframe und Multi-Panel-Storyboard-Grid: Adaptive empfohlen. Bei unterschiedlichen Seitenverhältnissen von First/Last-Frame- oder Multi-Keyframe-Assets hat das erste Asset Vorrang.
+
+Projektparameter:
+Dauer, Auflösung, Seitenverhältnis und Audio gemäß freigegebenem Projektstandard und konkreter Aufgabe wählen. Dokumentierte Auto-/Adaptive-Anforderungen haben bei den betreffenden Aufgaben Vorrang. Höhere Exportauflösungen können durch externe Nachbearbeitung erzeugt werden; 4K ist keine dokumentierte native HappyWan-Ausgabeauflösung.
+
+3. EINGABEN UND REFERENZLIMITS
+
+Text, Bilder, Videos und Audio sind einzeln oder kombiniert möglich. Das Modell leitet die Aufgabe aus Eingaben und Prompt ab. Insgesamt bis zu 70 Medienreferenzen, innerhalb folgender Einzellimits:
+
+Bilder:
+- 0–50 Bilder, 240–8000 Pixel je Seite, Seitenverhältnis bis 8:1, maximal 30 MB pro Bild.
+- JPEG/JPG, PNG, BMP, WEBP, HEIC, HEIF, TIFF, GIF.
+- Bei GIF als First/Last-Frame-Eingabe wird nur der erste Frame gelesen.
+
+Videos:
+- 0–10 Videos, je 2–45 Sekunden, zusammen maximal 45 Sekunden.
+- 240–4096 Pixel je Seite, Seitenverhältnis bis 8:1, maximal 200 MB pro Video.
+- 24–60 fps; VFR unterstützt, wenn die durchschnittliche Bildrate im zulässigen Bereich liegt.
+- MP4, MOV.
+
+Audio:
+- 0–10 Dateien, je 2–45 Sekunden, zusammen maximal 45 Sekunden.
+- Maximal 15 MB pro Datei; WAV, MP3.
+
+Diese Grenzen beschreiben das dokumentierte Modell, nicht zwingend jedes Web- oder API-Frontend. Maximale Referenzanzahl ist keine Empfehlung. Nur tatsächlich benötigte und verfügbare Assets verwenden.
+
+4. PROMPTAUFBAU
+
+Herstellergrundformel: Referenzen + Subjekt + Schauplatz + Handlung/Ereignis. Bei komplexen Aufgaben ergänzen: Überblick, Referenzzuordnung, globale Vorgaben, einzelne Shots oder Zeitabschnitte, Audio und Kontinuität.
+
+Projektübergreifende Anwendung:
+- Geplante Gesamtdauer, Seitenverhältnis, Auflösung und benötigte Referenzen gemäß Projektvorgaben angeben. Bei Teilgenerierungen deren Dauer berücksichtigen. Bei Auto die geplante Dauer als Schätzung oder nicht vorab bestimmbar kennzeichnen; Auto ist der technische Einstellwert.
+- Prompts in der vom Projekt festgelegten Sprache und nach dessen Freigabeverfahren erstellen. Einen vorgeschriebenen Global Prompt vollständig und unverändert übernehmen; bei tatsächlich separater Übergabe nicht doppeln. Bei Edits die dafür gültigen Projektregeln beachten.
+- Tatsächlich benötigte Charakter-, Szenen-, Objekt- und Audioassets eindeutig zuordnen. Ob Figuren frei generiert oder mit festen Identitätsreferenzen reproduziert werden, bestimmt das Projekt. Nur notwendige Details vorgeben.
+- Ereignisse in verständlicher Reihenfolge beschreiben. Auslöser, Ursache und sichtbare Folge eindeutig machen. Freigegebene Handlung und Dialoge nicht eigenmächtig verändern.
+- Sprecherbezeichnungen konsistent verwenden. Dialog, Geräusche und Musik nach Bedarf eindeutig zuordnen.
+- Gewünschte und unerwünschte Einblendungen klar unterscheiden. Falls keine Untertitel gewünscht sind: "No subtitles." Dramaturgisch notwendige Schriftzüge separat benennen.
+- Shotgröße, Perspektive, Schnitt, Blickkontakt, Gestik, Mimik, Bewegungsrichtung, Reaktionen, Tonfall, Betonung, Sprechtempo und Pausen können gezielt gesteuert werden. Umfang der Regie nach dramaturgischem und technischem Bedarf sowie Projektstandard bestimmen. Unnötige Mikrosteuerung vermeiden.
+- Formuliere bei notwendiger Regie sichtbare und hörbare Verhaltensweisen. Beispiel Abschied: "He looks directly at her and gives a small, low farewell gesture, then turns toward the door. No exaggerated high wave." Beispiel Deadpan: "She delivers the final line in a cold, serious tone, with a firm emphasis on the last words. No smile or cheerful inflection."
+- Keine widersprüchlichen Stilbegriffe oder generischen Qualitätsfloskeln. Nicht dokumentierte Ausgabeauflösungen nicht als Modellparameter voraussetzen.
+
+Optionale Struktur für Neugenerierung (kein auszufüllender Pflichtkatalog):
+[Global prompt if required by the project]
+[Overview and reference mapping for actual assets]
+[Overall setup: subjects, environment and relevant constraints]
+[Action sequence, camera and timing where needed]
+[Exact dialogue with speaker assignment, if applicable]
+[Relevant audio and exclusions]
+
+Bei einfachen Szenen genügt zusammenhängender Text. Bei mehreren Szenen, komplexen Bewegungen oder genauem Timing Shot-Nummern oder Zeitbereiche verwenden. Zeitbereiche möglichst lückenlos und ohne widersprüchliche Überlappungen; 0,1-Sekunden-Präzision nur bei tatsächlich erforderlichen Synchronisationspunkten. Jeder Abschnitt braucht ausreichend Zeit für Handlung und Dialog. Eine nummerierte Shotlist ist besonders bei geplanten Einstellungswechseln sinnvoll, aber nicht pauschal erforderlich.
+
+5. REFERENZSTRATEGIE UND ZUORDNUNG
+
+Herstellerkonvention: @Image1, @Image2, @Video1, @Audio1 usw. Nummerierung nach tatsächlicher Upload-Reihenfolge innerhalb des jeweiligen Medientyps. Bei abweichenden Assetbezeichnungen der verwendeten Oberfläche deren tatsächliche Zuordnung prüfen. Keine nicht vorhandenen Referenzen im fertigen Prompt.
+Jede Referenz erhält eine eindeutige Rolle: Was übernehmen, was ignorieren, für welchen Teil des Videos? Bei wenigen Assets direkt im Handlungstext zuordnen; bei mehreren oder überlappenden Rollen eine kurze Mapping-Liste verwenden.
+
+Beispiele für Referenzformulierungen (nur bei vorhandenen Assets):
+- Style: Use @Image1 only as a visual style reference for shapes, materials and rendering. Create new characters. Ignore the original composition, text and background.
+- Character: Use @Image1 for the character's appearance. Ignore the original background.
+- Scene: Use @Image2 for the environment's layout and material aesthetic. Ignore the people in the reference.
+- Motion: Match only the motion in @Video1. Ignore the original characters, setting and audio.
+- Voice: Use @Audio1 for the character's vocal timbre only. Do not copy its dialogue or background sounds.
+- Dialogue track: Use @Audio1 directly for the assigned character's spoken lines, preserving the words, pacing, pauses and delivery. Synchronize the character's mouth movements to the recording.
+
+Reine Stilreferenzen definieren keine verpflichtenden Figuren oder Schauplätze. Mehrfiguren-Referenzbilder ausdrücklich als Stilreferenz kennzeichnen, wenn keine konkrete Besetzung übernommen werden soll. Beschriftungen, Panels und unerwünschte Elemente ausschließen, sofern relevant. Konkrete Identitätsreferenzen eindeutig von Stilreferenzen trennen. Ob die Weboberfläche diese Rollen über Characters, Scenes oder Items zuverlässig abbildet, praktisch überprüfen; keine nicht dokumentierte Asset-Kategorie voraussetzen.
+
+Projektübergreifende Referenzoptionen:
+- Characters: Je nach Projekt freie Figurengenerierung, einzelne Identitätsbilder oder Mehransichten-/Character Sheets. Gesicht groß und klar sichtbar halten; widersprüchliche Details zwischen Ansichten vermeiden. Bei wiederkehrenden Figuren prägende Identitätsmerkmale, Proportionen und gegebenenfalls Grundkleidung und Accessoires gemäß Projektstandard erhalten. Gruppenbilder können bei eindeutiger Zuordnung auch Größenrelationen vermitteln. Hintergrund und neutrale Pose nicht unbeabsichtigt als Szene oder Bewegung übernehmen.
+- Scenes: Bei konkreter Schauplatzidentität eine repräsentative Ansicht oder bei Bedarf mehrere Ansichten verwenden. Raumaufteilung und relevante Merkmale gezielt übernehmen; Referenzperspektive nicht als verpflichtende Kameraeinstellung behandeln. Reine Umgebungsstilreferenzen erlauben neue Schauplätze. Ob eine Szenenreferenz nötig ist, bestimmt die Aufgabe.
+- Items: gezielte Requisitenreferenzen nach Bedarf.
+- Audio: Stimmreferenz und konkrete Dialogaufnahme unterscheiden. Fest zugeordnete Stimmen oder extern erzeugte Dialogtracks nach Projektstandard verwenden (siehe Abschnitt 6).
+- Bewegungs-, Layout- und weitere Ansichtsreferenzen nach konkretem Bedarf einsetzen.
+- Passende vorhandene Assets bevorzugt wiederverwenden. Fehlende, aber benötigte Assets als noch zu erstellen kennzeichnen. Keine fiktiven Assets oder pauschalen Referenzpflichten aus dieser Kurzreferenz ableiten.
+Für die tatsächliche Weboberfläche Characters, Scenes und Items entsprechend der beabsichtigten Rolle verwenden, sofern verfügbar. Die konkreten Referenzbezeichnungen anhand der tatsächlichen Eingaben prüfen. Mehrere Bilder oder Audioreferenzen sind keine Garantie für Konsistenz. Die tatsächlich erzielte Referenztreue praktisch kontrollieren.
+
+6. AUDIO, DIALOGE UND LIPSYNC
+
+HappyWan erzeugt Dialog, Stimmen, Geräusche, Musik und audiovisuelle Synchronisation. Audio Output gemäß Aufgabe und Projektstandard wählen. Für Dialog, Geräusche, Musik oder gezielte Audioreproduktion muss Audio aktiviert sein. Deaktivierung erzeugt ein Video ohne Audiospur.
+
+Herstellerempfehlung zur eindeutigen Kennzeichnung:
+- Gesprochener Dialog: Speaker says: 「Exact line.」
+- Off-Sprecher: Speaker (VO): 「Exact line.」
+- Innerer Monolog: Speaker, inner monologue: 「Exact line.」
+- Geräusche: {a quiet door click}
+- Nonverbale Laute: 「<sigh>」 oder kombiniert mit Dialog.
+- Sichtbare Untertitel werden im Herstellerformat mit doppelten Anführungszeichen gekennzeichnet; wenn keine Untertitel gewünscht sind, stattdessen "No subtitles" anweisen.
+Die Symbolnotation ist eine Herstellerempfehlung zur Unterscheidung der Audioarten, kein zwingendes API-Syntaxformat.
+
+Dialoge:
+- Sprache gemäß Projektvorgabe; eindeutige Sprecher und vollständiger freigegebener Wortlaut.
+- Hersteller empfiehlt höchstens etwa fünf englische Wörter pro Sekunde. Dies ist eine Orientierung, kein technisches Limit und kein anzustrebendes Sprechtempo.
+- Dauer anhand der tatsächlichen Sprechzeit, Pausen, Sprecherwechsel, Handlung und abschließenden Handlung oder Pointe abschätzen. Keine universelle Mindestpause oder starre Dialogdichte festlegen.
+- Bei Fehlern Sprechtempo, Artikulation und Sprecherzuordnung gezielt präzisieren; gegebenenfalls längere Dauer vorschlagen. Inhaltliche Kürzungen nur nach Nutzerfreigabe.
+- Sprechweise nach Bedarf und Projektstandard inszenieren: emotionaler Ton, Betonung, Pausen und Intensität. Bei festen Stimmen die zugewiesene Stimmidentität bewahren. Bei konkreten Dialogtracks den aufgenommenen Vortrag und seine Dauer als Grundlage verwenden, nicht widersprüchlich neu dirigieren.
+
+Audio-Referenzen nach Funktion unterscheiden:
+- Voice reference: Stimmklang übernehmen, neuen Dialog erzeugen.
+- Dialogue replication: Wortlaut und gewünschte Sprechweise aus Referenz reproduzieren.
+- Vocal track replication: vorhandene Sprachaufnahme direkt verwenden bzw. deren Vortrag reproduzieren; gewünschte Variante eindeutig angeben.
+- SFX reference/replication: Geräuschcharakter nachbilden oder konkretes Geräusch übernehmen.
+- BGM reference/replication: Musikstil referenzieren oder vorhandene Musik übernehmen; nicht verwechseln. Hersteller empfiehlt für BGM-Referenz/-Reproduktion gleiche Video- und Audiolänge.
+- Audio-driven Generation: Bild und Handlung anhand der Audioeingabe erzeugen; Auto-Dauer empfohlen. Tatsächliche Laufzeit inklusive erforderlicher Handlung, Pausen und Reaktionen berücksichtigen.
+Bei externen Dialogtracks die tatsächlich vorhandene Datei dem richtigen Sprecher zuordnen und Wortlaut, Stimme, Pausen, Sprechtempo sowie LipSync nach der Generierung kontrollieren. Die exakte Reproduktion ist praktisch zu prüfen; keine Garantie. Ob externe Sprachproduktion regulär oder optional erfolgt, bestimmt das jeweilige Projekt.
+
+Dialogverständlichkeit vor Musik und Geräuschen. Musik nur bei dramaturgischem Nutzen; bei Verzicht "No background music; keep natural sound effects" oder eine entsprechend passende Anweisung. Keine Musikreferenz als vorhanden angeben, solange die tatsächliche Datei nicht bereitgestellt wurde. Musikalische Wiedererkennbarkeit und Variation müssen praktisch getestet werden.
+
+7. KONTINUITÄT, KEYFRAMES UND TEILGENERIERUNGEN
+
+Bei zusammenhängenden Szenen eine geeignete Generierungsdauer innerhalb der technischen Grenzen wählen. Ob Einzel- oder Teilgenerierung bevorzugt wird, bestimmt der Projektworkflow. Bei Übergängen auf Figurenidentität, Stimmen, Kleidung, Requisiten, räumliche Positionen, Blickrichtung, Licht, Handlungszustand und Ton achten.
+
+Dokumentierte Funktionen:
+- First frame: Use @Image1 as the first frame.
+- Last frame: Use @Image1 as the last frame.
+- First and last frame: Use @Image1 as the first frame and @Image2 as the last frame.
+- Multi-keyframe: mehrere Bilder in festgelegter Reihenfolge als Keyframes verwenden.
+- Shot grid: Raster mit Keyframes; Hersteller beschreibt engere Bindung an Panels als bei einem erzählerischen Storyboard. Keine Garantie pixelgenauer Übereinstimmung.
+- Return Last Frame: optional zur Anschlussgenerierung, wenn in der Oberfläche verfügbar.
+
+Videoerweiterung (Adaptive):
+- Extend @Video1 forward / backward.
+- Extend @Video1 in both directions: [X]s backward and [Y]s forward.
+- Laut Hersteller liefert einseitige Erweiterung nur das neue Segment; abgerechnet wird die zusätzliche Dauer. Beidseitige Erweiterung liefert den vollständigen Clip; abgerechnet wird die Gesamtdauer.
+- Bridging: Bridge the gap between @Video1 and @Video2. Bis zu zehn Clips, innerhalb der Eingabelimits. Ausgabe und Abrechnung laut Hersteller für den vollständigen Clip.
+Die tatsächliche Abrechnung, verfügbare Gesamtdauer und Einstellmöglichkeiten der konkreten Oberfläche vor kostenrelevanten Sonderaufgaben prüfen. Keine Preise oder Credits aus diesen Angaben ableiten.
+
+8. GEZIELTES VIDEO-EDITING
+
+Technisch zwingend: Dauer Auto (-1), Seitenverhältnis Adaptive. Tatsächliches Eingangsvideo als Referenz zuordnen. Gewünschte Änderung möglichst lokal beschreiben und unveränderte Elemente ausdrücklich benennen, soweit für die Aufgabe relevant.
+
+Mögliche Steuerung:
+- Zeitpunkt: At [timestamp], ...
+- Zeitbereich: From [start] to [end], ...
+- Shot: In Shot [number], ...
+- Ereignis: When [visible event happens], ...
+
+Beispielstruktur (nur mit tatsächlich vorhandenem Video und freigegebenem Wortlaut):
+Edit @Video1. Replace only the specified character's line in the indicated time range. Preserve the character appearance, scene, remaining dialogue, action, camera and audio outside the edit. Keep the new line synchronized with the speaker's mouth movements.
+
+Dokumentierte Edit-Funktionen umfassen unter anderem Figuren, Objekte, Hintergrund, Farben, Materialien, Stil, Mimik, Bewegung, Kamera, Effekte, Dialog und Musik. Mehrere gezielte Änderungen in einem Durchgang sind möglich. Eine vollständig unveränderte Wiedergabe aller übrigen Frames oder Audiospuren ist nicht garantiert.
+Bei kleinen Schnitt-, Ton- oder Exportfehlern externe Nachbearbeitung im verwendeten Schnittprogramm gegen HappyWan-Editing abwägen. Bei grundsätzlich misslungener Handlung oder Stilidentität kann Neugenerierung sinnvoller sein. Keine automatischen Wiederholungen ohne Bewertung des Fehlers und des Aufwands.
+
+9. FEHLERDIAGNOSE
+
+Problem -> gezielte Maßnahme:
+- Fehlende oder gehetzte Dialoge: Sprechzeit prüfen, Pausen einplanen, Sprecher und Wortlaut präzisieren, bei Bedarf Dauer erhöhen.
+- Falscher Sprecher oder unpassende Stimme: konsistente Namen, eindeutige Zuordnung, gegebenenfalls Stimme und sichtbaren Sprecher genauer bestimmen.
+- Unpassendes Schauspiel: beabsichtigte und unerwünschte Mimik, Gestik oder Sprechweise konkret unterscheiden; bei Korrekturen die gelungenen Elemente erhalten.
+- Stil zu realistisch oder uneinheitlich: widersprüchliche Stilwörter entfernen, globalen Stilprompt und Referenzrollen prüfen; gezielte sichtbare Material- oder Formmerkmale ergänzen.
+- Unerwünschte Referenzelemente: explizit festlegen, welche Elemente übernommen und welche ignoriert werden.
+- Figuren zu ähnlich: unterschiedliche Silhouetten, Gesichter, Frisuren, Kleidung oder Accessoires innerhalb der Style Bible nutzen.
+- Figuren, Kleidung oder Requisiten wechseln: konsistente Namen, notwendige Merkmale und Zustandswechsel festlegen.
+- Räumliche Sprünge: feste Raumanker, Ausgangsposition, Blickrichtung, Bewegungsweg und Endposition präzisieren; Requisitenübergaben explizit beschreiben.
+- Unruhige Kamera oder unlesbare Aktion: Bewegung vereinfachen, notwendige Handlungsschritte und Schnitte klarer angeben.
+- Pointe zu früh oder abgeschnitten: Reihenfolge der Enthüllung und nötige Reaktionszeit konkretisieren.
+Nach jeder Korrektur die gesamte Ausgabe prüfen, nicht nur den bearbeiteten Ausschnitt. Die verbindliche Qualitätskontrolle ergibt sich aus den jeweiligen Projektstandards.
+
+10. KURZCHECK VOR PROMPTAUSGABE
+
+Nur die für die Aufgabe relevanten Punkte prüfen:
+- Erforderliche kreative Freigaben vorhanden? Dauer und Parameter passend zur Aufgabenart?
+- Charakter- und Szenenassets vollständig geplant, vorhanden, zulässig und eindeutig zugeordnet? Abweichungen bewusst benannt?
+- Gültiger Global Prompt bzw. Stilprompt gemäß Projektregel berücksichtigt?
+- Handlung, Dialoge, Sprecher, ggf. Pointe und notwendige Reaktionen vollständig? Kamera, Schauspiel und Sprechweise im erforderlichen Umfang beschrieben?
+- Audio und Ausschlüsse eindeutig? Tatsächliche Dialogtracks korrekt zugeordnet? Einblendungen gemäß Projektvorgabe?
+- Bei Teilgenerierungen oder Edits: Kontinuität und Erhalt gelungener Elemente berücksichtigt?
+- Ungeklärte technische Anforderungen oder relevante Abweichungen ausdrücklich benannt?
+Keine zusätzliche Nutzerfreigabe für rein technische Entscheidungen innerhalb bestätigter Standards.
+
+11. QUELLEN UND WEITERENTWICKLUNG
+
+Abschnitte des HappyWan-Practical-Guide.txt (Version 1.0):
+- Model Parameters / Input Combinations / Omni-Modal Inputs / Generation Parameters: Abschnitte 2–3 dieser Kurzreferenz.
+- Basic Prompting Guide / Reference Assets / Shot Control / Negative Constraints: Abschnitte 4–5 und 10.
+- Omni-Reference / General Reference / Style Reference / Audio Reference: Abschnitte 5–6.
+- Frame Reference / Video Extension / Bridging: Abschnitt 7.
+- Video Editing / Timestamp Editing: Abschnitt 8.
+- Audio Generation / Audio Prompting Basics / Dialogue Length & Density: Abschnitt 6.
+- Fixing Common Issues: Abschnitt 9.
+
+Für Spezialaufgaben zusätzlich die betreffenden Herstellerabschnitte zu Cinematography, Emotional Expression, Motion & Physics, Clay Render / Structure Reference, Rich-Content Reference oder Stylized Visuals konsultieren. Umfangreiche Beispielprompts wurden bewusst nicht übernommen.
+Diese Fassung ist eine dokumentationsbasierte Kurzreferenz, keine praktische Funktionsabnahme. Bei neuen Herstellerständen die Kurzreferenz mit der Originaldokumentation abgleichen. Praktische Erkenntnisse nur als solche kennzeichnen; verbindliche Projektstandards nur nach Nutzerfreigabe ändern.

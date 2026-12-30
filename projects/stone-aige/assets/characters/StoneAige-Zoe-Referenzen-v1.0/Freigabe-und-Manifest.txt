@@ -1,0 +1,86 @@
+STONE AIGE – ZOE (SA-C109)
+FREIGABE UND MANIFEST
+Referenzmappe v1.0 | 29.12.2026
+
+1. FREIGABESTATUS
+Character Sheet: FREIGEGEBEN – Nutzer, 29.12.2026.
+Ausdrückliche Antwort „Ja“ auf die Frage „Erteilst du die Freigabe für Variante 2?“.
+Vollständige Referenzmappe: VOLLSTÄNDIG VISUELL FREIGEGEBEN – Nutzer, 29.12.2026.
+Ausdrückliche Antwort „Freigabe erteilt“ auf die Frage nach der abschließenden visuellen Freigabe aller sieben Referenzbilder einschließlich der korrigierten Endfassungen von Side View und Body Pose Sheet.
+Die Freigabe betrifft ausschließlich die visuelle Identität und die statischen Bildreferenzen, nicht Rechte, Registrierung, Tests, Produktion oder Upload.
+
+2. IDENTITÄT UND HERKUNFT
+Zoe ist eigenständig entwickelt und nicht im ursprünglichen Core-Cast enthalten.
+Core-Cast-Quelle: Nutzer-Upload Unknown-2(6).png, Library-ID libfile_91d8e6ef80c08191ada0049af5a74773, SHA-256 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b; nur Stil-/Größenorientierung, keine Identitätsvorlage.
+Bildquelle: ChatGPT-Bildgenerierung. Variante 2 (vertiefter Braunton, reduzierter Orangestich) ist die freigegebene Identitätsbasis. Alle sechs Zusatzreferenzen wurden aus dieser Basis abgeleitet; gezielte Korrekturen nutzten die daraus abgeleiteten Referenzen.
+Nicht aktiv: Variante 1 (wärmerer mittelbrauner Hautton), erste Seitenansicht (zusätzlicher Finger) sowie drei frühere Body-Pose-Fassungen (fehlerhafte Fingerzahl bzw. Daumenposition); eine erste Body-Pose-Generierung lieferte kein verwendbares Bild. Diese Entwürfe werden nicht archiviert.
+Visuelle Anker: kurvige erwachsene Frau, tief warmer dunkelbrauner Hautton, ausgeprägte runde Wangen, Sommersprossen, markante gerundete Nase, große dunkelbraune Augen, kräftige dunkle Brauen, voluminöses schwarzes offenes Lockenhaar. Asymmetrische helle Knochenohrringe (rechts zwei Winkelmotive, links zwei Punkte), sichelförmiger Knochenanhänger an dunkler Lederschnur. Goldoranges Fellkleid mit unregelmäßigen dunkelbraunen Flecken, rechte Schulter bedeckt und linke frei, gezackter Saum, brauner Ledergürtel mit seitlichem Knoten an der anatomisch linken Seite, braune Lederriemensandalen.
+Stil: hochwertige stilisierte 3D-Claymation mit fein modellierten Oberflächen, neutralem warmgrauem Studiohintergrund und gleichmäßiger Beleuchtung. Leichte Variationen in Oberflächendetail, Fellmuster und Licht sind bei generierten Ansichten möglich; kein kritischer sichtbarer Identitätskonflikt in den freigegebenen Fassungen.
+Archetyp: The Wild Card – extrovertiert, impulsiv, lebenslustig, direkt und ungehemmt. Partnerin von Ben, beste Freundin von Lisa. Rule of Funny gilt.
+Description (für spätere HappyWan-Registrierung):
+Curvy adult cavewoman with deep warm brown skin, prominent rounded cheeks, freckles, dark brown eyes, voluminous loose black curls, asymmetric carved bone earrings and crescent bone necklace, a one-shoulder gold-orange spotted hide dress, knotted leather belt, and brown leather sandals.
+
+3. DATEIMANIFEST
+Alle sieben Original-PNG-Dateien wurden bytegleich kopiert, nicht nachträglich bearbeitet oder neu komprimiert. Die Freigabe bezieht sich auf die unten mit Hashes identifizierten Endfassungen.
+
+1. StoneAige-Character-Zoe.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1672 × 941 Pixel | Dateigröße: 2507420 Byte
+   SHA-256: 9fcf493a1210f400ca35eb4b752e41140b53b630621d651ac869fb8ed98ef301
+   Original der Bildgenerierung: exec-87f7f3f5-e71a-444f-bc8e-abab495ea7d4.png
+   Sichtprüfung: Character Sheet (Variante 2): Porträt, Frontalansicht und Dreiviertelansicht. Dunkelbrauner Hautton, Locken, Schmuck, Kleidung und Proportionen konsistent; überlagerte Finger und Zähne nicht vollständig beurteilbar.
+
+2. StoneAige-Zoe-Side-View.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1024 × 1536 Pixel | Dateigröße: 1943197 Byte
+   SHA-256: 780065c3f2df75b8973c98c48c772cecb04fde697dd81fbded9de29925f35f51
+   Original der Bildgenerierung: exec-67146a16-4466-4790-913d-04d8753609c4.png
+   Sichtprüfung: Korrigiertes rechtsblickendes Ganzkörper-Seitenprofil. Sichtbare rechte Hand genau drei Finger plus Daumen; gegenüberliegende Hand verdeckt.
+
+3. StoneAige-Zoe-Back-View.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1024 × 1536 Pixel | Dateigröße: 2194212 Byte
+   SHA-256: b8c61e3f7098ab78223be2aab9c110ffe5c406a2949584ec396e24cd4c8b05dd
+   Original der Bildgenerierung: exec-b5485367-c6ee-4322-931f-ddadc29aec1f.png
+   Sichtprüfung: Ganzkörper-Rückenansicht. Lockenvolumen, rechte Fellschulter, Gürtel und Sandalen plausibel fortgeführt; teilweise verdeckte Finger und Accessoires nicht vollständig beurteilbar.
+
+4. StoneAige-Zoe-Face-Close-up.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1254 × 1254 Pixel | Dateigröße: 2530868 Byte
+   SHA-256: 0c865dd557937007de2f8c4010a1d74055b370f9253b56bb7b61a5a134575a10
+   Original der Bildgenerierung: exec-c360f44d-79ce-4ec2-96c8-008368288473.png
+   Sichtprüfung: Frontales, neutral-freundliches Kopf-Schulter-Porträt. Geschlossener Mund; keine sichtbaren Zähne oder Hände.
+
+5. StoneAige-Zoe-Expression-Sheet.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1536 × 1024 Pixel | Dateigröße: 2826691 Byte
+   SHA-256: b89e6c6b15af7d3f211e14a1208002530398ab68242fcee50da0eb6de4fb8c29
+   Original der Bildgenerierung: exec-7b082378-35a0-4455-9931-5c5e0060c25e.png
+   Sichtprüfung: 3×2-Raster: neutral (Mund geschlossen), glücklich (Zähne), laut lachend (Zähne und Zunge), wütend (zusammengebissene Zähne), erschrocken (Mund weit offen), skeptisch (eine Braue angehoben). Sichtbare Zahnform und Farbe plausibel konsistent; dynamische Mundanatomie offen.
+
+6. StoneAige-Zoe-Body-Pose-Sheet.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1774 × 887 Pixel | Dateigröße: 2256805 Byte
+   SHA-256: 7f3210cefaa574715ffdd68a764476a4904d6358d19361a69aa60ce239f14319
+   Original der Bildgenerierung: exec-7105ec2e-d4fd-4308-944e-a51c5f632772.png
+   Sichtprüfung: Korrigierte Endfassung: Gehen, Sitzen auf Steinbank, verschränkte Arme, Schulterzucken. Beide Sitzhände und beide offenen Schulterzuck-Hände sichtbar mit drei Fingern plus Daumen; überlagerte Finger in anderen Posen nicht abschließend beurteilbar.
+
+7. StoneAige-Zoe-Hand-Reference-Sheet.png
+   Version: v1.0 | Status: VISUELL FREIGEGEBEN
+   Maße: 1672 × 941 Pixel | Dateigröße: 2120236 Byte
+   SHA-256: 7031a7734a857c053c18df16855e6f4c6127260be46c505f9c40034bb923ff4c
+   Original der Bildgenerierung: exec-82161b9d-4324-4e70-9470-41056a20ffce.png
+   Sichtprüfung: Rechte Hand, Handinnenfläche links, Handrücken rechts; je drei Finger und ein Daumen. Plausible Daumenorientierung, Hauttextur und Nägel.
+
+4. TECHNISCHE UND RECHTLICHE ABNAHME
+Nutzungsrechte/-prüfung: OFFEN.
+HappyWan-Registrierung: OFFEN; kein registrierter Assetname nachgewiesen.
+ElevenLabs-v4-Stimme, Voice ID, Einstellungen und Hörprobe: OFFEN.
+Visueller Konsistenztest, Zusatzreferenz-Nutzentests: OFFEN.
+Audiovisueller Test (Dialogtreue, Sprecherzuordnung, LipSync): OFFEN.
+Produktions-/Uploadfreigabe: OFFEN.
+Die statische Sichtprüfung ersetzt keine praktischen Tests. Nicht sichtbare Merkmale können nicht abschließend geprüft werden. Keine Wirksamkeitsgarantie für HappyWan.
+Grundlagen: Stone-Aige-Projektanweisungen v2.5; StoneAige-Style-Bible v2.4, §8 und §9; StoneAige-Character-Catalog v2.9.
+
+5. ARCHIVPRÜFUNG
+Das Archiv enthält exakt sieben freigegebene PNG-Bilder sowie diese Freigabedokumentation mit Manifest. Vor der Bereitstellung werden ZIP-Struktur, Vollständigkeit und Bytegleichheit aller Einträge zu den lokal geprüften Quelldateien kontrolliert.

@@ -1,0 +1,97 @@
+STONE AIGE – GRANDMA – FREIGABE UND MANIFEST
+Referenzmappe v1.0 | 29.12.2026
+Abnahme-ID: SA-C105-REF-v1.0 | Figur: Grandma (SA-C105)
+Status: VOLLSTÄNDIG VISUELL FREIGEGEBEN
+
+1. HERKUNFT UND FREIGABEN
+Ausgangsidentität: Nutzer-Upload Unknown-2(2).png, Core-Cast-Figur 5 von links.
+Library-ID: libfile_b607f2b1c1ac81918b26eafa395f8a4b
+SHA-256: 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b (bytegleich mit ursprünglichem Core-Cast-Upload).
+Stil- und Layoutreferenz ausschließlich: Toms freigegebenes Character Sheet (Library-ID libfile_5e4c0efd39648191b48f2351f8583e03; SHA-256 6ed9e01bedc1ec8440889b91dc37d1f0fe97e43801d30af530bd516070257360); nicht als Grandma-Identitätsreferenz verwendet.
+Erstellung: ChatGPT-Bildgenerierung. Character Sheet anhand der Ausgangsidentität erzeugt. User-Freigabe vom 29.12.2026: „Freigabe erteilt“. Erst danach sechs Zusatzreferenzen unmittelbar auf Basis des freigegebenen Character Sheets erzeugt. Abschlussfreigabe vom 29.12.2026: „Freigabe erteilt“.
+Die sieben Original-PNG wurden unverändert kopiert (Umbenennung ausschließlich für standardisierte Archivstruktur). Keine Änderung an Lisa oder anderen Figuren.
+
+2. BILDDATEIEN UND EINZELPRÜFUNG
+
+1. Character Sheet
+Archivdatei: StoneAige-Character-Grandma.png
+Library-Original: Grandma: Charakterbogen einer Tonpuppe.png
+Library-ID: libfile_e2498d7411cc8191af5d7e2876364ce9
+PNG: 1672×941 | 2518873 Byte
+SHA-256: 2d0c2c5f79cad61a4df3e60a807db2a2633873eb00f70479304e6d21e61aa270
+Sichtprüfung: Porträt, Frontal- und 3/4-Ganzkörperansicht; Identität, Silhouette, Kleidung und Accessoires stimmen mit der freigegebenen Vorlage überein; Haarknochen größer als im Core-Cast-Bild, ausdrücklich vor der Nutzerfreigabe benannt. Mund geschlossen, Zähne nicht beurteilbar; verdeckte Finger nicht vollständig beurteilbar.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+2. Side View
+Archivdatei: StoneAige-Grandma-Side-View.png
+Library-Original: Großmutter im Seitenprofil – technische Referenz.png
+Library-ID: libfile_f02e34113dac8191aacc22035720d235
+PNG: 1024×1536 | 2063667 Byte
+SHA-256: f698fb19ee22dbe3e5c17e3877b6e5045e98a51c758e5f95f7249573a55be342
+Sichtprüfung: Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt; Mund geschlossen, Zähne nicht sichtbar.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+3. Back View
+Archivdatei: StoneAige-Grandma-Back-View.png
+Library-Original: Großmutter in 180° Rückansicht.png
+Library-ID: libfile_6a4d2ba0e4f08191a63df9b588895b37
+PNG: 1086×1448 | 2088240 Byte
+SHA-256: 53f84879f6a4fc6dc7663d659c84635d5ffb18c19779cbb423a33c05c2f8d412
+Sichtprüfung: Ganzkörper-Rückenansicht, Frisur und Knochenstift, Ohrringe, hinterer Halskettenverlauf ohne vorderen Anhänger, Fellkleid ohne Gürtel; sichtbar je drei Finger plus Daumen. Nicht in Ausgangsbild sichtbare Rückseite plausibel ergänzt.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+4. Face Close-up
+Archivdatei: StoneAige-Grandma-Face-Close-up.png
+Library-Original: Großmutter: Claymation-Porträt mit Knochenhaarnadel.png
+Library-ID: libfile_a19486c3213c8191b6b0fcfb7b958882
+PNG: 1254×1254 | 2368479 Byte
+SHA-256: 5ac5bc448516a8545bd5f55d4b8d6a8e6928385514614ae5f1018a1fe92d45cc
+Sichtprüfung: Frontales Kopf-Schulter-Porträt, neutraler geschlossener Mund; Brille, Gesichtsfalten, Frisur und Schmuck erhalten. Zähne nicht sichtbar.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+5. Expression Sheet
+Archivdatei: StoneAige-Grandma-Expression-Sheet.png
+Library-Original: Grandmas Ausdrucksblatt mit sechs Porträts.png
+Library-ID: libfile_f8bbf2e80d0c8191bf7dec7a8fb50c89
+PNG: 1536×1024 | 2538919 Byte
+SHA-256: d3aec712fc1dd95816f3c6679d7a59f653e71110ef1a73f1f992ae875fcf5d94
+Sichtprüfung: 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, laut lachend, wütend, erschrocken, skeptisch; Zähne und Zunge beim Lachen sichtbar. Breite, abgerundete, elfenbeinfarbene Zähne wirken über sichtbare Ausdrücke plausibel konsistent; nicht sichtbare Zahnreihen und dynamische Mundanatomie bleiben offen. Zahnform erstmals in dieser Referenz konkretisiert.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+6. Body Pose Sheet
+Archivdatei: StoneAige-Grandma-Body-Pose-Sheet.png
+Library-Original: Großmutter: Technisches Vier-Posen-Blatt.png
+Library-ID: libfile_338cf4c5ce148191ae1f44d5ff812be6
+PNG: 1774×887 | 2487469 Byte
+SHA-256: a91b95175deb2c894320a4479032c0bd44e197262899b1d1391d3a575738db20
+Sichtprüfung: Gehen, Sitzen auf neutralem Stein, verschränkte Arme, Schulterzucken; Silhouette, Kleidung und Accessoires erhalten. Eindeutig sichtbare Finger plausibel vierstellig; durch Pose verdeckte Finger nicht abschließend beurteilbar.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+7. Hand Reference Sheet
+Archivdatei: StoneAige-Grandma-Hand-Reference-Sheet.png
+Library-Original: Großmutters rechte Hand – zwei Ansichten.png
+Library-ID: libfile_b971425b9a388191922fb6fb763d0d7f
+PNG: 1671×941 | 1949642 Byte
+SHA-256: 50cde08ea3c70be68adace29bc63f5d6b598c73438677a923a07f7dcb0a02ebc
+Sichtprüfung: Handinnenfläche links und Handrücken rechts mit anatomisch spiegelgerechter Daumenposition, jeweils genau drei Finger plus Daumen; Falten und Hautmaterial passend. Bild zeigt bei nach oben gerichteten Fingern die linke Hand (Handfläche: Daumen bildlinks; Handrücken: Daumen bildrechts), abweichend vom automatisch vergebenen Library-Titel; keine Anforderung an bestimmte Handseite.
+Bildfreigabe: FREIGEGEBEN (Nutzer, 29.12.2026).
+
+3. QC-ZUSAMMENFASSUNG
+Visuelle Identität, Alter, Proportionen, Haarfarbe und Frisur, Gesicht, Brille, Schmuck, Grundkleidung, Studiohintergrund und Claymation-Materialästhetik: konsistent mit freigegebenem Character Sheet; neutraler/leicht skeptischer Grundausdruck, Expression Sheet mit sechs klar unterschiedlichen Ausdrücken. Keine Beschriftungen, Logos oder Wasserzeichen erkennbar.
+Dokumentierte Abweichungen: größerer Haarknochen gegenüber Core-Cast, vor Freigabe ausdrücklich benannt; geringfügige Variationen der Fellflecken. Rückseite und Zahnform waren im Ausgangsbild nicht vollständig sichtbar, wurden plausibel ergänzt. Diese konkreten Bilder sind visuell freigegeben; keine allgemeinen Standardänderungen.
+Anatomie: ausschließlich sichtbare Strukturen beurteilt; Hand Reference Sheet zeigt korrekt drei Finger plus Daumen auf Innenfläche und Handrücken. Abweichender automatisch vergebener Library-Titel „rechte Hand“ beschreibt das Bild nicht korrekt; im Archiv neutral benannt. Nicht sichtbare/verdeckte Finger, Zahnreihen und dynamische Mundanatomie nicht beurteilbar. Keine weiteren erkennbaren kritischen Bildabweichungen.
+Datei-QC: sieben valide PNG, lokale Kopien und Archivbytes SHA-256-abgeglichen. Library-ID-Zuordnung gemäß Erstellungsnachweis (keine erneute Library-Bytes-Prüfung).
+
+4. ABGRENZUNG DER FREIGABE
+Visuelle Identitäts- und Bildfreigabe: ERTEILT (sieben Standbilder v1.0).
+Rechteprüfung: OFFEN.
+HappyWan-Registrierung unter Characters: OFFEN; vorgeschlagener Name Grandma, Description siehe Character Catalog.
+Praktische HappyWan-Tests T00–T08 inkl. Einzelidentität und Nutzen der Zusatzreferenzen: OFFEN; keine Testgenerierung durchgeführt.
+ElevenLabs-v4-Stimme/Voice ID/Einstellungen/Hörprobe: OFFEN; keine Stimmfreigabe.
+Reguläre Produktions-/Uploadfreigabe: NICHT ERTEILT.
+Nur relevante Referenzen an HappyWan übergeben; keine Leistungsgarantie.
+
+5. BEIGEFÜGTE DOKUMENTATION
+StoneAige-Character-Catalog.txt – Version 2.6 (aktualisiert für Grandma; übrige Einzeleinträge unverändert).
+StoneAige-Test-und-Abnahmeprotokoll.txt – Version 1.3 (visuelle Standbildabnahme Grandma ergänzt).
+Projektquellen wurden nicht überschrieben; die aktualisierten Fassungen sind im ZIP für die Übernahme enthalten.

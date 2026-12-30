@@ -1,0 +1,408 @@
+STONE AIGE – CHARACTER CATALOG
+Version 2.11 | 29.12.2026 | Chief: Referenzmappe v1.0 visuell freigegeben; alle sieben Erwachsenen im Startensemble vollständig referenziert
+
+1. ZWECK
+
+Der Katalog verwaltet das feste, erweiterbare Stone-Aige-Comedy-Ensemble und optionale Nebenfiguren. Das feste Ensemble umfasst neun konzeptionell ausgewählte Figuren. Zum Start werden die sieben Erwachsenen Tom, Lisa, Ben, Zoe, Grandma, Chief und Doc bevorzugt berücksichtigt; Max und Mia bleiben Ensemblefiguren für eine spätere Phase und werden zunächst nicht aktiv eingesetzt. Sie erhalten eine vollständige individuelle Referenzmappe als angestrebten Standard gemäß Style Bible, Abschnitt 8, und fest zugeordnete ElevenLabs-v4-Stimmen. Erst die Pointe, dann die passende Besetzung. Neue Nebenfiguren bleiben frei gestaltbar. Eine erfolgreiche Nebenfigur kann nach Nutzerfreigabe zum Ensemble hinzukommen.
+
+2. STATUS UND AUSWAHLLOGIK
+
+Die konzeptionelle Freigabe als Ensemblefigur ist von der tatsächlichen Produktionsbereitschaft zu trennen. Status je Figur separat erfassen; Existenznachweis, Sichtprüfung, Rechte, Nutzerfreigabe und getestete Freigabe strikt trennen. Katalogwerte beziehen sich nur auf nachgewiesene Informationen. Für Tests gilt StoneAige-Test-und-Abnahmeprotokoll.txt:
+- Besetzung: ENSEMBLE, NEBENFIGUR, VORSCHLAG oder ARCHIVIERT.
+- Ausgangsreferenz: BENANNT / VERFÜGBAR GEPRÜFT / FREIGEGEBEN / FEHLT; tatsächliche Quelle und Freigabe getrennt erfassen.
+- Je Bildreferenz: OFFEN, ENTWURF, ZUR PRÜFUNG, FREIGEGEBEN oder KORREKTUR NÖTIG; tatsächliche Datei, Version/Dateihash, Quelle, Sichtprüfungsbefund, Rechte- und Freigabestatus/-datum erfassen. ZUR PRÜFUNG bedeutet keine abschließende Identitäts- oder Nutzungsfreigabe. Ein Bild kann auch bei vorhandenem Dateinachweis wegen sichtbarer Abweichung KORREKTUR NÖTIG sein.
+- Referenzmappe: OFFEN, TEILWEISE FREIGEGEBEN oder VOLLSTÄNDIG FREIGEGEBEN (alle sieben Bildreferenzen).
+- HappyWan-Registrierung: OFFEN oder REGISTRIERT (mit tatsächlichem Namen).
+- Stimme: OFFEN, AUSGEWÄHLT oder FREIGEGEBEN (mit tatsächlicher Voice ID, Modell und Einstellungen).
+- Konsistenztest: OFFEN, IN PRÜFUNG, BESTANDEN oder NICHT BESTANDEN (mit Test-ID/Protokoll, Testsetup, Modellversion, Referenz-/Voice-Version, Ergebnis, Gültigkeitsbereich und Freigabedatum). Visuelle und audiovisuelle Tests getrennt führen. KORREKTUR NÖTIG kann als Bemerkung zu NICHT BESTANDEN erfasst werden.
+Produktionsbereit für reguläre Hauptfiguren-Sketche erst nach Freigabe des Character Sheets, bestätigter HappyWan-Registrierung und bestandenem relevantem visuellen Konsistenztest. Bei sprechenden Figuren zusätzlich freigegebene Stimme und bestandener relevanter audiovisueller Test (Dialogtreue, Sprecherzuordnung, LipSync). Für die jeweilige Produktion muss der konkrete Dialogtrack geprüft sein. Bei wortlosen Figuren kein audiovisueller Test erforderlich. Geeignete Mehrsprecher-Setups gesondert absichern. Nicht bestandene oder offene Tests blockieren die entsprechende reguläre Freigabe, nicht ausdrücklich freigegebene Vorproduktionstests. Die vollständige Referenzmappe bleibt der angestrebte Standard; noch offene Zusatzreferenzen und ihre ausstehenden Nutzentests ausdrücklich dokumentieren. Für die konkrete Produktion erforderliche Referenzen müssen vorhanden und freigegeben sein. Eine Gruppenreferenz allein bestätigt weder eine individuelle Registrierung noch eine akustische Identität. Übergangstests nur nach ausdrücklicher Freigabe. Status nicht aufgrund von Vermutungen hochstufen.
+
+3. FESTES HAUPTENSEMBLE – NEUN FIGUREN, SIEBEN ERWACHSENE IM STARTFOKUS
+
+Die ursprünglichen sieben Figuren stammen aus dem ausgewählten Gruppenbild StoneAige-Core-Cast-Reference.png. Von links nach rechts: Tom, Lisa, Max, Mia, Grandma, Chief, Doc. Das bestehende Bild enthält Ben und Zoe nicht. Für neu hinzukommende Figuren ist eine eigenständige Identitätsvorlage zu entwickeln und zu prüfen; Ben und Zoe besitzen inzwischen jeweils ein eigenständig entwickeltes, ausdrücklich freigegebenes Character Sheet. Die Identität wird durch die freigegebene Bildreferenz bestimmt, nicht allein durch Text. Katalog-IDs SA-C101–109 sind interne Kennungen; die früheren IDs SA-C001–008 bezeichneten andere Entwürfe und werden nicht als bestehende Asset-IDs weiterverwendet.
+Die archetypischen Grundhaltungen der ursprünglichen Figuren folgen dem Gruppenbild; Ben und Zoe erweitern das Konzept nach Nutzerentscheidung vom 29.12.2026. Stimmcharaktere sind unverbindliche Casting-Vorschläge, keine ausgewählten ElevenLabs-Stimmen. Keine konkreten Voice IDs oder registrierten HappyWan-Namen sind nachgewiesen. Für Tom, Lisa, Grandma, Chief, Doc, Ben und Zoe sind die vollständigen individuellen Referenzmappen v1.0 visuell vom Nutzer freigegeben (alle sieben Erwachsenen im Startfokus); Rechte und technische Abnahme sind offen. Für die zurückgestellten Figuren Max und Mia sind individuelle Freigaben nicht nachgewiesen. Die neun früher gesichteten Tom-Kandidaten sind historische, nicht aktive Entwürfe. Der aktuelle Stand und die Dateinachweise stehen unten separat. Beziehungen und Berufe sind keine unveränderlichen Serienbiografien. Die Rule of Funny gilt für alle Figuren.
+
+Konzeptionelle Dynamik (29.12.2026): Tom und Lisa sowie Ben und Zoe sind Paare, Nachbarn und eng befreundet. Tom und Ben sind beste Freunde trotz gegensätzlicher Grundhaltungen (pragmatisch/eigennützig versus idealistisch/hilfsbereit); Lisa und Zoe verstehen sich hervorragend (strategisch/souverän versus impulsiv/ungehemmt). Beide Freundschaften bestehen unabhängig von den Kontrasten. Wechselnde Allianzen sind ausdrücklich möglich: Tom und Zoe können sich in fragwürdigen Ideen bestärken, während Lisa und Ben versuchen, das Chaos zu kontrollieren; Ben kann Tom unerwartet übertrumpfen. Beziehungen sind eine wiederkehrende Ausgangslage, keine Pflicht für jeden Sketch. Jede Geschichte soll grundsätzlich ohne Vorwissen funktionieren.
+
+ID: SA-C101
+Name: Tom
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT; Nutzer-Upload Unknown-2.png (Core-Cast-Gruppenbild, Tom links), davon abgeleitetes Character Sheet vom Nutzer am 29.12.2026 ausdrücklich freigegeben.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe der sieben Referenzen v1.0; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Tom.png; SHA-256 6ed9e01bedc1ec8440889b91dc37d1f0fe97e43801d30af530bd516070257360; 1672×941; Porträt, Frontal- und 3/4-Ganzkörperansicht; zweischultrige V-Ausschnitt-Felltunika; verdeckte Finger und Zähne nicht vollständig beurteilbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Tom-Side-View.png; SHA-256 43a25197de43bbc28fbb8df5746057f6ab6b433be44eca8071a2552af4f5f1ae; 1024×1536; Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Tom-Back-View.png; SHA-256 2e4ef2c85e24260e93f46c3180f33ae53ff1df411d9ed53209f51102f3b96b9d; 1086×1448; Ganzkörper-Rückenansicht, Rückseite des Gürtels ohne Knochenschnalle; sichtbare Hände vierstellig.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Tom-Face-Close-up.png; SHA-256 2caba3cf0a30eb4269bea359c7a0fc830a93752a14a3302079b1aa05b3e901d1; 1254×1254; Frontales neutrales bis freundliches Gesichtsporträt mit geschlossenem Mund; Zähne nicht sichtbar.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Tom-Expression-Sheet.png; SHA-256 e24666f7f4a9cbe5e4aefca62280d083ba897112a458293b43c54a6d4f15847c; 1536×1024; 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, lachend, wütend, erschrocken, skeptisch; Zähne und Zunge bei Lachen sichtbar; sichtbare Zahnform und Farbe plausibel, dynamische Konsistenz offen.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Tom-Body-Pose-Sheet.png; SHA-256 0bd58f3ebde418552ac64ae3d0de57098220ae26f23c062d49e945b3198e04ce; 1774×887; Gehen, Sitzen, verschränkte Arme und Schulterzucken; durch Pose verdeckte Finger nicht abschließend beurteilbar.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Tom-Hand-Reference-Sheet.png; SHA-256 ec06985e83c4c59fc00ab2f3104d63148e817322dd692deb571078e6ca35b1f9; 1670×941; Korrigierte Fassung; Handfläche und Handrücken mit spiegelgerechter Daumenorientierung, jeweils genau drei Finger plus Daumen.
+Dateiquelle: ChatGPT-Bildgenerierung, direkt bzw. aus freigegebenem Character Sheet; unveränderte PNG im Archiv StoneAige-Tom-Referenzen-v1.0.zip, Dateinachweise in Abschnitt 4 und im Archivmanifest. Rechteprüfung OFFEN; alle älteren Tom-Kandidaten sowie der erste neue Handentwurf sind nicht aktiv. Registrierung und technische Tests nicht erfolgt.
+Zusatzreferenz-Nutzentests: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Witziger Alltagsmensch; selbstbewusst, locker, pragmatisch. Geeignet für Beziehungs- und Alltagsgags.
+Visuelle Anker (freigegebenes Character Sheet v1.0): Kräftiger kompakter erwachsener Mann, zerzaustes dunkelbraunes Haar, Bartstoppeln, große rundliche Nase, große braune Augen, breites Gesicht; goldorangene ärmellose Felltunika mit V-Ausschnitt über beiden Schultern, unregelmäßige dunkelbraune Flecken, dunkler Ledergürtel mit heller Knochen-Gürtelschnalle und braune Sandalen. Der frühere einseitige Schnitt ist durch den Nutzerabgleich mit dem Core-Cast-Bild und die Freigabe des Character Sheets überholt.
+Description: Stocky caveman, messy brown hair, stubble, broad face, bone-buckle hide outfit.
+Stimme: OFFEN. Vorschlag: warmer, leicht rauer erwachsener Bariton; trocken und selbstsicher.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+
+ID: SA-C102
+Name: Lisa
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT; Nutzer-Upload Unknown-2(1).png (Core-Cast-Gruppenbild, Lisa zweite Figur von links; mit dem dokumentierten Unknown-2.png bytegleich); davon abgeleitetes Character Sheet vom Nutzer am 29.12.2026 ausdrücklich visuell freigegeben. Neue Frisur und Accessoires ausdrücklich beibehalten.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe der sieben Referenzen v1.0, Nutzer 29.12.2026; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Lisa.png; SHA-256 f1e12f29770bbf75dcf42a0f46131de1d41521b23b84257026bc2bd7443bc94c; 1671×941; Porträt, Frontal- und 3/4-Ganzkörperansicht. Hochsteckfrisur etwas voluminöser, Knochenhaarspange größer als im Core-Cast-Bild; vom Nutzer ausdrücklich übernommen. Finger teilweise verdeckt; Zähne nicht sichtbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Lisa-Side-View.png; SHA-256 25eff414694339dc1487fcc1ad3eeb5593ec16cf167d8a7668606cad63ea5872; 1024×1536; Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt. Zähne nicht sichtbar.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Lisa-Back-View.png; SHA-256 7f1ec3cdb7584ecebc3fd873d5c1d02b92ca699d25a03a1e3898df00ff27fcf4; 1086×1448; Ganzkörper-Rückenansicht; Rückseite der Hochsteckfrisur, Fellkleid und Gürtel plausibel ergänzt; kein dazu erfundener rückseitiger Frontverschluss. Finger durch Handhaltung teilweise verdeckt; Gesicht/Zähne nicht sichtbar.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Lisa-Face-Close-up.png; SHA-256 9d3d9dc3212f5674c4c2758a0bec69f4d7bd404c49e9c0bf75833ed2f355a7d1; 1254×1254; Frontales freundlich-neutrales Nahporträt mit geschlossenem Mund; Gesichtsmerkmale und Accessoires konsistent. Hände und Zähne nicht sichtbar.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Lisa-Expression-Sheet.png; SHA-256 c400a8a4796c64d580f3ad4790596ea7899b7e65b0e798a70b0587a6908ce9a8; 1536×1024; 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, laut lachend, wütend, erschrocken, skeptisch. Zähne und Zunge beim Lachen sichtbar; sichtbare Zahnform und Farbe über Ausdrücke plausibel konsistent. Zahnform war im Core-Cast-Bild und Character Sheet nicht sichtbar und wurde hier ergänzt. Hände nicht sichtbar; dynamische Konsistenz offen.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Lisa-Body-Pose-Sheet.png; SHA-256 725fe28eabe111b069001e72ab2231377652b9970c665e37a7ba3a454ad88ce3; 1774×887; Gehen, Sitzen, verschränkte Arme und Schulterzucken in einer Reihe. Identität und Grundkleidung konsistent. Sichtbare Handanatomie plausibel; durch Pose verdeckte Finger nicht abschließend beurteilbar. Zähne nicht sichtbar.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Lisa-Hand-Reference-Sheet.png; SHA-256 d6a1c075c5e524f3fa5e66c9aa30c023d232d821c89b41e885536c616f708c3f; 1672×941; Dieselbe rechte Hand: Handfläche links und Handrücken rechts, spiegelgerechte Daumenorientierung; jeweils genau drei Finger plus Daumen, stimmige Fingernägel und Hautästhetik. Keine andere Handanatomie behauptet.
+Dateiquelle: ChatGPT-Bildgenerierung; Character Sheet direkt aus Core-Cast, Zusatzreferenzen aus dem freigegebenen Character Sheet. Toms freigegebene Referenzen ausschließlich als Studio-, Layout-, Licht- und Materialreferenz. Unveränderte PNG im Archiv StoneAige-Lisa-Referenzen-v1.0.zip, Dateinachweise in Abschnitt 4 und im Archivmanifest. Rechteprüfung OFFEN; Registrierung und technische Tests nicht erfolgt.
+Zusatzreferenz-Nutzentests: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Souveräne, schlagfertige Partnerin; clever, direkt, häufig die ruhigere Gegenfigur.
+Visuelle Anker (freigegebenes Character Sheet v1.0): Schlanke erwachsene Frau mit warmer pfirsichfarbener Haut, runden Wangen mit Sommersprossen, braunen mandelförmigen Augen mit markanten dunklen Wimpern, rotbraunen Augenbrauen und kleiner rundlicher Nase; stark voluminöse rotbraune Hochsteckfrisur mit seitlich geschwungenen losen Locken, großer cremefarbener Knochenhaarspange und großen cremefarbenen Creolen; figurbetontes goldoranges Fellkleid mit schmalen Trägern, unregelmäßigen dunkelbraunen Flecken und gezacktem Saum, dunkler Ledergürtel mit kleinen hellen Knochen-/Zahnornamenten vorn, braune Lederriemensandalen. Neue Frisur und Accessoires haben nach ausdrücklicher Nutzerfreigabe Vorrang vor früherer Core-Cast-Interpretation; Rückseite und Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
+Description: Confident cavewoman, auburn updo, bone hairpin, hoop earrings, spotted hide.
+Stimme: OFFEN. Vorschlag: klare, selbstbewusste erwachsene Frauenstimme; trocken und beweglich.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+
+ID: SA-C103
+Name: Max
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: ZURÜCKGESTELLT; bleibt Ensemblefigur, keine aktive Besetzung zum Start. Reaktivierung nach Nutzerentscheidung.
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT (Nutzer-Upload Unknown-2.png; individuelle Identitätsfreigabe offen), Position 3 von links
+Referenzmappe: OFFEN (Freigaben in den vorliegenden Projektquellen nicht nachgewiesen)
+- Character Sheet: OFFEN; geplanter Dateiname StoneAige-Character-Max.png
+- Side View: OFFEN
+- Back View: OFFEN
+- Face Close-up: OFFEN
+- Expression Sheet: OFFEN
+- Body Pose Sheet: OFFEN
+- Hand Reference Sheet: OFFEN
+Zusatzreferenz-Nutzentests: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Neugieriger, cleverer Junge; kindliche Logik, spielerische Fehlinterpretationen.
+Visuelle Anker: Kleiner Junge, struppiges braunes Haar, große Ohren, Sommersprossen, breite Mimik, Fellkleidung mit diagonalem Taschenriemen.
+Description: Clever caveboy, messy brown hair, freckles, large ears, hide tunic and pouch.
+Stimme: OFFEN. Vorschlag: altersgerecht jugendlicher, lebendiger Klang; neugierig, präzise.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+
+ID: SA-C104
+Name: Mia
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: ZURÜCKGESTELLT; bleibt Ensemblefigur, keine aktive Besetzung zum Start. Reaktivierung nach Nutzerentscheidung.
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT (Nutzer-Upload Unknown-2.png; individuelle Identitätsfreigabe offen), Position 4 von links
+Referenzmappe: OFFEN (Freigaben in den vorliegenden Projektquellen nicht nachgewiesen)
+- Character Sheet: OFFEN; geplanter Dateiname StoneAige-Character-Mia.png
+- Side View: OFFEN
+- Back View: OFFEN
+- Face Close-up: OFFEN
+- Expression Sheet: OFFEN
+- Body Pose Sheet: OFFEN
+- Hand Reference Sheet: OFFEN
+Zusatzreferenz-Nutzentests: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Schlagfertiges, mutiges Mädchen; selbstbewusst, beobachtend, unerwartet direkt.
+Visuelle Anker: Kleines Mädchen mit dunklem Haar in zwei hohen Dutts mit Knochenaccessoires, markanter Mimik, gegürteter Fellkleidung.
+Description: Bold cavegirl, dark double buns, bone hairpins, spotted hide dress.
+Stimme: OFFEN. Vorschlag: altersgerecht jugendlicher, klarer Klang; selbstbewusst, trocken.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+
+ID: SA-C105
+Name: Grandma
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT; Nutzer-Upload Unknown-2(2).png (Core-Cast-Gruppenbild, Grandma Position 5), identische SHA-256 wie ursprüngliche Core-Cast-Quelle; individuelles Character Sheet am 29.12.2026 ausdrücklich freigegeben.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe der sieben Referenzen v1.0; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Grandma.png; SHA-256 2d0c2c5f79cad61a4df3e60a807db2a2633873eb00f70479304e6d21e61aa270; 1672×941; Porträt, Frontal- und 3/4-Ganzkörperansicht; Identität, Silhouette, Kleidung und Accessoires stimmen mit der freigegebenen Vorlage überein; Haarknochen größer als im Core-Cast-Bild, ausdrücklich vor der Nutzerfreigabe benannt. Mund geschlossen, Zähne nicht beurteilbar; verdeckte Finger nicht vollständig beurteilbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Grandma-Side-View.png; SHA-256 f698fb19ee22dbe3e5c17e3877b6e5045e98a51c758e5f95f7249573a55be342; 1024×1536; Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt; Mund geschlossen, Zähne nicht sichtbar.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Grandma-Back-View.png; SHA-256 53f84879f6a4fc6dc7663d659c84635d5ffb18c19779cbb423a33c05c2f8d412; 1086×1448; Ganzkörper-Rückenansicht, Frisur und Knochenstift, Ohrringe, hinterer Halskettenverlauf ohne vorderen Anhänger, Fellkleid ohne Gürtel; sichtbar je drei Finger plus Daumen. Nicht in Ausgangsbild sichtbare Rückseite plausibel ergänzt.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Grandma-Face-Close-up.png; SHA-256 5ac5bc448516a8545bd5f55d4b8d6a8e6928385514614ae5f1018a1fe92d45cc; 1254×1254; Frontales Kopf-Schulter-Porträt, neutraler geschlossener Mund; Brille, Gesichtsfalten, Frisur und Schmuck erhalten. Zähne nicht sichtbar.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Grandma-Expression-Sheet.png; SHA-256 d3aec712fc1dd95816f3c6679d7a59f653e71110ef1a73f1f992ae875fcf5d94; 1536×1024; 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, laut lachend, wütend, erschrocken, skeptisch; Zähne und Zunge beim Lachen sichtbar. Breite, abgerundete, elfenbeinfarbene Zähne wirken über sichtbare Ausdrücke plausibel konsistent; nicht sichtbare Zahnreihen und dynamische Mundanatomie bleiben offen. Zahnform erstmals in dieser Referenz konkretisiert.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Grandma-Body-Pose-Sheet.png; SHA-256 a91b95175deb2c894320a4479032c0bd44e197262899b1d1391d3a575738db20; 1774×887; Gehen, Sitzen auf neutralem Stein, verschränkte Arme, Schulterzucken; Silhouette, Kleidung und Accessoires erhalten. Eindeutig sichtbare Finger plausibel vierstellig; durch Pose verdeckte Finger nicht abschließend beurteilbar.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Grandma-Hand-Reference-Sheet.png; SHA-256 50cde08ea3c70be68adace29bc63f5d6b598c73438677a923a07f7dcb0a02ebc; 1671×941; Handinnenfläche links und Handrücken rechts mit anatomisch spiegelgerechter Daumenposition, jeweils genau drei Finger plus Daumen; Falten und Hautmaterial passend. Bild zeigt bei nach oben gerichteten Fingern die linke Hand (Handfläche: Daumen bildlinks; Handrücken: Daumen bildrechts), abweichend vom automatisch vergebenen Library-Titel; keine Anforderung an bestimmte Handseite.
+Dateiquelle: ChatGPT-Bildgenerierung; Character Sheet direkt aus Core-Cast-Identität, Tom-Character-Sheet ausschließlich Stil/Layout; sechs Zusatzreferenzen aus freigegebenem Grandma-Character-Sheet. Unveränderte Original-PNG im Archiv StoneAige-Grandma-Referenzen-v1.0.zip, Dateinachweise §4 und Freigabe-und-Manifest.txt. Rechteprüfung, Registrierung und praktische Tests OFFEN.
+Zusatzreferenz-Nutzentests: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Sarkastische, robuste Seniorin; unverblümt, unberechenbar, trocken.
+Visuelle Anker (freigegebenes Character Sheet v1.0): Kompakte ältere Frau mit kurzen kräftigen Beinen und breitem Oberkörper, warme pfirsichfarbene gealterte Knet-Haut und markante Falten, große rundliche Nase, kräftige graue Augenbrauen, braune halbgeschlossene Augen, dunkelbraune eckige Brille; hoher silbergrauer Dutt mit horizontalem vergrößertem elfenbeinfarbenem Knochen und goldorangener Haarbindung, gewellte seitliche Haarpartien, elfenbeinfarbene Tropfenohrringe, abwechselnd braune und elfenbeinfarbene Perlenkette mit Knochenanhänger; ärmelloses goldoranges, dunkelbraun geflecktes Fellkleid mit unregelmäßigem Saum ohne Gürtel, braune Riemensandalen. Zahnform in Expression Sheet plausibel ergänzt und visuell freigegeben; dynamische Konsistenz offen.
+Description: Stocky elderly cavewoman, gray updo, square glasses, spotted hide dress.
+Stimme: OFFEN. Vorschlag: reife, leicht raue Frauenstimme; trocken, pointiert, ohne erzwungenes Zittern.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+
+ID: SA-C106
+Name: Chief
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT; Nutzer-Upload Unknown-2(7).png (Core-Cast-Gruppenbild, Position 6 von links / zweite Figur von rechts; SHA-256 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b; bytegleich mit ursprünglicher Core-Cast-Quelle). Individuelles Character Sheet ausdrücklich freigegeben am 29.12.2026.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe aller sieben Referenzen v1.0, Nutzer 29.12.2026; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Chief.png; SHA-256 33ded472e3f57ee737ed9dc186d581d35ae4a912e59bba16030469ea872e4dff; 1672×941; Character Sheet visuell ausdrücklich freigegeben am 29.12.2026; Kopfschmuck etwas größer als Core-Cast-Quelle; verdeckte Finger und Zähne nicht vollständig beurteilbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Chief-Side-View.png; SHA-256 c013d8cde4455baee4a9a2ff8d80d2c9c2997cb12ee6cd636068e5a28274004c; 1024×1536; Exaktes Seitenprofil; vier sichtbare Finger (3 + Daumen); abgewandte Hand und Zähne nicht beurteilbar. Knochenperspektive zeigt unterschiedliche sichtbare Höhen; räumliche Position aus Einzelansichten nicht verifizierbar.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Chief-Back-View.png; SHA-256 91ee4bc39107fcefafaf083cfac405c12b5d71a0e130782e045da46e8437cdf6; 1086×1448; Korrigierte Fassung; asymmetrischer Kopfschmuck in Rückansicht seitenverkehrt zur Front. Rückseitige Fellzeichnung, Haarverlauf und Kleidungsdetails aus Vorderansicht konservativ ergänzt, da nicht abgebildet. Geschlossene Hände nicht vollständig beurteilbar, Gesicht unsichtbar.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Chief-Face-Close-up.png; SHA-256 cb174e670c8a3d2426eaf0cea16d3ae03c246e874a702b032531c35994ea05db; 1254×1254; Korrigierte Fassung; asymmetrischer Kopfschmuck und Identitätsmerkmale konsistent. Geschlossener Mund, Zähne nicht sichtbar.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Chief-Expression-Sheet.png; SHA-256 cb367833e9c642958cfea1f0ebbd3af7caed545fd36d7003615b51c79a3b3745; 1536×1024; Sechs Ausdrücke im vorgeschriebenen 3×2-Raster; sichtbare Zahnform und Farbe, Mund und Zunge plausibel konsistent; Zahnform ergänzt, da im Character Sheet nicht sichtbar.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Chief-Body-Pose-Sheet.png; SHA-256 f4751de55a157f2f2938dd5647d4c82fa7c5a7d538a7ce472b54c71aae5a9329; 1774×887; Korrigierte Sitzpose; drei Finger plus Daumen an beiden sitzenden Händen und sichtbar in Schulterzuckpose. Verdeckte oder überlagerte Finger beim Gehen und bei verschränkten Armen nicht vollständig beurteilbar. Grauer neutraler Sitzblock als notwendige Posenstütze.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Chief-Hand-Reference-Sheet.png; SHA-256 c461706f0f8553ebee55506a5f608a5f816a13eb48fa2c36a1bafdad47a279da; 1671×941; Rechte Hand, Handfläche und Handrücken; je drei Finger plus Daumen, anatomisch passende spiegelbildliche Daumenposition, kurze Nägel und Lederband konsistent.
+Dateiquelle: ChatGPT-Bildgenerierung; Character Sheet direkt aus Core-Cast-Identität; sechs Zusatzreferenzen aus dem freigegebenen Character Sheet, gezielte Korrekturen anhand daraus abgeleiteter Bilder. Nutzerfreigaben: jeweils ausdrücklich „Freigabe erteilt“ (Character Sheet und vollständige Mappe). Frühere Fassungen von Back View, Face Close-up und Body Pose Sheet nicht aktiv. Unveränderte Original-PNG im Archiv StoneAige-Chief-Referenzen-v1.0.zip; Dateinachweise §4 und Freigabe-und-Manifest.txt.
+Zusatzreferenz-Nutzentests: OFFEN
+Nutzungsrechte: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Stolze Autoritätsfigur; dominant, dramatisch, anfällig für absurde Machtlogik.
+Visuelle Anker (freigegebenes Character Sheet v1.0): Sehr kräftiger erwachsener Mann mit breitem tonnenförmigem Oberkörper, massiven Armen und kurzen kräftigen Beinen; warmer pfirsichfarbener Hautton, große gerundete orangefarbene Nase, markante dunkle schwere Brauen, dunkelbraune Augen, langes zotteliges dunkelbraunes Haar, dichter voller dunkler Bart und Schnurrbart. Asymmetrischer heller Knochenkopfschmuck: zwei hochstehende Knochenenden auf dem Kopf, ein seitlich tiefer abstehendes drittes Knochenende an der anatomisch rechten Seite. Offene goldorange dunkelbraun gefleckte zottelige Fellweste, behaarte Brust, Halskette mit Knochenperlen und rundem dunklem Medaillon mit hellem sternförmigem Knochenmotiv, breiter brauner Ledergürtel mit vier vorderen hellen Zahn-/Knochenanhängern, passender kurzer Fellrock mit gezacktem Saum, braune Lederwickel an Handgelenken und Knöcheln, braune Riemensandalen. Kopfschmuck etwas größer als Core-Cast-Quelle, vor Freigabe benannt und akzeptiert. Rückseitige Details und Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
+Description (für spätere Registrierung, an Bildfreigabe angepasst): Massive adult bearded caveman with a broad barrel chest, powerful arms, short strong legs, warm peach-tan skin, long shaggy dark brown hair, a full dark beard, heavy eyebrows, a rounded orange nose, asymmetrical three-ended ivory bone headdress, an open gold-orange spotted fur vest, matching hide skirt, round bone-star medallion, four-tooth belt, leather wrist and ankle wraps, and brown sandals.
+Stimme: OFFEN. Vorschlag: tiefe, volle Männerstimme; autoritär, gravitätisch, flexibel.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+Produktions-/Uploadfreigabe: OFFEN
+
+ID: SA-C107
+Name: Doc
+Type: Characters
+Besetzung: ENSEMBLE
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: VERFÜGBAR GEPRÜFT; Nutzer-Upload Unknown-2(3).png (Core-Cast-Gruppenbild, Doc Position 7 von links), identische SHA-256 wie ursprüngliche Core-Cast-Quelle; individuelles Character Sheet am 29.12.2026 ausdrücklich freigegeben.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe der sieben Referenzen v1.0; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Doc.png; SHA-256 451464361ee740802032a19ccbde9e3bc77f628db29b793e6bedeb7c220d8975; 1672×941; Porträt, Frontal- und 3/4-Ganzkörperansicht. Gegenüber Core-Cast etwas helleres und voluminöseres Haar; vor der Nutzerfreigabe benannt. Spritze als szenenbezogene Requisite weggelassen; übrige Identitätsaccessoires erhalten. Finger teilweise überlagert; nicht überall eindeutig beurteilbar. Sichtbare Zähne in der 3/4-Ansicht plausibel; geschlossene Mundstellungen nicht beurteilbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Doc-Side-View.png; SHA-256 e11a09426b0b311f68c6d34f09de271f65cf8076ee237a4e7e96653b9c887b8b; 1024×1536; Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt. Tasche, Gürtel, Stethoskop, Stirnreflektor und Sandalen erhalten. Zähne nicht sichtbar.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Doc-Back-View.png; SHA-256 0300d36b00fd2fc224b4b9c4aaefc025848cd62878e943bbd27929ff4af031a4; 1024×1536; 180°-Ganzkörper-Rückenansicht. Nicht in der Ausgangsvorlage sichtbare Rückseite von Frisur, Kopfband, Fellkleidung und Gürtel plausibel ergänzt; Taschenrand an anatomisch rechter Seite. Finger durch Handhaltung teilweise verdeckt; Gesicht/Zähne nicht sichtbar.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Doc-Face-Close-up.png; SHA-256 c339f71307b2add9e252d95b2493a3bba251031d6e407dcb5f72224ed5ad80e9; 1122×1402; Frontales neutrales bis freundlich geschlossenes Mundporträt; Gesichtsmerkmale, Haar, Schnurrbart, Kopfband, Reflektor und Stethoskop konsistent. Hände und Zähne nicht sichtbar.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Doc-Expression-Sheet.png; SHA-256 1592281d3c8d1700a9fd88ccb4e9ae00ef7bf0be97573949384943a5bb1c4dc9; 1536×1024; 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich, laut lachend, wütend, erschrocken, skeptisch. Zähne und Zunge beim Lachen sichtbar; sichtbare Zahnform und elfenbeinartige Farbe plausibel konsistent. Nicht sichtbare Zahnreihen, dynamische Mundanatomie und Hände nicht beurteilbar.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Doc-Body-Pose-Sheet.png; SHA-256 979ab737aa37796511bbe63b69235832f9166b12d7fed9ba2ffbe23bbb98c704; 1774×887; Gehen, Sitzen auf neutralem Stein, verschränkte Arme und Schulterzucken in einer Reihe; Identität und Grundkleidung stimmig. Sichtbare Handanatomie plausibel; teils verdeckte oder überlagerte Finger nicht abschließend beurteilbar. Sichtbare Zähne plausibel konsistent.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Doc-Hand-Reference-Sheet.png; SHA-256 e28662dd86396e18791ae36bdf38bb04b49700e8d0ae1a8c90f60118c31968aa; 1672×941; Handfläche links, Handrücken rechts; spiegelgerechte Daumenorientierung derselben Hand. Jeweils exakt drei Finger plus Daumen, anatomisch plausible Falten, Fingernägel und Hautästhetik.
+Dateiquelle: ChatGPT-Bildgenerierung; Character Sheet direkt aus Core-Cast-Identität, sechs Zusatzreferenzen ausschließlich aus freigegebenem Doc-Character-Sheet. Unveränderte Original-PNG im Archiv StoneAige-Doc-Referenzen-v1.0.zip, Dateinachweise §4 und Freigabe-und-Manifest.txt. Rechteprüfung, Registrierung und praktische Tests OFFEN.
+Zusatzreferenz-Nutzentests: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: Exzentrischer Steinzeitarzt und Experte; scheinbar kompetent, schräg, absurd sachlich.
+Visuelle Anker (freigegebenes Character Sheet v1.0): Schlanker älter wirkender Mann mit langen schmalen Armen, Beinen und Hals, warmer pfirsichfarbener strukturierter Knet-Haut, länglichem Kinn, großer rundlicher Nase, großen braunen Augen, Ohren und buschigem grauem Schnurrbart ohne Vollbart; voluminöses, wild zerzaustes hellgraues Haar, runder heller Stirnreflektor mit zentraler dunkler Öffnung am braunen Kopfband; goldorangene ärmellose Felltunika mit unregelmäßigen dunkelbraunen Flecken und gezacktem Saum, brauner Gürtel mit Knoten, braune Arzttasche mit hellem Kreuz vorn an der anatomisch rechten Hüfte, U-förmiges Stethoskop mit zwei hellen runden Enden und braune Riemensandalen. Etwas helleres und voluminöseres Haar gegenüber dem Core-Cast-Bild vor Freigabe benannt und mit dem Character Sheet freigegeben. Die Spritze ist eine szenenbezogene Requisite und kein fester Identitätsanker. Rückseite und Mundanatomie gemäß ergänzender freigegebener Referenzmappe v1.0.
+Description: Lean elderly cave doctor, wild light gray hair, gray mustache, round head mirror, spotted hide tunic, stethoscope and medical pouch.
+Stimme: OFFEN. Vorschlag: markante, etwas nasale oder raue Männerstimme; lebhaft, exzentrisch.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+
+ID: SA-C108
+Name: Ben
+Type: Characters
+Besetzung: ENSEMBLE (konzeptionelle Aufnahme nach Nutzerentscheidung, 29.12.2026)
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: FREIGEGEBEN (eigenständig entwickeltes Character Sheet, Entwurfsvariante 3; Nutzerfreigabe 29.12.2026). Nutzer-Upload Unknown-2(5).png (Core-Cast-Gruppenbild) diente ausschließlich der Stil- und Größenorientierung, nicht als Identitätsvorlage; Ben ist darin nicht enthalten.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe aller sieben Referenzen v1.0, Nutzer 29.12.2026; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Ben.png; SHA-256 b0d4e80c789611800a70f0fb3aabf86c7cbb7143a94c81110bb971cf49b205e1; 1672×941; Character Sheet (Variante 3): Porträt, Frontal- und Dreiviertel-Ganzkörperansicht. Identitätsmerkmale und Grundkleidung einheitlich; verdeckte Finger sowie Zähne nicht vollständig beurteilbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Ben-Side-View.png; SHA-256 b915bc25cd796ad72a0a675c98358bc2827d76f6c29520102d2fec2a1a434304; 1024×1536; Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Ben-Back-View.png; SHA-256 e19d0437ec556095282f0591c31b867c8bbea363d88db7687ef218b14fed380c; 1024×1536; Ganzkörper-Rückenansicht; Rückseite der Frisur, linke Fellschulter, Gürtelrückseite ohne Schnalle und Sandalen plausibel ergänzt. Hände teilweise verdeckt.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Ben-Face-Close-up.png; SHA-256 46c5acc4b6fa55da69859bec4036de97470226428bc9566e5119a7af0228695c; 1254×1254; Frontales, freundlich-neutrales Kopf-Schulter-Porträt; Mund geschlossen, Zähne nicht sichtbar.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Ben-Expression-Sheet.png; SHA-256 5aa979deb3b5e01a392491fe490f5ae4add6703d1bd7cf65a80dd29860f8d411; 1536×1024; 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich (Zähne), lachend (Zähne und Zunge), wütend (Zähne zusammengebissen), erschrocken (Mund weit offen), skeptisch (eine Braue angehoben). Sichtbare Zahnform und Farbe plausibel konsistent; dynamische Mundanatomie offen.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Ben-Body-Pose-Sheet.png; SHA-256 78346acd1e2b2987f86f04e8ad01b038097b8f046b9d0d3e88c3c6fa777f91fa; 1920×819; Vier Posen: Gehen, Sitzen auf neutralem Steinblock, verschränkte Arme, Schulterzucken. Erkennbare Hände plausibel; durch Posen verdeckte Finger nicht abschließend beurteilbar.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Ben-Hand-Reference-Sheet.png; SHA-256 fdf1029ff0e3a6a27a011c5951ddff99e26d5696dad288e1532acba9acabb72c; 1672×941; Dieselbe rechte Hand: Innenfläche links und Handrücken rechts, spiegelgerechte Daumenorientierung, jeweils genau drei Finger plus Daumen; stimmige Hauttextur und Nägel an der Außenseite.
+Dateiquelle: ChatGPT-Bildgenerierung; neues Character Sheet (Variante 3) eigenständig entwickelt, Core-Cast ausschließlich Stil-/Größenreferenz; sechs Zusatzreferenzen ausschließlich aus freigegebenem Ben-Character-Sheet. Varianten 1 (zu attraktiv/glatt) und 2 (zu grobe Knetoberfläche) sind nicht aktive Entwürfe. Nutzerfreigaben: "Freigabe für Variante 3" und "Freigabe erteilt" (vollständige Mappe). Unveränderte Original-PNG im Archiv StoneAige-Ben-Referenzen-v1.0.zip, Dateinachweise §4 und Freigabe-und-Manifest.txt. Rechteprüfung, Registrierung und praktische Tests OFFEN.
+Zusatzreferenz-Nutzentests: OFFEN
+Nutzungsrechte: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: The Good Guy – gutgläubig, höflich, optimistisch, hilfsbereit und überkorrekt; idealistischer Gegenpol zu Tom.
+Komische Dynamik: Nimmt Aussagen wörtlich, vertraut anderen und versucht, auch absurde Situationen vernünftig zu lösen. Seine Aufrichtigkeit oder Naivität kann gelegentlich unerwartet zum Erfolg führen.
+Typische Beziehungen: Partner von Zoe; Nachbar und enger Freund von Tom und Lisa; bester Freund von Tom trotz unterschiedlicher Moralvorstellungen.
+Visuelle Anker (freigegebenes Character Sheet v1.0, Variante 3): Großer, sehr schlanker erwachsener Mann mit langen Beinen, länglichem Gesicht, ausgeprägtem Kinn, markanter langer gerundeter Nase und großen abstehenden Ohren; glatt rasiert, warmer heller pfirsichfarbener Hautton, blaue Augen, goldblondes ordentlich seitlich gescheiteltes Haar mit differenziert modellierten Strähnen und blonden Brauen. Asymmetrische gold-orange Felltunika über der linken Schulter mit unregelmäßigen dunkelbraunen Flecken, dunkelbrauner Ledergürtel mit ovaler heller Knochenschnalle vorn, braune Lederriemensandalen; keine weiteren Accessoires. Der feinere Materialfinish der Variante 3 ist freigegeben; Rückseite und sichtbare Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
+Description (für spätere Registrierung, an Bildfreigabe angepasst): Tall, lanky adult caveman with a long clean-shaven face, prominent chin, long rounded nose, large protruding ears, blue eyes, neat side-parted golden-blond hair, warm peach skin, a one-shoulder gold-orange spotted hide tunic, dark leather belt with a pale oval bone clasp, and brown leather sandals.
+Stimme: OFFEN. Casting-Vorschlag: Freundlicher, aufrichtiger erwachsener Männerklang, tendenziell höher als Toms Bariton.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+Produktions-/Uploadfreigabe: OFFEN
+
+ID: SA-C109
+Name: Zoe
+Type: Characters
+Besetzung: ENSEMBLE (konzeptionelle Aufnahme nach Nutzerentscheidung, 29.12.2026)
+Startphase: AKTIVER STARTFOKUS (konzeptionell, Produktionsbereitschaft separat).
+Ausgangsreferenz: FREIGEGEBEN (eigenständig entwickeltes Character Sheet, Entwurfsvariante 2; Nutzerfreigabe 29.12.2026). Nutzer-Upload Unknown-2(6).png (Core-Cast-Gruppenbild) diente ausschließlich der Stil- und Größenorientierung, nicht als Identitätsvorlage; Zoe ist darin nicht enthalten.
+Referenzmappe: VOLLSTÄNDIG FREIGEGEBEN (visuelle Identitäts-/Bildfreigabe aller sieben Referenzen v1.0, Nutzer 29.12.2026; Nutzungsrechte OFFEN; keine Produktions- oder Uploadfreigabe; HappyWan-Abnahme OFFEN).
+- Character Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Character-Zoe.png; SHA-256 9fcf493a1210f400ca35eb4b752e41140b53b630621d651ac869fb8ed98ef301; 1672×941; Character Sheet (Variante 2): Porträt, Frontalansicht und Dreiviertelansicht. Dunkelbrauner Hautton, Locken, Schmuck, Kleidung und Proportionen konsistent; überlagerte Finger und Zähne nicht vollständig beurteilbar.
+- Side View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Zoe-Side-View.png; SHA-256 780065c3f2df75b8973c98c48c772cecb04fde697dd81fbded9de29925f35f51; 1024×1536; Korrigiertes rechtsblickendes Ganzkörper-Seitenprofil. Sichtbare rechte Hand genau drei Finger plus Daumen; gegenüberliegende Hand verdeckt.
+- Back View: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Zoe-Back-View.png; SHA-256 b8c61e3f7098ab78223be2aab9c110ffe5c406a2949584ec396e24cd4c8b05dd; 1024×1536; Ganzkörper-Rückenansicht. Lockenvolumen, rechte Fellschulter, Gürtel und Sandalen plausibel fortgeführt; teilweise verdeckte Finger und Accessoires nicht vollständig beurteilbar.
+- Face Close-up: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Zoe-Face-Close-up.png; SHA-256 0c865dd557937007de2f8c4010a1d74055b370f9253b56bb7b61a5a134575a10; 1254×1254; Frontales, neutral-freundliches Kopf-Schulter-Porträt. Geschlossener Mund; keine sichtbaren Zähne oder Hände.
+- Expression Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Zoe-Expression-Sheet.png; SHA-256 b89e6c6b15af7d3f211e14a1208002530398ab68242fcee50da0eb6de4fb8c29; 1536×1024; 3×2-Raster: neutral (Mund geschlossen), glücklich (Zähne), laut lachend (Zähne und Zunge), wütend (zusammengebissene Zähne), erschrocken (Mund weit offen), skeptisch (eine Braue angehoben). Sichtbare Zahnform und Farbe plausibel konsistent; dynamische Mundanatomie offen.
+- Body Pose Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Zoe-Body-Pose-Sheet.png; SHA-256 7f3210cefaa574715ffdd68a764476a4904d6358d19361a69aa60ce239f14319; 1774×887; Korrigierte Endfassung: Gehen, Sitzen auf Steinbank, verschränkte Arme, Schulterzucken. Beide Sitzhände und beide offenen Schulterzuck-Hände sichtbar mit drei Fingern plus Daumen; überlagerte Finger in anderen Posen nicht abschließend beurteilbar.
+- Hand Reference Sheet: FREIGEGEBEN (Nutzer, 29.12.2026; v1.0); StoneAige-Zoe-Hand-Reference-Sheet.png; SHA-256 7031a7734a857c053c18df16855e6f4c6127260be46c505f9c40034bb923ff4c; 1672×941; Rechte Hand, Handinnenfläche links, Handrücken rechts; je drei Finger und ein Daumen. Plausible Daumenorientierung, Hauttextur und Nägel.
+Dateiquelle: ChatGPT-Bildgenerierung; neues Character Sheet (Variante 2) eigenständig entwickelt, Core-Cast ausschließlich Stil-/Größenreferenz; sechs Zusatzreferenzen aus der freigegebenen Identitätsbasis, gezielte Korrekturen anhand der daraus abgeleiteten Referenzen. Variante 1 (wärmerer mittelbrauner Hautton), erste Seitenansicht und drei frühere Body-Pose-Fassungen sind nicht aktiv (Fingerzahl/Daumenposition). Nutzerfreigaben: "Ja" auf die ausdrückliche Frage nach Variante 2 und "Freigabe erteilt" auf die Frage nach der vollständigen Mappe. Unveränderte Original-PNG im Archiv StoneAige-Zoe-Referenzen-v1.0.zip, Dateinachweise §4 und Freigabe-und-Manifest.txt. Rechteprüfung, Registrierung und praktische Tests OFFEN.
+Zusatzreferenz-Nutzentests: OFFEN
+Nutzungsrechte: OFFEN
+HappyWan-Registrierung: OFFEN
+Archetyp: The Wild Card – extrovertiert, impulsiv, lebenslustig, direkt und ungehemmt; spontane Ergänzung zu Lisas souveräner Grundhaltung.
+Komische Dynamik: Spricht aus, was andere nur denken; begeistert sich schnell für absurde oder fragwürdige Ideen. Kann mit Tom wechselnde komische Allianzen bilden.
+Typische Beziehungen: Partnerin von Ben; Nachbarin und enge Freundin von Tom und Lisa; beste Freundin von Lisa.
+Visuelle Anker (freigegebenes Character Sheet v1.0, Variante 2): kurvige erwachsene Frau, tief warmer dunkelbrauner Hautton, ausgeprägte runde Wangen, Sommersprossen, markante gerundete Nase, große dunkelbraune Augen, kräftige dunkle Brauen, voluminöses schwarzes offenes Lockenhaar. Asymmetrische helle Knochenohrringe (rechts zwei Winkelmotive, links zwei Punkte), sichelförmiger Knochenanhänger an dunkler Lederschnur. Goldoranges Fellkleid mit unregelmäßigen dunkelbraunen Flecken, rechte Schulter bedeckt und linke frei, gezackter Saum, brauner Ledergürtel mit seitlichem Knoten an der anatomisch linken Seite, braune Lederriemensandalen. Fein modellierte, hochwertige Stone-Aige-Claymation-Ästhetik; Rückseite und sichtbare Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
+Description (für spätere Registrierung, an Bildfreigabe angepasst): Curvy adult cavewoman with deep warm brown skin, prominent rounded cheeks, freckles, dark brown eyes, voluminous loose black curls, asymmetric carved bone earrings and crescent bone necklace, a one-shoulder gold-orange spotted hide dress, knotted leather belt, and brown leather sandals.
+Stimme: OFFEN. Casting-Vorschlag: Warmer, temperamentvoller erwachsener Frauenklang, leicht rauchig.
+Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Visueller Konsistenztest: OFFEN
+Audiovisueller Konsistenztest: OFFEN
+Produktions-/Uploadfreigabe: OFFEN
+
+Weitere feste Figuren erst nach konkretem Bedarf und Freigabe ergänzen. Die früheren acht allgemeinen Rollenentwürfe sind keine aktive Besetzung mehr; sie dürfen als Inspiration für neue Nebenfiguren genutzt werden.
+
+4. REFERENZQUELLEN
+
+Aktueller Inventarstand 29.12.2026: Core-Cast-Gruppenbild im Nutzer-Upload Unknown-2.png verfügbar und visuell geprüft (SHA-256 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b; Library-ID libfile_4e798f7974848191bfc055e9950fe5f6). Tom ist links, Lisa an Position 2 abgebildet; der Nutzer hat für beide die direkt daraus abgeleiteten Character Sheets und anschließend jeweils alle sechs Zusatzreferenzen ausdrücklich visuell freigegeben. Der erneute Nutzer-Upload Unknown-2(1).png (Library-ID libfile_d4618e69bc348191acd4f9c30f665701) ist per identischer SHA-256-Prüfsumme als bytegleich nachgewiesen. Der erneute Nutzer-Upload Unknown-2(2).png (Library-ID libfile_b607f2b1c1ac81918b26eafa395f8a4b) ist per identischer SHA-256-Prüfsumme ebenfalls bytegleich. Grandma (Position 5) erhielt daraus ein ausdrücklich freigegebenes Character Sheet und im Anschluss alle sechs visuell freigegebenen Zusatzreferenzen. Der erneute Nutzer-Upload Unknown-2(3).png (Library-ID libfile_8c6f2a873ce081919aa71b9cfd560d93) ist per identischer SHA-256-Prüfsumme ebenfalls bytegleich. Doc (Position 7) erhielt daraus ein ausdrücklich freigegebenes Character Sheet und im Anschluss alle sechs visuell freigegebenen Zusatzreferenzen. Der erneute Nutzer-Upload Unknown-2(5).png (Library-ID libfile_9f24b2d10c488191a4d7cfe95f2cae33) ist per identischer SHA-256-Prüfsumme ebenfalls bytegleich; bei Ben ausschließlich Stil-/Größenreferenz. Bens eigenständig entwickeltes Character Sheet (Variante 3) und alle sechs daraus abgeleiteten Zusatzreferenzen sind nun ausdrücklich visuell freigegeben. Der erneute Nutzer-Upload Unknown-2(6).png (Library-ID libfile_91d8e6ef80c08191ada0049af5a74773) ist per identischer SHA-256-Prüfsumme ebenfalls bytegleich; bei Zoe ausschließlich Stil-/Größenreferenz. Zoes eigenständig entwickeltes Character Sheet (Variante 2) und alle sechs daraus abgeleiteten finalen Zusatzreferenzen sind ausdrücklich visuell freigegeben. Der erneute Nutzer-Upload Unknown-2(7).png (Library-ID libfile_53b1148417408191b8020f4980744bc4) ist per identischer SHA-256-Prüfsumme ebenfalls bytegleich. Chief (Position 6) erhielt daraus ein ausdrücklich freigegebenes Character Sheet und anschließend sechs visuell freigegebene Zusatzreferenzen. Alle sieben Erwachsenen im Startfokus besitzen damit vollständig visuell freigegebene Referenzmappen v1.0. Max und Mia bleiben zurückgestellt und ihre individuellen Referenzen sind OFFEN. Registrierungen, Stimmen, Rechteprüfungen und praktische Tests bleiben für alle Figuren OFFEN.
+
+Aktive Tom-Referenzmappe v1.0: Archiv StoneAige-Tom-Referenzen-v1.0.zip. Originale PNG in der Library, unverändert mit standardisierten Archivnamen kopiert; Hashes und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Herkunft der Bildgenerierung und Nutzerfreigabe dokumentiert; Rechteprüfung OFFEN.
+- StoneAige-Character-Tom.png | Library-Original: Tom: Charakterblatt in drei Ansichten.png | libfile_5e4c0efd39648191b48f2351f8583e03 | SHA-256 6ed9e01bedc1ec8440889b91dc37d1f0fe97e43801d30af530bd516070257360
+- StoneAige-Tom-Side-View.png | Library-Original: Tom im rechten Seitenprofil.png | libfile_a8e65397dfdc819196d66b7637f93a00 | SHA-256 43a25197de43bbc28fbb8df5746057f6ab6b433be44eca8071a2552af4f5f1ae
+- StoneAige-Tom-Back-View.png | Library-Original: Tom von Stone Aige – technische Rückansicht.png | libfile_5aad2cc9b9248191b619bbecccb9a228 | SHA-256 2e4ef2c85e24260e93f46c3180f33ae53ff1df411d9ed53209f51102f3b96b9d
+- StoneAige-Tom-Face-Close-up.png | Library-Original: Tom im Knetfiguren-Porträt.png | libfile_07b22cf8778881919606b2be170bfa6e | SHA-256 2caba3cf0a30eb4269bea359c7a0fc830a93752a14a3302079b1aa05b3e901d1
+- StoneAige-Tom-Expression-Sheet.png | Library-Original: Tom der Höhlenmensch: Sechs Gesichtsausdrücke.png | libfile_6eac570123e48191914853337890e90f | SHA-256 e24666f7f4a9cbe5e4aefca62280d083ba897112a458293b43c54a6d4f15847c
+- StoneAige-Tom-Body-Pose-Sheet.png | Library-Original: Tom aus der Steinzeit: vier Posen.png | libfile_d9726c4d66cc8191b65b9665d8a85e04 | SHA-256 0bd58f3ebde418552ac64ae3d0de57098220ae26f23c062d49e945b3198e04ce
+- StoneAige-Tom-Hand-Reference-Sheet.png | Library-Original: Puppenhand-Referenz mit Handfläche und Handrücken.png | libfile_d74bb43097c88191a06bf14fe646e296 | SHA-256 ec06985e83c4c59fc00ab2f3104d63148e817322dd692deb571078e6ca35b1f9
+
+Aktive Lisa-Referenzmappe v1.0: Archiv StoneAige-Lisa-Referenzen-v1.0.zip. Originale generierte PNG unverändert mit standardisierten Archivnamen kopiert; Hashes und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Library-Originale gemäß Erstellungsnachweis; Rechteprüfung OFFEN.
+- StoneAige-Character-Lisa.png | Library-Original: Lisa: Steinzeit-Charakterbogen.png | libfile_46c870d9acb08191a56899127f0038cb | SHA-256 f1e12f29770bbf75dcf42a0f46131de1d41521b23b84257026bc2bd7443bc94c
+- StoneAige-Lisa-Side-View.png | Library-Original: Lisa im handgefertigten Seitenprofil.png | libfile_f1966747341081918319a8f65379311a | SHA-256 25eff414694339dc1487fcc1ad3eeb5593ec16cf167d8a7668606cad63ea5872
+- StoneAige-Lisa-Back-View.png | Library-Original: Lisa in Rückansicht im Fellkleid.png | libfile_c512c4eb256c81918c4cf948b035f1f2 | SHA-256 7f1ec3cdb7584ecebc3fd873d5c1d02b92ca699d25a03a1e3898df00ff27fcf4
+- StoneAige-Lisa-Face-Close-up.png | Library-Original: Lisa im Tonlook mit Knochenhaarspange.png | libfile_f16b4dd609d481919d2dd3ba53fc9af0 | SHA-256 9d3d9dc3212f5674c4c2758a0bec69f4d7bd404c49e9c0bf75833ed2f355a7d1
+- StoneAige-Lisa-Expression-Sheet.png | Library-Original: Lisas sechs Gesichtsausdrücke.png | libfile_6cf2bfe4c82c8191b635c39dbf666229 | SHA-256 c400a8a4796c64d580f3ad4790596ea7899b7e65b0e798a70b0587a6908ce9a8
+- StoneAige-Lisa-Body-Pose-Sheet.png | Library-Original: Lisa: Vier Posen im Studioblatt.png | libfile_03cc07b25fa08191a792aed8d8690e7b | SHA-256 725fe28eabe111b069001e72ab2231377652b9970c665e37a7ba3a454ad88ce3
+- StoneAige-Lisa-Hand-Reference-Sheet.png | Library-Original: Lisas rechte Hand in zwei Ansichten.png | libfile_01f10a48ee008191b0bad35254ed2d22 | SHA-256 d6a1c075c5e524f3fa5e66c9aa30c023d232d821c89b41e885536c616f708c3f
+
+Aktive Grandma-Referenzmappe v1.0: Archiv StoneAige-Grandma-Referenzen-v1.0.zip. Originale generierte PNG unverändert mit standardisierten Archivnamen kopiert; Hashes und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Library-Originale gemäß Erstellungsnachweis; Rechteprüfung OFFEN.
+- StoneAige-Character-Grandma.png | Library-Original: Grandma: Charakterbogen einer Tonpuppe.png | libfile_e2498d7411cc8191af5d7e2876364ce9 | SHA-256 2d0c2c5f79cad61a4df3e60a807db2a2633873eb00f70479304e6d21e61aa270
+- StoneAige-Grandma-Side-View.png | Library-Original: Großmutter im Seitenprofil – technische Referenz.png | libfile_f02e34113dac8191aacc22035720d235 | SHA-256 f698fb19ee22dbe3e5c17e3877b6e5045e98a51c758e5f95f7249573a55be342
+- StoneAige-Grandma-Back-View.png | Library-Original: Großmutter in 180° Rückansicht.png | libfile_6a4d2ba0e4f08191a63df9b588895b37 | SHA-256 53f84879f6a4fc6dc7663d659c84635d5ffb18c19779cbb423a33c05c2f8d412
+- StoneAige-Grandma-Face-Close-up.png | Library-Original: Großmutter: Claymation-Porträt mit Knochenhaarnadel.png | libfile_a19486c3213c8191b6b0fcfb7b958882 | SHA-256 5ac5bc448516a8545bd5f55d4b8d6a8e6928385514614ae5f1018a1fe92d45cc
+- StoneAige-Grandma-Expression-Sheet.png | Library-Original: Grandmas Ausdrucksblatt mit sechs Porträts.png | libfile_f8bbf2e80d0c8191bf7dec7a8fb50c89 | SHA-256 d3aec712fc1dd95816f3c6679d7a59f653e71110ef1a73f1f992ae875fcf5d94
+- StoneAige-Grandma-Body-Pose-Sheet.png | Library-Original: Großmutter: Technisches Vier-Posen-Blatt.png | libfile_338cf4c5ce148191ae1f44d5ff812be6 | SHA-256 a91b95175deb2c894320a4479032c0bd44e197262899b1d1391d3a575738db20
+- StoneAige-Grandma-Hand-Reference-Sheet.png | Library-Original: Großmutters rechte Hand – zwei Ansichten.png | libfile_b971425b9a388191922fb6fb763d0d7f | SHA-256 50cde08ea3c70be68adace29bc63f5d6b598c73438677a923a07f7dcb0a02ebc
+
+Aktive Doc-Referenzmappe v1.0: Archiv StoneAige-Doc-Referenzen-v1.0.zip. Originale generierte PNG unverändert mit standardisierten Archivnamen kopiert; Hashes und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Library-Originale gemäß Erstellungsnachweis; Rechteprüfung OFFEN.
+- StoneAige-Character-Doc.png | Library-Original: Doc in drei Tonpuppen-Ansichten.png | libfile_81cbf19237bc8191bb837561b00fd31d | SHA-256 451464361ee740802032a19ccbde9e3bc77f628db29b793e6bedeb7c220d8975
+- StoneAige-Doc-Side-View.png | Library-Original: Steinzeit-Doktor als Tonfigur im Seitenprofil.png | libfile_4254fc0f653481919db40dacd9307a7a | SHA-256 e11a09426b0b311f68c6d34f09de271f65cf8076ee237a4e7e96653b9c887b8b
+- StoneAige-Doc-Back-View.png | Library-Original: Stone Aige: vollständige Rückansicht.png | libfile_2ffcc07ecb988191b9c7f5f0e138bddc | SHA-256 0300d36b00fd2fc224b4b9c4aaefc025848cd62878e943bbd27929ff4af031a4
+- StoneAige-Doc-Face-Close-up.png | Library-Original: Docs neutrales Studio-Porträt.png | libfile_9eed0687d3c481918bfe0b806e33b3d9 | SHA-256 c339f71307b2add9e252d95b2493a3bba251031d6e407dcb5f72224ed5ad80e9
+- StoneAige-Doc-Expression-Sheet.png | Library-Original: Sechs Ausdrücke des Clay-Doktors.png | libfile_30fdc6ca9e6481919ecc2b7c1702b8bf | SHA-256 1592281d3c8d1700a9fd88ccb4e9ae00ef7bf0be97573949384943a5bb1c4dc9
+- StoneAige-Doc-Body-Pose-Sheet.png | Library-Original: Doc als Tonfigur in vier Posen.png | libfile_53d0c84654d48191ae8de26274616f6b | SHA-256 979ab737aa37796511bbe63b69235832f9166b12d7fed9ba2ffbe23bbb98c704
+- StoneAige-Doc-Hand-Reference-Sheet.png | Library-Original: Rechte Hand: Innen- und Außenansicht.png | libfile_187cef6a071081918954cba4d78fbe7a | SHA-256 e28662dd86396e18791ae36bdf38bb04b49700e8d0ae1a8c90f60118c31968aa
+
+Aktive Ben-Referenzmappe v1.0: Archiv StoneAige-Ben-Referenzen-v1.0.zip (Library-ID libfile_805945fc4f9c8191a521b3d27c64c5a7). Originale generierte PNG unverändert mit standardisierten Archivnamen kopiert; Hashes, Freigaben und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Archiv vollständig und bytegleich zu den jeweils sieben freigegebenen PNG-Originalen geprüft; Rechteprüfung OFFEN.
+- StoneAige-Character-Ben.png | Library-Original: Ben in drei 3D-Charakteransichten.png | libfile_df14a3d46ec081918a3db2ed597bbdb9 | SHA-256 b0d4e80c789611800a70f0fb3aabf86c7cbb7143a94c81110bb971cf49b205e1
+- StoneAige-Ben-Side-View.png | Library-Original: Ben im präzisen 90-Grad-Seitenprofil.png | libfile_e2ec7c1dd8888191ae7e24d148835169 | SHA-256 b915bc25cd796ad72a0a675c98358bc2827d76f6c29520102d2fec2a1a434304
+- StoneAige-Ben-Back-View.png | Library-Original: Ben von hinten im Studio.png | libfile_e0526dd34ad481919475bad75c1dc41c | SHA-256 e19d0437ec556095282f0591c31b867c8bbea363d88db7687ef218b14fed380c
+- StoneAige-Ben-Face-Close-up.png | Library-Original: Ben: Kopfporträt im Claymation-Stil.png | libfile_04ab62ee204c8191ba6bc9af8c11ce1b | SHA-256 46c5acc4b6fa55da69859bec4036de97470226428bc9566e5119a7af0228695c
+- StoneAige-Ben-Expression-Sheet.png | Library-Original: Ben: Sechs Gesichtsausdrücke im 3x2-Raster.png | libfile_ff2c4b5a154c8191baaa426f9bd42918 | SHA-256 5aa979deb3b5e01a392491fe490f5ae4add6703d1bd7cf65a80dd29860f8d411
+- StoneAige-Ben-Body-Pose-Sheet.png | Library-Original: Ben: Vier Körperposen im Studio.png | libfile_686208828d48819180781b51e3b8e2bd | SHA-256 78346acd1e2b2987f86f04e8ad01b038097b8f046b9d0d3e88c3c6fa777f91fa
+- StoneAige-Ben-Hand-Reference-Sheet.png | Library-Original: Ben: Rechte Hand in zwei Ansichten.png | libfile_80e5b2b407ec8191aa04dff0e0af5860 | SHA-256 fdf1029ff0e3a6a27a011c5951ddff99e26d5696dad288e1532acba9acabb72c
+- Historischer, nicht aktiver Ben-Entwurf: Ben, der freundliche Höhlenmensch.png | libfile_ab1779b65c8c8191adb5df74038ad621 | SHA-256 57e6ccfcd3624d48bffd0ffd461f382dde77f4b6fe1be88af60035d9e958552a
+- Historischer, nicht aktiver Ben-Entwurf: Komischer Steinzeitheld aus Knetmasse.png | libfile_d5c6af646ecc8191b9abfb3a1b647a58 | SHA-256 6a23c96b77adc7e4cda90f9661365645378333fde79cd1c70d48c14bb28f38e7
+
+Aktive Zoe-Referenzmappe v1.0: Archiv StoneAige-Zoe-Referenzen-v1.0.zip (Library-ID libfile_4681c097f6a08191b8092ddb832c7343; SHA-256 4e8a6890375f401cd97a02fa41398a0810d7cbfd5c5553c2c82dc093161de400). Originale generierte PNG unverändert mit standardisierten Archivnamen kopiert; Hashes, Freigaben und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Archiv vollständig und bytegleich zu den jeweils sieben freigegebenen PNG-Originalen geprüft; Library-Originale zusätzlich anhand Titel und übereinstimmender Dateigrößen zugeordnet; Rechteprüfung OFFEN.
+- StoneAige-Character-Zoe.png | Library-Original: Zoes Dreiansichten-Charakterblatt in tiefem Schokoladenbraun.png | libfile_a61dba4a75308191b0f1d54cf5feb110 | SHA-256 9fcf493a1210f400ca35eb4b752e41140b53b630621d651ac869fb8ed98ef301
+- StoneAige-Zoe-Side-View.png | Library-Original: Seitliche Charakterstudie mit vierfingriger Hand.png | libfile_b305d3534ac48191bf203c4580e43c0c | SHA-256 780065c3f2df75b8973c98c48c772cecb04fde697dd81fbded9de29925f35f51
+- StoneAige-Zoe-Back-View.png | Library-Original: Zoe in technischer Steinzeit-Rückansicht.png | libfile_21cdb82616ac8191840767df93754b2b | SHA-256 b8c61e3f7098ab78223be2aab9c110ffe5c406a2949584ec396e24cd4c8b05dd
+- StoneAige-Zoe-Face-Close-up.png | Library-Original: Zoe als technische Studio-Referenz.png | libfile_992dfa7ce71481918a55752a16f6808c | SHA-256 0c865dd557937007de2f8c4010a1d74055b370f9253b56bb7b61a5a134575a10
+- StoneAige-Zoe-Expression-Sheet.png | Library-Original: Zoe: Sechs Gesichtsausdrücke im Claymation-Stil.png | libfile_12e86d268d3881918f3862844b0a16a7 | SHA-256 b89e6c6b15af7d3f211e14a1208002530398ab68242fcee50da0eb6de4fb8c29
+- StoneAige-Zoe-Body-Pose-Sheet.png | Library-Original: Vier-Posen-Studio-Charakterbogen mit Handkorrektur.png | libfile_7a26ba6075ec81918a9de8869ba2be8d | SHA-256 7f3210cefaa574715ffdd68a764476a4904d6358d19361a69aa60ce239f14319
+- StoneAige-Zoe-Hand-Reference-Sheet.png | Library-Original: Technische Studie der rechten Hand.png | libfile_641c5d204d8c8191ad6250cb3fe582f2 | SHA-256 7031a7734a857c053c18df16855e6f4c6127260be46c505f9c40034bb923ff4c
+- Historischer, nicht aktiver Zoe-Entwurf: Zoe: Prähistorische Wildcard mit Locken.png | libfile_0576bc10c4ac819188d0dc40d5966ccf | SHA-256 6d2f683245d801ecdd5d8cf6ed612162d95776ee9c7d78c10bb3f2003d0d5630 | Variante 1; wärmerer mittelbrauner Hautton.
+- Historischer, nicht aktiver Zoe-Entwurf: Zoes steinzeitliche Seitenansicht.png | libfile_bebacc91987c8191b4295ed39b8e19da | SHA-256 aa3288196a31ef46659f29007f4a0b827a291038643f1243d9ae86d33066d2c5 | zusätzlicher Finger.
+- Historischer, nicht aktiver Zoe-Entwurf: Zoe – Vier Posen im Studio.png | libfile_a1ef65e8da708191855e26d237b69ca7 | SHA-256 6b946fa5c32cb84ba4c8d8309535933e86c4e63482bd1d044ad2c7fac37810e0 | zusätzliche Finger in Sitzpose.
+- Historischer, nicht aktiver Zoe-Entwurf: Vierfiguren-Poseblatt mit stilisierten Händen.png | libfile_76ef6706b94c8191bbc6a69322ecf224 | SHA-256 296e04313e18ee3491914d625501a4e929021c4d004fe8053d0060c8360e9e66 | ungünstige Daumenposition/Fingeranatomie.
+- Historischer, nicht aktiver Zoe-Entwurf: Vier Posen mit korrigierten Händen.png | libfile_bb9db86fb2008191add0a42d55475df1 | SHA-256 0b15d1a0f10b23572fc23df4934bb7840f0bc3550beaa411921d597299462516 | zusätzlicher Finger an einer Sitzhand.
+
+Aktive Chief-Referenzmappe v1.0: Archiv StoneAige-Chief-Referenzen-v1.0.zip. Originale generierte PNG unverändert mit standardisierten Archivnamen kopiert; Hashes und Sichtprüfung siehe §3 und Freigabe-und-Manifest.txt. Library-Originale gemäß Erstellungsnachweis und Titel zugeordnet; archivierte Bytes aus den lokalen Originalen, kein separater Library-Downloadvergleich. Rechteprüfung OFFEN.
+- StoneAige-Character-Chief.png | Library-Original: Chief: Technisches Charakter-Referenzblatt.png | libfile_234689e6d1d88191863faff1ce246647 | SHA-256 33ded472e3f57ee737ed9dc186d581d35ae4a912e59bba16030469ea872e4dff
+- StoneAige-Chief-Side-View.png | Library-Original: Stone-Aige-Häuptling im Seitenprofil.png | libfile_e50fa3312ef88191b99264eeffe91527 | SHA-256 c013d8cde4455baee4a9a2ff8d80d2c9c2997cb12ee6cd636068e5a28274004c
+- StoneAige-Chief-Back-View.png | Library-Original: Rückansicht mit asymmetrischem Knochenornament.png | libfile_5faf7dc1ae4481918006681a9850d92c | SHA-256 91ee4bc39107fcefafaf083cfac405c12b5d71a0e130782e045da46e8437cdf6
+- StoneAige-Chief-Face-Close-up.png | Library-Original: Nahporträt des Häuptlings mit Knochenkopfschmuck.png | libfile_194079081b588191aa01448ed3b26285 | SHA-256 cb174e670c8a3d2426eaf0cea16d3ae03c246e874a702b032531c35994ea05db
+- StoneAige-Chief-Expression-Sheet.png | Library-Original: Steinzeit-Häuptling in sechs Ausdrücken.png | libfile_4f77878185ac8191b55a1f0f87ec7ba1 | SHA-256 cb367833e9c642958cfea1f0ebbd3af7caed545fd36d7003615b51c79a3b3745
+- StoneAige-Chief-Body-Pose-Sheet.png | Library-Original: Sitzender Häuptling mit korrekter Handanatomie.png | libfile_b4e78b454fb08191a9dba2e79ce3c726 | SHA-256 f4751de55a157f2f2938dd5647d4c82fa7c5a7d538a7ce472b54c71aae5a9329
+- StoneAige-Chief-Hand-Reference-Sheet.png | Library-Original: Technische Handreferenz: rechte Hand in zwei Ansichten.png | libfile_893c1091c3cc8191873309c8eefbe171 | SHA-256 c461706f0f8553ebee55506a5f608a5f816a13eb48fa2c36a1bafdad47a279da
+- Historischer, nicht aktiver Chief-Entwurf: Frontalporträt eines steinzeitlichen Häuptlings.png | libfile_45b5dcd59188819187956ea8d54397a8 | SHA-256 abdb2764188d5a91bef3898aec99e5f105a24a679de7df0d29f8c7ed1fdbdb26 | Symmetrisch statt asymmetrisch angeordneter Kopfschmuck.
+- Historischer, nicht aktiver Chief-Entwurf: Stone Aige: Vier Ansichten des Häuptlings.png | libfile_c30b8b489134819197e27170eac87df1 | SHA-256 156abc15d35227c4f0cd5272910a56015b533b6024a2f15ffc4cdcc7dda75e66 | Zusätzlicher Finger in der Sitzpose.
+- Historischer, nicht aktiver Chief-Entwurf: Steinzeitfigur in voller Rückansicht.png | libfile_11b8e87e1ff08191aaba643fdc9641e4 | SHA-256 a351a3db8b5881e4fc6831f2770757c175cc58d1f64e1459c8b8851ca95207f0 | Abweichende Anordnung des Kopfschmucks.
+
+Nicht aktiver neuer Handentwurf: Toms linke Hand: zwei Ansichten.png | libfile_b2b35c464bbc819192ace189241afa30 | SHA-256 5cda22da05667329056135b56be5562747aa7bd612f6ccfd470751a0e7445aad | falsche Daumenorientierung; durch korrigierte Handreferenz ersetzt.
+
+Historischer Inventarstand (vor neuer Erstellung): Die nachfolgenden neun Tom-Dateien wurden in der Library /Stone Aige gefunden und visuell gesichtet; sie sind keine aktiven oder freigegebenen Referenzen.
+
+Gesichtete Dateien (SHA-256, unveränderte Library-Kopie):
+- 01bc2e0d2613b4db6082b35ed06d6e4a.png | c3037f1dc358da243120fe939917815e9178102b804f4118271224740f363481
+- 1dd347bd14921182c736e81e190e503b.png | 75b0044e3d6ba3261569dc29bb3bb9ae01c97a9504029172cc482fc8019b6047
+- 39b9977310c5543408164f14819d348d.png | a841077cb24e8da73c42fe96ac376efd4fb1c20cfc6d795a4f22f009c5b2217d
+- 9b485f47ae3b5ffc69fc08ef9e3168a7.png | 5aa80ec1cb988ec7f136de9085e02cc3fdfee0a38717a2e20b01d0ea3584d89b
+- Stilisierte Handanatomie in zwei Ansichten.png | 4f39db28ccc416b2c60afca44d442bc8ec75f658a80e5489dc2552708a6e9d4f
+- Tom im Seitenprofil mit entspannter Hand.png | 6131eab410887d9d412a341ecd6c028f1ae470336bcaebcaec50536b2a08c875
+- Tom – Charakterreferenz in drei Ansichten.png | 2e5ba2a48f87d7914bcd5b3a0fe4a81b2c270c22977f8f648290a45bf6a38982
+- Tom: Sechs Gesichtsausdrücke im Referenzblatt.png | 7685a8f7c1b1307d37c0a00626ae1dfbcd73e8eacb6b5f3704e88454b5290778
+- f03ca008d04fa88fae85237ba356f7b1.png | 7c5ff24b9c5af5f411ae6f4d59d0a0135a675ffd84261f41c56546ef391616e4
+
+StoneAige-Core-Cast-Reference.png: benannte verbindliche Ausgangsreferenz für die ursprünglichen sieben Figuren (ohne Ben und Zoe), im Chat als Unknown-2.png verfügbar und gesichtet; zusätzlich für Größenrelationen und Casting nutzbar. Schrift, Logo, Namensschilder und Layout ignorieren. Individuelle Identitätssheets der darin abgebildeten Figuren müssen diese Vorlage zuverlässig reproduzieren; bei ausdrücklich freigegebenen Abweichungen (z. B. Lisas neue Frisur und Accessoires, Grandmas größerer Haarknochen, Docs helleres und voluminöseres Haar, Chiefs größerer Knochenkopfschmuck) gilt das freigegebene individuelle Sheet.
+Grimmige Steinzeitfamilie vor der Hütte.png sowie die beiden Styleboards dienen der allgemeinen visuellen Orientierung. Personen in reinen Stilreferenzen sind nicht automatisch Teil des Ensembles. Die freigegebene individuelle Identitätsreferenz hat bei späteren Produktionen Vorrang.
+
+5. VORPRODUKTION UND REGISTRIERUNG
+
+1. Je ursprünglicher Hauptfigur ein individuelles Character Sheet aus der Core-Cast-Vorlage erstellen: Gesichtsporträt, Ganzkörper frontal und 3/4-Ansicht. Bei später hinzukommenden Figuren wie Ben und Zoe zunächst eine eigenständige visuelle Identitätsvorlage entwickeln (der erste Character-Sheet-Entwurf kann diese Rolle erfüllen) und das Character Sheet freigeben; anschließend das freigegebene Character Sheet als einzige Identitätsbasis für die sechs Zusatzreferenzen verwenden. Das ursprüngliche Gruppenbild dient dem neuen Paar nur als Stil- und Größenorientierung, nicht als Identitätsvorlage. Ein erweitertes Core-Cast-Bild erst nach Freigabe der individuellen Identitäten erstellen; das bisherige Bild bis dahin als nachgewiesene Bestandsquelle unverändert erhalten. Die verbindlichen Gestaltungsregeln stehen in Style Bible, Abschnitt 8.
+2. Identität mit der Ausgangsreferenz abgleichen und durch den Nutzer freigeben. Änderungen bei erkennbarer Abweichung nicht stillschweigend übernehmen. Das freigegebene Character Sheet ist die Grundlage für alle weiteren Bilder.
+3. Side View, Back View, Face Close-up, Expression Sheet, Body Pose Sheet und Hand Reference Sheet auf Grundlage des freigegebenen Character Sheets erstellen. Alle Bilder einzeln auf Identität, vier Finger pro Hand, konsistente Zahn- und Mundanatomie, passende Mimik sowie die Anforderungen des jeweiligen Referenztyps prüfen, freigeben, versionieren und archivieren. Bei Mängeln gezielt korrigieren.
+4. Jede Hauptfigur unter Type Characters in HappyWan registrieren, mit eindeutigem englischem Namen (z. B. Tom) und kompakter englischer Description. Tatsächlichen Assetnamen, zugeordnete Dateien und Registrierungsstatus erfassen. Keine bestimmte Unterstützung mehrerer Bilder innerhalb eines registrierten Assets voraussetzen, solange sie nicht überprüft wurde.
+5. Eine feste, rechtmäßig nutzbare ElevenLabs-v4-Stimme pro Figur auswählen. Mehrere geeignete Dialogproben (neutral, trocken, emotional) erzeugen; Voice Name, Voice ID, Modell, bewährte Einstellungen und Hörprobe dokumentieren. Freigabe durch den Nutzer.
+6. Character Sheet, relevante Zusatzreferenzen und ElevenLabs-Dialogaudio in ausdrücklich freigegebenen HappyWan-Tests praktisch testen. Visuelle und audiovisuelle Ergebnisse getrennt als BESTANDEN oder NICHT BESTANDEN dokumentieren. Nur bestandene relevante Tests erlauben reguläre Einsätze; bei Änderungen von Identitätsreferenz, Stimme, Modell oder relevantem Setup erneut prüfen. Test-ID, tatsächlich beobachtete Merkmale, Ausschlusskriterien und Gültigkeitsbereich gemäß Test- und Abnahmeprotokoll dokumentieren; kein stillschweigender Statuswechsel aufgrund eines vorhandenen Entwurfs. Gesicht, Proportionen, Grundkleidung, Handanatomie, Zähne, Mundanatomie, Stimme, Dialogwiedergabe und LipSync kontrollieren. Auch prüfen, ob Mimik und Posen frei bleiben. Nutzen der einzelnen Zusatzreferenzen nach Production Guide dokumentieren, ohne aus einem Einzelversuch eine allgemeine Wirksamkeit abzuleiten.
+7. Freigegebene Figurenassets und Einstellungen versionieren. Bestehende Referenzen bei späteren Einsätzen bevorzugen und nicht durch zufällige Neugenerierungen ersetzen. Je Produktion nur relevante freigegebene Referenzbilder verwenden. Keine Pflicht zu Bewegungsreferenzvideos, wenn keine charakteristischen Bewegungen erforderlich sind.
+
+6. IDENTITÄT, ROLLE UND STIMME
+
+Harte visuelle Anker: Gesicht, Körperproportionen, Altersgruppe, Hautfarbe, Haarfarbe, Frisur, markante Merkmale, charakteristische Grundkleidung, identitätsprägende Accessoires, Zahnform, Zahnfarbe und Mundanatomie. Exakt vier Finger pro Hand (drei Finger plus Daumen). Keine Abweichung ohne Freigabe. Berufs- und szenenbezogene Accessoires oder Fellkleidungsvarianten sind zulässig, wenn die Identität erkennbar bleibt.
+Harte akustische Anker: fest zugeordnete ElevenLabs-Stimme, erkennbarer Grundklang und typische Sprechweise. Sprechtempo, Pausen, Tonfall und Emotion sind flexibel. Bei jeder sprechenden Hauptfigur die fest zugeordnete Stimme für die konkreten Dialoge nutzen. Bei fehlender Stimme nicht stillschweigend HappyWan eine Ersatzstimme erfinden lassen. Bei stummen Figuren ist kein Sprachtrack nötig.
+Archetypen sind Grundhaltungen, keine starren Persönlichkeitsprofile. Intelligenz, Verhalten, Beruf, Beziehungen und Emotionen dürfen zugunsten der Pointe variieren. Neue Nebenfiguren können von HappyWan frei gestaltet und gesprochen werden. In jedem Sketch Identität und Stimme der beteiligten Figuren konsistent halten.
+Nur tatsächlich verfügbare Bild- und Audioassets zuordnen. Eine konkrete Dialogaufnahme ist keine reine Voice Reference; siehe Production Guide. Keine fiktiven Dateien, Stimmen oder Registrierungen als vorhanden darstellen.
+
+7. VORLAGE FÜR NEUE KATALOGEINTRÄGE
+
+ID: SA-Cxxx
+Name (englisch, eindeutig):
+Type: Characters
+Besetzung / Freigabedatum:
+Archetyp / typische komische Grundhaltung:
+Stabile visuelle Merkmale / Grundkleidung:
+Variable Rollen und Accessoires:
+Ausgangsreferenz / Freigabestatus:
+Referenzmappe / Gesamtstatus:
+Character Sheet / Datei / Version / Freigabestatus / Freigabedatum:
+Side View / Datei / Version / Freigabestatus / Freigabedatum:
+Back View / Datei / Version / Freigabestatus / Freigabedatum:
+Face Close-up / Datei / Version / Freigabestatus / Freigabedatum:
+Expression Sheet / Datei / Version / Freigabestatus / Freigabedatum:
+Body Pose Sheet / Datei / Version / Freigabestatus / Freigabedatum:
+Hand Reference Sheet / Datei / Version / Freigabestatus / Freigabedatum:
+Zusatzreferenz-Nutzentests (Referenztyp, Vergleichssetup, Ergebnis, offene Fragen):
+HappyWan-Assetname / Registrierungsstatus:
+Description (englisch, kompakt):
+ElevenLabs Voice Name / Voice ID / Modell:
+Bewährte Voice-Einstellungen / Hörprobe / Freigabestatus:
+Erste Verwendung (Sketch-ID / Titel):
+Weitere Verwendungen:
+Visueller Konsistenztest (Status / Test-ID / Testsetup / Modellversion / Referenzversion / Ergebnis / Gültigkeitsbereich / Freigabedatum):
+Audiovisueller Konsistenztest (Status / Test-ID / Testsetup / Modellversion / Voice-Version / Dialogtreue / Sprecherzuordnung / LipSync / Gültigkeitsbereich / Freigabedatum):
+Zuschauerreaktionen / belastbare Performancehinweise:
+Offene Punkte:
+Fehlende Angaben ausdrücklich als offen kennzeichnen. Keine fiktiven Dateien, Voice IDs oder Leistungsdaten eintragen.
+
+8. WIEDERVERWENDUNG UND AUSWERTUNG
+
+Das feste Hauptensemble bevorzugt nutzen und nach Rollenlücken, kreativer Eignung und Zuschauerresonanz erweitern. Keine starre Quote oder Pflicht zur Verwendung aller Hauptfiguren. Hauptfiguren dürfen bewusst gegen ihren Archetyp besetzt werden. Neue Nebenfiguren sind eine kreative Ergänzung, kein Ersatz für die Wiedererkennbarkeit des Ensembles.
+Die Wirkung der Figur von der Wirkung der Pointe unterscheiden. Bei guter Wiedererkennung können Figuren häufiger eingesetzt werden oder eigene Running Gags und Formate erhalten. Neue feste Figuren bedürfen der Nutzerfreigabe und durchlaufen die gleiche visuelle und akustische Vorproduktion. Rechte an Bild- und Sprachassets nachvollziehbar halten. Änderungen stabiler Identitäten versionieren.

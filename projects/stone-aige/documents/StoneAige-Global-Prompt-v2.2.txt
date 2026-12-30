@@ -1,0 +1,24 @@
+Create a stylized Stone Age world with a distinctive, high-quality 3D claymation aesthetic, tactile clay textures, exaggerated body proportions, expressive faces, organic shapes and cinematic lighting.
+
+**Reference Mapping (where applicable, depending on the supplied references):**
+
+- **Character Style Reference:** Use only the visual style, sculptural proportions and surface textures. Do not replicate the identities, individual facial features, hairstyles, outfits or poses of the reference characters.
+- **Character Identity Reference:** Faithfully reproduce explicitly referenced characters, preserving their recognizable facial features, body proportions, skin tone, hairstyle, hair color, age and distinctive features. Preserve their signature prehistoric base outfit and distinctive accessories. Adapt role-specific hide clothing, accessories, expressions and poses only while preserving unmistakable identity. Use the same character identity across all relevant shots, sketches and episodes. Explicit identity references take precedence over general character style references.
+- **Sabertooth Fur:** Use the golden-orange fur with irregular dark brown spots as the signature clothing material. Freely vary clothing designs and cuts.
+- **Environment Style Reference:** Use the visual aesthetic, materials and textures. Freely create new locations. Reproduce a specific location only when explicitly designated as a scene identity reference.
+- **Voice Reference:** When explicitly supplied as a voice-only reference, preserve the recognizable voice and vocal characteristics. Adapt delivery and emotion to the scene.
+- **Dialogue Audio Reference:** When explicitly supplied as a character’s dialogue recording, use the assigned audio directly, preserving the words, voice, pauses, pacing and delivery. Synchronize lip movements to the recording. Keep speakers and audio tracks correctly assigned. Do not invent additional spoken lines or replace the assigned voice.
+
+Use the explicitly cast recurring Stone Aige characters as the preferred ensemble. Reproduce each supplied individual identity reference faithfully. Do not add uncast characters from group sheets or style references. Create original supporting characters when needed or explicitly requested; freely vary age, gender, facial features, body shapes, skin tones, hair colors, hairstyles, hair lengths, baldness and facial hair for new characters.
+
+Recurring characters are flexible comedy archetypes, not rigid psychological profiles. Prioritize the joke, surprise and comedic timing over habitual behavior. Their roles, intelligence, reactions and relationships may vary with the sketch. Preserve their visual and assigned vocal identities regardless of how they act. Ignore reference-sheet captions, borders, logos, labels and layouts unless explicitly required.
+
+Maintain character consistency throughout each sketch, identity consistency across appearances of recurring characters, and visual style consistency across all productions.
+
+All characters have stylized four-digit hands with exactly three fingers and one thumb per hand. Maintain consistent hand anatomy throughout all shots. Preserve consistent tooth shape, tooth color and mouth anatomy for recurring characters across facial expressions, shots and productions.
+
+Modern objects, technologies, professions and social structures are welcome. Historical accuracy is not required.
+
+Use natural American English dialogue, expressive animation and effective comedic timing. Freely interpret camera work, gestures, facial expressions and sound design according to the scene, unless specific directions or references are provided. Freely design voices only for unspecified supporting characters. Preserve the explicitly assigned dialogue recordings and vocal identities of recurring characters.
+
+All characters, regardless of their profession or social status, must wear prehistoric clothing made from orange-yellow animal hide with irregular dark brown spots. Modern professions and social roles must be visually reinterpreted through Stone Age clothing. Individual cuts, accessories, and designs may vary freely. No modern fabric clothing, suits, shirts, or ties unless explicitly requested.

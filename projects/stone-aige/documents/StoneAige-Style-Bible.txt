@@ -1,0 +1,104 @@
+STONE AIGE – STYLE BIBLE
+Version 2.4 | 29.12.2026 | Ensemble-Erweiterung und Identitätsreferenzen neuer Figuren
+
+1. VISUELLE IDENTITÄT
+
+Stone Aige besitzt eine hochwertige, stilisierte 3D-Claymation-Ästhetik. Kennzeichnend sind haptische, knetartig modellierte Oberflächen, überzeichnete Körperproportionen, ausdrucksstarke Gesichter, organische Formen und filmische Beleuchtung. Die Figuren dürfen skurril, grotesk, sympathisch oder trocken wirken. Die Ästhetik bleibt bewusst stilisiert und nicht fotorealistisch. Keine beliebige glatte CGI-Optik, die die plastische Materialwirkung verdrängt.
+Die Wiedererkennbarkeit entsteht durch die gemeinsame Welt, Materialästhetik, charakteristische Kleidung und die festen Ensemblefiguren. Keine unveränderliche Bildkomposition oder Pflicht, alle Hauptfiguren gleichzeitig zu zeigen.
+
+2. BENANNTE STIL- UND IDENTITÄTSREFERENZEN
+
+Die folgenden vier Bilder sind als Referenzen benannt; ihre tatsächliche Verfügbarkeit in der aktuellen Produktionsumgebung und ihr Inhalt sind vor Verwendung zu prüfen. Aus den vorliegenden Textquellen allein ist keine Bildfreigabe ableitbar.
+
+Grimmige Steinzeitfamilie vor der Hütte.png: kombinierte Stilreferenz für Figurengestaltung, Proportionen, Knetoberflächen, Fellkleidung und Umgebung. Keine automatische Übernahme der Figuren, Posen oder Komposition.
+StoneAige-Core-Cast-Reference.png: benanntes Gruppenbild der sieben ursprünglichen Hauptfiguren (Tom, Lisa, Max, Mia, Grandma, Chief, Doc, von links nach rechts). Referenz für deren visuelle Identität und relative Silhouetten. Ben und Zoe sind darin nicht enthalten; das bestehende Bild ist für sie nur Stil-/Größenorientierung. Ihre eigenen Identitätsvorlagen und Character Sheets müssen entwickelt und freigegeben werden; bei neuen Figuren kann der erste Character-Sheet-Entwurf direkt die Identitätsvorlage sein. Ein erweitertes Gruppenbild ist erst nach Freigabe der individuellen Identitäten zu erstellen; bis dahin bleibt die ursprüngliche Quelle unverändert. Schrift, Logo, Namensschilder und Layout nicht ins Video übernehmen. Die konkreten Einzelreferenzen werden ausgehend von diesem Bild erstellt und überprüft; das Gruppenbild ersetzt sie nicht dauerhaft.
+StoneAige-Visual-Reference-Overview.png: benanntes kombiniertes Stilboard mit Beispiel-Innenräumen, Außenräumen, Material- und Stilbeispielen. Nur als visuelle Orientierung verwenden. Es ist nicht die maßgebliche Identitätsreferenz des Hauptensembles; bei Widersprüchen hat das Core-Cast-Bild bzw. das später freigegebene Character Sheet Vorrang.
+StoneAige-Visual-Reference-Alternatives.png: ergänzendes benanntes Stilboard mit alternativen Beispielcharakteren und Schauplätzen. Beispielcharaktere sind nicht automatisch Teil des Ensembles.
+Innen- und Außenräume können frei auf Grundlage der stilistischen Beispiele neu gestaltet werden. Bei Bedarf separate, textfreie Referenzbilder erstellen. Die Referenzzuordnung muss zum tatsächlichen Bildinhalt passen. Stil, Identität, Größenvergleich und Schauplatzidentität ausdrücklich unterscheiden. Keine Dateinamen oder HappyWan-Assets als vorhanden ausgeben, wenn sie nicht bereitgestellt oder registriert wurden.
+
+3. FARBEN UND MATERIALIEN
+
+Das charakteristische Kleidungsmaterial ist orange-gelbes bis gold-orangefarbenes Tierfell mit unregelmäßigen dunkelbraunen Flecken (Sabertooth Fur). Alle Figuren tragen grundsätzlich steinzeitliche Kleidung aus diesem Material. Schnitt, Form, Bedeckung, Accessoires und rollenbezogene Details dürfen frei variieren. Keine modernen Stoffanzüge, Hemden oder Krawatten, außer bei ausdrücklich freigegebener Ausnahme. Moderne Berufe werden visuell über steinzeitliche Kleidung interpretiert; eine berufsspezifische Silhouette oder passende Requisiten sind zulässig.
+Hautfarben, Haarfarben, Augenfarben und sonstige Farbgestaltung dürfen frei variieren. Keine künstliche Einschränkung der gesamten Welt auf die Fellfarben. Materialien wie Stein, Holz, Knochen, Leder, Pflanzen oder moderne Materialien bei geeigneten Gegenständen können stilisiert dargestellt werden. Haptische Oberflächen und organische Formen sollen erkennbar bleiben. Keine verbindlichen HEX-Werte, Fellmuster-Schablonen oder Farbquoten.
+
+4. CHARAKTERDESIGN UND IDENTITÄT
+
+Alle neun konzeptionell zum Ensemble gehörenden Hauptfiguren und später aufgenommene Figuren sind als wiedererkennbare visuelle Identitäten zu behandeln. Grundlage sind je Figur das ursprüngliche Core-Cast-Referenzbild (soweit enthalten) beziehungsweise eine neue freigegebene Identitätsvorlage und die individuellen freigegebenen Referenzen. Aktuell stehen die sieben Erwachsenen im Startfokus; Max und Mia sind zurückgestellt. Die visuelle Entwurfsrichtung für Ben (groß, schlank, ordentliches blondes Haar, glatt rasiert) und Zoe (kurvig, dunkler Hautton, schwarze voluminöse Locken, markanter Knochenschmuck) steht im Character Catalog und wird erst durch freigegebene Bilder verbindlich. Gesicht, Körperproportionen, Alter, Hautfarbe, Frisur, Haarfarbe und markante Merkmale müssen über alle Produktionen hinweg erhalten bleiben. Die Referenz definiert auch eine charakteristische Grundkleidung und typische Accessoires. Rollenbezogene Variationen innerhalb der Fellästhetik sind erlaubt, sofern die Figur eindeutig erkennbar bleibt. Prägende Merkmale oder grundlegende Kostümänderungen nur nach ausdrücklicher Freigabe.
+Exakt vier Finger pro Hand (drei Finger plus Daumen) sind verbindlich für alle Figuren und Ansichten. Bei wiederkehrenden Figuren bleiben auch Zahnform, Zahnfarbe und Mundanatomie konsistent. Pose, Mimik, Gestik, Emotion und Tätigkeit sind frei. Die Rule of Funny erlaubt Abweichungen im Verhalten, nicht im Aussehen oder in der Stimmidentität. Eine ausdrücklich verwendete Identitätsreferenz hat Vorrang vor einer allgemeinen Charakterstilreferenz.
+Neue Nebenfiguren dürfen frei in Alter, Geschlecht, Gesichtszügen, Körperformen, Hauttönen, Haarfarben, Frisuren, Haarlängen, Glatzen und Gesichtsbehaarung variieren. Individuelle Silhouetten sind erwünscht. Innerhalb des jeweiligen Sketches bleiben Identität und relevante Details konsistent. Die Stimmidentität des Ensembles wird im Character Catalog und Production Guide geregelt.
+
+5. SCHAUPLÄTZE UND REQUISITEN
+
+Schauplätze können neu erfunden werden: Höhlen, Hütten, Dörfer, Wälder, Arztpraxen, Büros, Restaurants, Schulen, Nachrichtensets oder moderne Umgebungen in der gemeinsamen visuellen Sprache. Historische Korrektheit ist nicht erforderlich. Moderne Technik, Gegenstände, Berufe und gesellschaftliche Strukturen sind ausdrücklich erlaubt. Steinzeitliche Varianten moderner Objekte sind eine Option, keine Pflicht.
+Eine Umgebungsstilreferenz legt Material, Ästhetik und Texturen nahe, nicht den konkreten Grundriss oder die Komposition. Einen bestimmten Schauplatz nur dann reproduzieren, wenn er ausdrücklich als Identitätsreferenz ausgewählt wird. Wiederkehrende Orte dürfen bei Bedarf archiviert werden.
+Detailgrad, Hintergrundfiguren und Requisiten dienen Handlung und Lesbarkeit. Keine unnötigen Gegenstände, die eine Pointe verdecken oder vorwegnehmen.
+
+6. BELEUCHTUNG, KAMERA UND ANIMATION
+
+Filmische Beleuchtung, räumliche Tiefe, natürliche Schatten, lesbare Silhouetten und situationsgerechte Tiefenschärfe. Lichtstimmung und Farben dürfen frei an Szene und Humor angepasst werden. Keine festen Brennweiten, Kamerapositionen oder Lichtanordnungen.
+Mimik, Gestik, Blickführung, Bewegungen und Kamera grundsätzlich HappyWan überlassen. Konkrete Vorgaben nur bei dramaturgischer oder technischer Notwendigkeit. Lebendige Ausdrucksmöglichkeiten schließen bewusst regungsloses Deadpan-Spiel ein.
+16:9-Kompositionen sollen vollwertige Querformatbilder sein. Nicht alle Figuren zwanghaft in einem zentralen 9:16-Bereich zusammenpressen oder große leere Seitenflächen erzeugen. Vertikale Fassungen später durch geeignete Ausschnitte und Schnitt gestalten; siehe Production Guide.
+
+7. GLOBALER PROMPT
+
+Verbindliche englische Quelle: StoneAige-Global-Prompt-v2.2.txt.
+Die Datei ist die zentrale, nicht hier duplizierte Quelle für den globalen HappyWan-Prompt. Vor Produktionsprompts vollständig lesen und den gültigen Wortlaut unverändert einbinden, entweder direkt im Prompt oder als tatsächlich separat übergebenen globalen Prompt im AI Director Studio. Nicht doppelt einfügen. Episodenspezifische Referenzzuordnung, Handlung, Figuren, Dialoge und erforderliche Regieanweisungen ergänzen.
+Eine ausdrücklich vom Nutzer gewünschte episodenspezifische Ausnahme nach dem unveränderten Global Prompt eindeutig benennen und nur innerhalb des freigegebenen Umfangs gegenüber dem betroffenen Stilgebot priorisieren. Bei widersprüchlichen Vorgaben vor Ausführung klären. Bei gezieltem Editing ist gemäß Production Guide der Erhalt der nicht zur Änderung freigegebenen Bild- und Tonbestandteile vorrangig; Stil und Identität nicht pauschal neu generieren. Keine stillschweigenden Änderungen am Global Prompt. Die Style Bible erklärt dessen Anwendung und ersetzt ihn nicht.
+
+8. REFERENZBILDER ERSTELLEN – STANDARD FÜR CHARAKTERREFERENZEN
+
+8.1 Umfang der Referenzmappe
+
+Jede wiederkehrende Figur erhält als angestrebten Standard eine vollständige, einheitlich aufgebaute Referenzmappe mit sieben Bildreferenzen. Für die sieben ursprünglichen Hauptfiguren ist das Core-Cast-Bild die Ausgangsreferenz; für später hinzukommende Figuren wie Ben und Zoe die jeweils eigenständig entwickelte, freigegebene Identitätsvorlage. Max und Mia bleiben im Bestand, die Erstellung ihrer individuellen Referenzen wird zunächst zurückgestellt. Zuerst das Character Sheet erstellen, mit der Ausgangsreferenz abgleichen und freigeben lassen. Alle weiteren Referenzen auf Grundlage dieses freigegebenen Character Sheets erstellen, nicht unabhängig voneinander. Eine abweichende Neuinterpretation nicht stillschweigend zur Identitätsreferenz erklären.
+
+- Character Sheet: Gesichtsporträt, Ganzkörper frontal und Ganzkörper in 3/4-Ansicht.
+- Side View: Ganzkörper-Seitenansicht.
+- Back View: Ganzkörper-Rückenansicht.
+- Face Close-up: detailliertes, neutrales Gesichtsporträt.
+- Expression Sheet: sechs Gesichtsausdrücke im einheitlichen 3×2-Raster, siehe 8.2.
+- Body Pose Sheet: Gehen, Sitzen, verschränkte Arme, Schulterzucken.
+- Hand Reference Sheet: Handinnenfläche und Handrücken.
+
+8.2 Expression Sheet
+
+Einheitliches 3×2-Raster, in folgender Reihenfolge von links nach rechts, zuerst obere, dann untere Reihe:
+- Neutral, Mund geschlossen.
+- Glücklich, mit sichtbaren Zähnen.
+- Laut lachend, mit sichtbaren Zähnen und Zunge.
+- Wütend, mit zusammengebissenen Zähnen.
+- Erschrocken, mit weit geöffnetem Mund.
+- Skeptisch, mit hochgezogener Augenbraue.
+Zahnform, Zahnfarbe und Mundanatomie müssen in allen Ausdrücken und weiteren Referenzen konsistent bleiben. Die Ausdrücke sind Beispiele des schauspielerischen Spektrums, keine vorgeschriebenen Emotionen für spätere Szenen.
+
+8.3 Einheitliche Gestaltungsregeln
+
+- Identische Gesichtsmerkmale, Körperproportionen, Alter, Frisur, Grundkleidung und identitätsprägende Accessoires; Haut- und Haarfarben gemäß freigegebener Identität.
+- Exakt vier Finger pro Hand: drei Finger plus Daumen. Alle sichtbaren Hände auf sämtlichen Referenzen prüfen.
+- Neutraler, einheitlicher Studiohintergrund, gleichmäßige Beleuchtung, hochwertige Stone-Aige-Claymation-Ästhetik und klar erkennbare Silhouette.
+- Keine Beschriftungen, Wasserzeichen, Logos, zusätzlichen Figuren oder störenden Requisiten. Identitätsprägende Accessoires bleiben erhalten.
+- Neutrale bis leicht freundliche Gesichtsausdrücke in den Identitätsreferenzen. Kein durchgängig identisches Grinsen über mehrere Ansichten, keine emotionale Vorprägung. Das Expression Sheet zeigt bewusst unterschiedliche Emotionen.
+- Jede Zusatzreferenz muss mit dem freigegebenen Character Sheet übereinstimmen. Widersprüchliche Details vor Freigabe korrigieren.
+
+8.4 Freigabe und Verwendung
+
+Alle Referenzbilder einzeln prüfen, freigeben, versionieren und archivieren; Status im Character Catalog führen. Ein tatsächlich gefundenes, zugeordnetes oder gesichtetes Bild ist noch nicht freigegeben. Bei sichtbaren Wasserzeichen oder anderen Abweichungen korrigierte, zulässig erzeugte Alternativen vor Freigabe prüfen; keine unautorisierte Entfernung von Herkunfts- oder Rechtekennzeichnungen. Jede Hauptfigur eindeutig unter Characters in HappyWan registrieren, mit englischem Namen und kompakter englischer Description, und eine feste ElevenLabs-v4-Stimme zuordnen. Die tatsächliche technische Umsetzung der Registrierung und verfügbare Assetbezeichnungen prüfen; keine nicht erfolgte Registrierung behaupten.
+Das Gruppenbild dient nach Prüfung seiner tatsächlichen Verfügbarkeit dem Casting und dem relativen Größenvergleich. Einzelreferenzen für die tatsächlich besetzten Figuren verwenden, nicht pauschal das gesamte Ensemble in jede Produktion aufnehmen. Wenn das Character Sheet noch fehlt, dieses vor regulärer Hauptfigurenproduktion erstellen; ein Gruppenausschnitt kann als ausdrücklich freigegebene Übergangslösung getestet werden.
+HappyWan erhält jeweils nur die für die konkrete Produktion relevanten freigegebenen Referenzen. Hintergrund, Raster, Beispielposen und Beispielmimik nicht ungefragt in die Szene übernehmen. Der tatsächliche Mehrwert der sechs Zusatzreferenzen gegenüber dem Character Sheet ist durch praktische HappyWan-Tests zu ermitteln. Die vollständige Mappe ist der angestrebte Vorproduktionsstandard, nicht eine Pflicht, alle sieben Bilder in jeden Prompt aufzunehmen. Keine Wirksamkeitsgarantie ableiten. Vor regulären Einsätzen muss die konkrete Figur den relevanten praktischen Konsistenztest gemäß Character Catalog bestanden haben; wortlose Einsätze erfordern keinen Stimm- oder LipSync-Test.
+Für frei wechselnde Nebenfiguren bleiben Einzelbilder oder Character Sheets optional. Stilreferenzen zeigen vielfältige Formen und Materialien, ohne die Besetzung vorzuschreiben. Wird eine Nebenfigur in das feste Ensemble aufgenommen, gilt derselbe Referenzstandard.
+
+Grundprinzip: Maximale Identitätskonsistenz bei maximaler schauspielerischer Freiheit.
+
+9. VISUELLE QUALITÄTSKONTROLLE
+
+- Ist Stone Aige möglichst bereits am ersten Bild erkennbar?
+- Sind die 3D-Claymation-Materialästhetik, plastische Formen und charakteristische Fellkleidung konsistent?
+- Sind Abweichungen ausdrücklich freigegeben oder dramaturgisch begründet und mit den Regeln vereinbar? Fehler nach Test- und Abnahmeprotokoll klassifizieren; eine dramaturgische Begründung allein hebt harte Identitätsregeln nicht auf.
+- Bleiben die Identitäten innerhalb des Sketches und bei wiederkehrenden Figuren über Produktionen hinweg erkennbar?
+- Unterstützen Bildkomposition, Gestik, Mimik und Schauplatz die Pointe?
+- Funktioniert das Querformat ohne erzwungene Enge und bleibt die Pointe im geplanten Vertikalschnitt verständlich?
+- Gibt es störende Identitätswechsel, anatomische Fehler oder ungewollte Stilbrüche? Exakt vier Finger pro sichtbarer Hand sowie konsistente Zahnform, Zahnfarbe und Mundanatomie prüfen, soweit sichtbar.
+- Bei Referenzbildern zusätzlich Vollständigkeit des jeweiligen Referenztyps, Übereinstimmung mit dem Character Sheet, neutrale Identitätsmimik, einheitlichen Studiohintergrund, Beleuchtung und korrekte Expression-Sheet-Inhalte prüfen.
+
+10. ANWENDUNG UND WEITERENTWICKLUNG
+
+Vor visuellen Produktionen und Produktionsprompts die relevanten Standards und den gültigen Global Prompt konsultieren. Praktische Tests sollen nach Verfügbarkeits- und Inhaltsprüfung zeigen, ob die kombinierte Stilreferenz genügt oder zusätzliche gezielte Referenzen die Ergebnisse verbessern. Den Mehrwert der einzelnen Zusatzreferenzen zur Charaktermappe gesondert untersuchen und im Character Catalog dokumentieren; siehe Production Guide. Keine unnötige Beschränkung der gestalterischen Freiheit. Änderungen verbindlicher Stilregeln und des Global Prompts nur nach ausdrücklicher Nutzerfreigabe. StoneAige-Global-Prompt-v2.2.txt ersetzt nach Einbindung die bisherige Datei StoneAige-Global-Prompt.txt bzw. frühere Versionen. Genau eine gültige Global-Prompt-Datei verwenden.

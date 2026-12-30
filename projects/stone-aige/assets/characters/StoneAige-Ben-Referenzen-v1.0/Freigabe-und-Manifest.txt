@@ -1,0 +1,121 @@
+STONE AIGE – REFERENZMAPPE BEN
+Version 1.0 | 29.12.2026
+Character ID: SA-C108
+Name: Ben
+Typ: Characters
+Besetzung: ENSEMBLE | Startfokus: aktiv (konzeptionell)
+
+1. FREIGABEDOKUMENTATION
+
+Vorlage: Nutzer-Upload "Unknown-2(5).png" (Core-Cast-Gruppenbild ohne Ben).
+Library-ID: libfile_9f24b2d10c488191a4d7cfe95f2cae33
+SHA-256: 8a64511d2f723f77f35f9df6e1f0af707e52986375fed5bea8339ce4c55f448b
+Rolle: ausschließlich Stil- und Größenorientierung, keine Identitätsvorlage.
+Entwicklung: eigenständiges Character Sheet über ChatGPT-Bildgenerierung; Variante 1
+zu attraktiv/glatt, Variante 2 zu grobe Knetoberfläche, Variante 3 im Materialfinish
+an den etablierten Cast angenähert. Varianten 1 und 2 sind historische, nicht aktive Entwürfe.
+29.12.2026 – ausdrückliche Nutzerfreigabe Character Sheet: "Freigabe für Variante 3".
+29.12.2026 – sechs Zusatzreferenzen allein aus dem freigegebenen Character Sheet
+erzeugt, einzeln visuell geprüft und zur abschließenden Freigabe vorgelegt.
+29.12.2026 – ausdrückliche Nutzerfreigabe der vollständigen Mappe: "Freigabe erteilt".
+Status: VOLLSTÄNDIG FREIGEGEBEN (alle sieben Bilder, visuelle Identitäts-/Bildfreigabe).
+Versionierung: Die freigegebenen PNG-Originale sind unverändert (nur Dateinamen
+standardisiert) in dieser ZIP-Datei enthalten. SHA-256 und Abmessungen siehe Manifest.
+
+2. IDENTITÄTSANKER
+
+Großer, sehr schlanker erwachsener Mann mit langen Beinen, länglichem Gesicht,
+ausgeprägtem Kinn, markanter langer gerundeter Nase und großen abstehenden Ohren.
+Glatt rasiert, warmer heller pfirsichfarbener Hautton, blaue Augen, goldblondes Haar,
+ordentlich seitlich gescheitelt; differenziert modellierte Strähnen und blonde Brauen.
+Grundkleidung: asymmetrische gold-orange Felltunika über der linken Schulter
+mit unregelmäßigen dunkelbraunen Flecken, dunkelbrauner Ledergürtel mit ovaler
+heller Knochenschnalle vorn, braune Lederriemensandalen. Keine weiteren Accessoires.
+Hochwertige stilisierte 3D-Claymation mit feiner Hautstruktur und differenziertem Fell.
+Mimik, Gestik, Emotionen und Posen bleiben frei. Vier Finger je Hand (3 + Daumen).
+Archetyp: The Good Guy – gutgläubig, höflich, optimistisch, hilfsbereit und
+überkorrekt; idealistischer und visueller Gegenpol zu Tom. Partner von Zoe,
+bester Freund von Tom. Rule of Funny gemäß Character Catalog.
+
+Description (EN, für späteren HappyWan-Registrierungsschritt):
+Tall, lanky adult caveman with a long clean-shaven face, prominent chin, long
+rounded nose, large protruding ears, blue eyes, neat side-parted golden-blond
+hair, warm peach skin, a one-shoulder gold-orange spotted hide tunic, dark
+leather belt with a pale oval bone clasp, and brown leather sandals.
+
+3. QUALITÄTSPRÜFUNG
+
+Sichtprüfung: Bildtypen vollständig, neutrale Studioästhetik, ohne Beschriftung,
+Wasserzeichen oder fremde Figuren; Identität, Proportionen, Haarfarbe, Grundkleidung
+und sichtbare Anatomie plausibel konsistent. Rückseitige Kleidungs-/Frisurdetails
+und sichtbare Zahn-/Mundanatomie wurden in den Zusatzreferenzen ergänzt.
+Nicht sichtbare oder verdeckte Finger/Zahnreihen sind nicht beurteilbar.
+Keine praktische technische Wirkung oder dynamische Konsistenz bestätigt.
+Quellen: Style Bible v2.4 §8, Character Catalog v2.8, Projektanweisungen v2.5.
+Nutzungsrechte: OFFEN (separat zu prüfen; Nutzerfreigabe der Bilder ist keine Rechteprüfung).
+HappyWan-Registrierung: OFFEN.
+ElevenLabs-v4-Stimme, Voice ID, Einstellungen und Hörprobe: OFFEN.
+Zusatzreferenz-Nutzentests: OFFEN.
+Visueller und audiovisueller Konsistenztest: OFFEN.
+Produktions-/Uploadfreigabe: OFFEN.
+Der Character Catalog im Projekt bleibt unverändert; diese Dokumentation enthält
+die vollständigen Nachweise zur späteren Übernahme in den Katalog.
+
+4. DATEIMANIFEST (SHA-256)
+
+StoneAige-Character-Ben.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1672×941 | 2032961 Bytes
+  SHA-256: b0d4e80c789611800a70f0fb3aabf86c7cbb7143a94c81110bb971cf49b205e1
+  Original-Library-ID: libfile_df14a3d46ec081918a3db2ed597bbdb9
+  Quelle: ChatGPT-Bildgenerierung (eigenständige Identität; Core-Cast nur Stil/Größe)
+  Sichtprüfung: Character Sheet (Variante 3): Porträt, Frontal- und Dreiviertel-Ganzkörperansicht. Identitätsmerkmale und Grundkleidung einheitlich; verdeckte Finger sowie Zähne nicht vollständig beurteilbar.
+
+StoneAige-Ben-Side-View.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1024×1536 | 1731181 Bytes
+  SHA-256: b915bc25cd796ad72a0a675c98358bc2827d76f6c29520102d2fec2a1a434304
+  Original-Library-ID: libfile_e2ec7c1dd8888191ae7e24d148835169
+  Quelle: ChatGPT-Bildgenerierung (freigegebenes Character Sheet, Variante 3)
+  Sichtprüfung: Rechts blickendes Ganzkörper-Seitenprofil; sichtbare Hand drei Finger plus Daumen; abgewandte Hand verdeckt.
+
+StoneAige-Ben-Back-View.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1024×1536 | 1886386 Bytes
+  SHA-256: e19d0437ec556095282f0591c31b867c8bbea363d88db7687ef218b14fed380c
+  Original-Library-ID: libfile_e0526dd34ad481919475bad75c1dc41c
+  Quelle: ChatGPT-Bildgenerierung (freigegebenes Character Sheet, Variante 3)
+  Sichtprüfung: Ganzkörper-Rückenansicht; Rückseite der Frisur, linke Fellschulter, Gürtelrückseite ohne Schnalle und Sandalen plausibel ergänzt. Hände teilweise verdeckt.
+
+StoneAige-Ben-Face-Close-up.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1254×1254 | 1950104 Bytes
+  SHA-256: 46c5acc4b6fa55da69859bec4036de97470226428bc9566e5119a7af0228695c
+  Original-Library-ID: libfile_04ab62ee204c8191ba6bc9af8c11ce1b
+  Quelle: ChatGPT-Bildgenerierung (freigegebenes Character Sheet, Variante 3)
+  Sichtprüfung: Frontales, freundlich-neutrales Kopf-Schulter-Porträt; Mund geschlossen, Zähne nicht sichtbar.
+
+StoneAige-Ben-Expression-Sheet.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1536×1024 | 2262959 Bytes
+  SHA-256: 5aa979deb3b5e01a392491fe490f5ae4add6703d1bd7cf65a80dd29860f8d411
+  Original-Library-ID: libfile_ff2c4b5a154c8191baaa426f9bd42918
+  Quelle: ChatGPT-Bildgenerierung (freigegebenes Character Sheet, Variante 3)
+  Sichtprüfung: 3×2 in vorgeschriebener Reihenfolge: neutral, glücklich (Zähne), lachend (Zähne und Zunge), wütend (Zähne zusammengebissen), erschrocken (Mund weit offen), skeptisch (eine Braue angehoben). Sichtbare Zahnform und Farbe plausibel konsistent; dynamische Mundanatomie offen.
+
+StoneAige-Ben-Body-Pose-Sheet.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1920×819 | 1975555 Bytes
+  SHA-256: 78346acd1e2b2987f86f04e8ad01b038097b8f046b9d0d3e88c3c6fa777f91fa
+  Original-Library-ID: libfile_686208828d48819180781b51e3b8e2bd
+  Quelle: ChatGPT-Bildgenerierung (freigegebenes Character Sheet, Variante 3)
+  Sichtprüfung: Vier Posen: Gehen, Sitzen auf neutralem Steinblock, verschränkte Arme, Schulterzucken. Erkennbare Hände plausibel; durch Posen verdeckte Finger nicht abschließend beurteilbar.
+
+StoneAige-Ben-Hand-Reference-Sheet.png
+  Version: 1.0 | FREIGEGEBEN | 29.12.2026
+  Auflösung: 1672×941 | 1845345 Bytes
+  SHA-256: fdf1029ff0e3a6a27a011c5951ddff99e26d5696dad288e1532acba9acabb72c
+  Original-Library-ID: libfile_80e5b2b407ec8191aa04dff0e0af5860
+  Quelle: ChatGPT-Bildgenerierung (freigegebenes Character Sheet, Variante 3)
+  Sichtprüfung: Dieselbe rechte Hand: Innenfläche links und Handrücken rechts, spiegelgerechte Daumenorientierung, jeweils genau drei Finger plus Daumen; stimmige Hauttextur und Nägel an der Außenseite.
+
