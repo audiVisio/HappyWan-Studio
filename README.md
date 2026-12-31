@@ -14,6 +14,19 @@ uv run --locked uvicorn happywan_studio.main:create_app --factory --host 127.0.0
 
 Im Browser `http://127.0.0.1:8765/` öffnen und das Token aus `var/access-token` eingeben. Nicht mit `--host 0.0.0.0` starten oder per Tunnel veröffentlichen. Die Schnittstelle ist für ein vertrauenswürdiges lokales Benutzerkonto vorgesehen, nicht für mehrere Benutzer. `HAPPYWAN_DATA` kann auf ein alternatives Datenverzeichnis zeigen. Für ein Backup Studio beenden und dieses Verzeichnis sowie den referenzierten Projektbestand sichern.
 
+## SQLite-Backup auf macOS
+
+```sh
+cd /Users/audivisio/Apps/HappyWan-Studio
+.venv/bin/python -m happywan_studio.backup
+```
+
+Der Befehl erzeugt auch bei laufendem Studio eine datierte, mit `PRAGMA integrity_check` geprüfte Kopie in `~/Library/Application Support/HappyWan Studio/Backups`. Mit `--data-dir` bzw. `HAPPYWAN_DATA` lässt sich die Quelle ändern; mit `--destination` das Ziel. Alte Kopien werden nicht automatisch gelöscht.
+
+Auf diesem Mac startet der LaunchAgent `~/Library/LaunchAgents/local.happywan-studio.sqlite-backup.plist` das Backup beim Laden (normalerweise bei der Anmeldung) und täglich um 10:00 Uhr Ortszeit, solange der Benutzer angemeldet ist. Er verwendet ausdrücklich das Standard-Datenverzeichnis `var`; bei einem Wechsel von `HAPPYWAN_DATA` auch den Agenten anpassen und neu laden. Die Protokolle stehen in `~/Library/Logs/HappyWan Studio/`.
+
+Zur Wiederherstellungsprobe eine Sicherung als `studio.sqlite3` in ein separates Test-Datenverzeichnis kopieren und Studio mit `HAPPYWAN_DATA` auf dieses Verzeichnis starten. Für eine vollständige Wiederherstellung sind auch die Medien aus dem Datenverzeichnis und die referenzierten Projektdateien nötig. Die lokale SQLite-Sicherung ersetzt kein Backup auf einem separaten, verschlüsselten Laufwerk.
+
 ## Manueller Ablauf
 
 1. Unter **Projekte** den Stone-Aige-Import ansehen und bestätigen, oder ein eigenes Projekt anlegen. Der Import ist wiederholbar; Bestandsdateien werden nicht geändert. Die sieben Figurenmappen und das getrennte Stilbild werden referenziert, nicht kopiert. Rechte, Registrierung, Stimmen und Konsistenztests bleiben ohne Nachweis offen.
