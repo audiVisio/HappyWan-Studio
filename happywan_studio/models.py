@@ -70,6 +70,10 @@ class Production(Input):
     name: Name
     briefing: str = ''
     script: str = ''
+    topic: str = ''
+    category: str = ''
+    cover_media_id: str | None = None
+    sketch_ids: list[str] = Field(default_factory=list)
 
 
 class Reference(Input):
@@ -87,6 +91,7 @@ class Track(Input):
 
 class Scene(Input):
     name: Name
+    image_media_id: str | None = None
     action: str = ''
     camera: str = ''
     movement: str = ''

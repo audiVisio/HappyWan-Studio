@@ -3,15 +3,15 @@ import re
 from io import BytesIO
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from .storage import children, digest, scoped
+from .storage import children, digest, scoped, scene_asset
 
 
 def build(db, store, scene, production, project, mode):
     pid = project['id']
     errors, warnings, gates, files, manifest = [], [], [], [], []
     lines = children(db, 'dialogue', scene['id'])
-    cast = {id_: scoped(db, 'asset', id_, pid) for id_ in scene['characters']}
-    location = scoped(db, 'asset', scene['location_id'], pid) if scene['location_id'] else None
+    cast = {id_: scene_asset(db, id_, pid, scene['id']) for id_ in scene['characters']}
+    location = scene_asset(db, scene['location_id'], pid, scene['id']) if scene['location_id'] else None
     counters = {'image': 0, 'audio': 0}
     seen = set()
 
@@ -56,7 +56,7 @@ def build(db, store, scene, production, project, mode):
         used_assets[location['id']] = location
     for ref in scene['references']:
         role = ref['role']
-        asset = scoped(db, 'asset', ref['asset_id'], pid) if ref['asset_id'] else None
+        asset = scene_asset(db, ref['asset_id'], pid, scene['id']) if ref['asset_id'] else None
         if asset:
             used_assets[asset['id']] = asset
             if not any(m['media_id'] == ref['media_id'] for m in asset['media']):

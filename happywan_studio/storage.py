@@ -92,3 +92,10 @@ def scoped(db, kind, id_, project):
     if row['parent_id'] not in (None, project):
         fail('Datensatz nicht in diesem Projekt verfügbar', 404)
     return row
+
+
+def scene_asset(db, id_, project, scene):
+    row = get(db, 'asset', id_)
+    if row['parent_id'] not in (None, project) and row['parent_id'] != scene:
+        fail('Asset ist in dieser Szene nicht verfügbar', 404)
+    return row

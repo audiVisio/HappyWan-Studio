@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timezone
 from typing import Literal
 
 from fastapi import APIRouter, UploadFile
@@ -6,7 +7,7 @@ from fastapi.responses import FileResponse, Response
 
 from . import importer, media, packages
 from .models import Approval, Asset, Dialogue, Document, Order, Production, Project, Scene
-from .storage import add, children, digest, fail, get, payload, save, scoped
+from .storage import add, children, digest, fail, get, payload, save, scoped, scene_asset
 
 
 def router(store):
@@ -25,8 +26,8 @@ def router(store):
                     revoke_package(db, scene)
 
     def revoke_package(db, scene):
-        if scene.get('package_approval'):
-            save(db, scene, {**payload(scene), 'package_approval': ''})
+        if scene.get('package_approval') or scene.get('created'):
+            save(db, scene, {**payload(scene), 'package_approval': '', 'created': False})
 
     @api.get('/projects')
     def projects():
@@ -44,6 +45,12 @@ def router(store):
             result = save(db, get(db, 'project', pid), body.model_dump())
             invalidate_project(db, pid)
             return result
+
+    @api.delete('/projects/{pid}', status_code=204, response_class=Response)
+    def delete_project(pid: str):
+        with store.transaction() as db:
+            get(db, 'project', pid)
+            db.execute('DELETE FROM records WHERE id=?', (pid,))
 
     @api.get('/import/stone-aige')
     def import_preview():
@@ -103,11 +110,28 @@ def router(store):
             get(db, 'project', pid)
             return create_asset(db, body, pid)
 
+    @api.get('/scenes/{sid}/assets')
+    def scene_assets(sid: str):
+        with store.transaction(False) as db:
+            _, _, project = scene_context(db, sid)
+            return children(db, 'asset', sid) + children(db, 'asset', project['id']) + children(db, 'asset')
+
+    @api.post('/scenes/{sid}/assets', status_code=201)
+    def temporary_asset(sid: str, body: Asset):
+        with store.transaction() as db:
+            _, _, project = scene_context(db, sid)
+            if body.kind not in ('character', 'location'):
+                fail('Szenenassets müssen Charaktere oder Schauplätze sein')
+            verify_asset(db, body, project['id'])
+            return add(db, 'asset', body.model_dump(), sid)
+
     @api.put('/assets/{aid}')
     def update_asset(aid: str, body: Asset):
         with store.transaction() as db:
             asset = get(db, 'asset', aid)
-            verify_asset(db, body, asset['parent_id'])
+            pid = asset['parent_id']
+            temporary = pid and db.execute("SELECT 1 FROM records WHERE id=? AND kind='scene'", (pid,)).fetchone()
+            verify_asset(db, body, scene_context(db, pid)[2]['id'] if temporary else pid)
             if asset['kind'] != body.kind:
                 fail('Asset-Typ kann nach dem Anlegen nicht geändert werden', 409)
             if not body.active:
@@ -116,7 +140,10 @@ def router(store):
                     if aid in scene['characters'] or aid == scene['location_id'] or any(r['asset_id'] == aid for r in scene['references']):
                         fail('Asset wird mindestens einer Szene zugeordnet', 409)
             result = save(db, asset, body.model_dump())
-            invalidate_project(db, asset['parent_id'])
+            if temporary:
+                revoke_package(db, get(db, 'scene', pid))
+            else:
+                invalidate_project(db, pid)
             return result
 
     @api.get('/projects/{pid}/media')
@@ -150,23 +177,49 @@ def router(store):
     def productions(pid: str):
         with store.transaction(False) as db:
             get(db, 'project', pid)
-            return children(db, 'production', pid)
+            return [{**p, 'characters': list({a: get(db, 'asset', a)['name']
+                     for scene in children(db, 'scene', p['id']) for a in scene['characters']}.values())}
+                    for p in children(db, 'production', pid)]
+
+    def verify_image(db, mid, pid):
+        if mid is not None and scoped(db, 'media', mid, pid)['type'] != 'image':
+            fail('Vorschaumedium muss ein Bild sein')
+
+    def verify_production(db, body, pid, rid=None):
+        verify_image(db, body.cover_media_id, pid)
+        if len(set(body.sketch_ids)) != len(body.sketch_ids):
+            fail('Doppelte Sketch-Verknüpfung')
+        pending, visited = list(body.sketch_ids), set()
+        while pending:
+            linked = pending.pop()
+            if linked == rid:
+                fail('Sketch-Verknüpfung darf keinen Kreis bilden')
+            if linked in visited:
+                continue
+            visited.add(linked)
+            production = get(db, 'production', linked)
+            if production['parent_id'] != pid:
+                fail('Verknüpfte Produktionen müssen zum selben Projekt gehören', 404)
+            pending.extend(production.get('sketch_ids', []))
 
     @api.post('/projects/{pid}/productions', status_code=201)
     def create_production(pid: str, body: Production):
         with store.transaction() as db:
             get(db, 'project', pid)
-            return add(db, 'production', body.model_dump(), pid)
+            verify_production(db, body, pid)
+            return add(db, 'production', {**body.model_dump(), 'created_at': datetime.now(timezone.utc).isoformat()}, pid)
 
     @api.put('/productions/{rid}')
     def update_production(rid: str, body: Production):
         with store.transaction() as db:
             old = get(db, 'production', rid)
+            verify_production(db, body, old['parent_id'], rid)
             if old.get('script_approval') and (old['script'], old['briefing']) != (body.script, body.briefing):
                 fail('Drehbuch vor inhaltlicher Änderung ausdrücklich entsperren', 409)
-            for scene in children(db, 'scene', rid):
-                revoke_package(db, scene)
-            return save(db, old, {**body.model_dump(), 'script_approval': old.get('script_approval', '')})
+            if (old['name'], old['script'], old['briefing']) != (body.name, body.script, body.briefing):
+                for scene in children(db, 'scene', rid):
+                    revoke_package(db, scene)
+            return save(db, old, {**payload(old), **body.model_dump()})
 
     @api.put('/productions/{rid}/approval')
     def approve_script(rid: str, body: Approval):
@@ -184,9 +237,10 @@ def router(store):
             get(db, 'production', rid)
             return children(db, 'scene', rid)
 
-    def verify_scene(db, body, pid):
+    def verify_scene(db, body, pid, sid=None):
+        verify_image(db, body.image_media_id, pid)
         def asset(aid, kind):
-            a = scoped(db, 'asset', aid, pid)
+            a = scene_asset(db, aid, pid, sid)
             if not a['active'] or a['kind'] != kind:
                 fail('Asset ist inaktiv oder hat den falschen Typ')
             return a
@@ -238,10 +292,19 @@ def router(store):
     def update_scene(sid: str, body: Scene):
         with store.transaction() as db:
             scene, _, project = scene_context(db, sid)
-            verify_scene(db, body, project['id'])
+            verify_scene(db, body, project['id'], sid)
             if any(line['speaker_id'] not in body.characters for line in children(db, 'dialogue', sid)):
                 fail('Zuerst vorhandene Dialogzeilen des Sprechers bearbeiten', 409)
-            return save(db, scene, body.model_dump())
+            data = body.model_dump()
+            if all(scene.get(k) == v for k, v in data.items() if k != 'image_media_id'):
+                return save(db, scene, {**payload(scene), **data})
+            return save(db, scene, data)
+
+    @api.put('/scenes/{sid}/created')
+    def mark_created(sid: str, created: bool):
+        with store.transaction() as db:
+            scene = get(db, 'scene', sid)
+            return save(db, scene, {**payload(scene), 'created': created})
 
     @api.post('/scenes/{sid}/duplicate', status_code=201)
     def duplicate(sid: str):
@@ -249,10 +312,21 @@ def router(store):
             scene = get(db, 'scene', sid)
             data = payload(scene)
             data.pop('package_approval', None)
+            data.pop('created', None)
             data.update(name=scene['name'][:190] + ' (Kopie)', tracks=[{**track, 'review_evidence': ''} for track in scene['tracks']])
             copy = add(db, 'scene', data, scene['parent_id'])
+            local = {a['id']: add(db, 'asset', payload(a), copy['id'])['id']
+                     for a in children(db, 'asset', sid)}
+            def remap(aid):
+                return local.get(aid, aid)
+            data.update(characters=[remap(a) for a in data['characters']], location_id=remap(data['location_id']))
+            for ref in data['references']:
+                ref['asset_id'] = remap(ref['asset_id'])
+            for track in data['tracks']:
+                track['speaker_id'] = remap(track['speaker_id'])
+            copy = save(db, copy, data)
             for line in children(db, 'dialogue', sid):
-                add(db, 'dialogue', {**payload(line), 'approved': False}, copy['id'])
+                add(db, 'dialogue', {**payload(line), 'speaker_id': remap(line['speaker_id']), 'approved': False}, copy['id'])
             return copy
 
     @api.delete('/scenes/{sid}', status_code=204, response_class=Response)
@@ -267,6 +341,7 @@ def router(store):
         data = payload(scene)
         data['tracks'] = [t for t in data['tracks'] if t['speaker_id'] not in speakers]
         data.pop('package_approval', None)
+        data.pop('created', None)
         save(db, scene, data)
 
     @api.post('/scenes/{sid}/dialogue', status_code=201)
@@ -316,7 +391,8 @@ def router(store):
                 result, _ = packages.build(db, store, {**scene, 'package_approval': body.evidence}, production, project, 'production')
                 if result['errors']:
                     fail(result['errors'])
-            return save(db, scene, {**payload(scene), 'package_approval': body.evidence.strip() if body.approved else ''})
+            return save(db, scene, {**payload(scene), 'package_approval': body.evidence.strip() if body.approved else '',
+                                    'created': bool(body.approved and scene.get('created'))})
 
     @api.get('/scenes/{sid}/package')
     def preview_package(sid: str, mode: Literal['draft','production'] = 'draft'):

@@ -45,6 +45,66 @@ def test_security_and_persistence(studio, tmp_path):
         assert new.get('/api/v1/projects',headers={'Authorization':'Bearer test-key'}).json()[0]['id'] == pid
 
 
+def test_workflow_metadata_status_and_project_deletion(studio):
+    _, call = studio
+    pid, rid, aid, sid, body = create(call, speakers=True)
+    project = f'/projects/{pid}'
+    production = f'/productions/{rid}'
+    scene = f'/scenes/{sid}'
+    png = BytesIO()
+    Image.new('RGB', (512, 512)).save(png, 'PNG')
+    image = call('POST', project+'/media', code=201, files={'file': ('title.png', png.getvalue(), 'image/png')})['id']
+    global_image = call('POST', '/media/global', code=201, files={'file': ('shared.png', png.getvalue(), 'image/png')})['id']
+    other, other_rid, *_ = create(call)
+    feature = {'name':'Langfilm','topic':'Alltag','category':'Comedy','cover_media_id':image,'sketch_ids':[rid]}
+    feature_id = call('POST', project+'/productions', feature, 201)['id']
+    entries = call('GET', project+'/productions')
+    assert entries[0]['characters'] == ['Ava']
+    assert all(entries[1][k] == v for k,v in feature.items())
+    assert entries[1]['created_at'] == call('PUT', f'/productions/{feature_id}', feature)['created_at']
+    call('PUT', production, {'name':'Sketch','sketch_ids':[feature_id]}, 422)
+    call('PUT', production, {'name':'Sketch','sketch_ids':[other_rid]}, 404)
+    call('PUT', production, {'name':'Sketch','sketch_ids':[rid,rid]}, 422)
+    call('PUT', f'/productions/{other_rid}', {'name':'Sketch','cover_media_id':image}, 404)
+    call('PUT', scene, {**body,'image_media_id':image})
+    call('POST', project+'/documents', {'name':'Prompt','text':'Global style.','kind':'global_prompt'}, 201)
+    call('PUT', scene+'/approval', {'approved':True,'evidence':'Geprüft'})
+    call('GET', scene+'/export')
+    assert not call('GET', scene).get('created')
+    assert call('PUT', scene+'/created?created=true')['created']
+    assert call('PUT', scene, body)['created']  # Preview-only edits do not reopen the scene.
+    assert not call('PUT', scene, {**body,'action':'New action.'}).get('created')
+    call('POST', scene+'/dialogue', {'speaker_id':aid,'text':'Hello'}, 201)
+    call('DELETE', project, code=204)
+    assert [p['id'] for p in call('GET','/projects')] == [other]
+    call('GET', scene, code=404)
+    call('GET', f'/media/{image}', code=404)
+    call('GET', f'/media/{global_image}')  # Same stored bytes, independent global record.
+
+
+def test_scene_assets_are_local_and_remapped_on_duplicate(studio):
+    _, call = studio
+    pid, rid, _, sid, body = create(call)
+    path = f'/scenes/{sid}'
+    character = call('POST', path+'/assets', {'name':'Szenengast','kind':'character'}, 201)['id']
+    location = call('POST', path+'/assets', {'name':'Küche','kind':'location'}, 201)['id']
+    shared = call('POST', '/assets/global', {'name':'Park','kind':'location'}, 201)['id']
+    assert {character, location, shared} <= {a['id'] for a in call('GET', path+'/assets')}
+    assert character not in {a['id'] for a in call('GET',f'/projects/{pid}/assets')}
+    selected = {**body,'characters':[character],'location_id':location,'mode':'text'}
+    call('PUT', path, selected)
+    call('POST', path+'/dialogue', {'speaker_id':character,'text':'Hello'}, 201)
+    assert 'Szenengast' in call('GET', path+'/package')['prompt']
+    call('POST', f'/productions/{rid}/scenes', selected, 404)
+    duplicate = call('POST', path+'/duplicate', code=201)
+    assert duplicate['characters'][0] != character and duplicate['location_id'] != location
+    copy_path = f"/scenes/{duplicate['id']}"
+    assert call('GET', copy_path)['dialogue'][0]['speaker_id'] == duplicate['characters'][0]
+    call('DELETE', path, code=204)
+    assert 'Küche' in call('GET', copy_path+'/package')['prompt']
+    call('PUT', f'/assets/{character}', {'name':'Gone','kind':'character'}, 404)
+
+
 def test_import_and_project_scope(studio):
     _, call = studio
     for _ in range(2):
