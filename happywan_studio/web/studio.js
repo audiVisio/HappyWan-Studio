@@ -187,12 +187,16 @@ function assetForm(parent,a,media) {
     await api(a.id ? `/assets/${a.id}` : scope.checked ? '/assets/global' : `/projects/${pid}/assets`, a.id ? 'PUT' : 'POST', {
       name: name.value, kind: kind.value, description: description.value, active: active.checked, recurring: recurring.checked,
       catalog_id: a.catalog_id || '', media: refs, voice_settings: JSON.parse(voiceSettings.value),
+      location_group: kind.value === 'location' ? locationGroup.value.trim() : '',
       ...Object.fromEntries(Object.entries(extra).map(([k,el]) => [k,el.value]))
     }); await library();
   });
   const name = field(f,'Name',a.name); name.required = true;
   const kind = select(f,'Typ',enums(['character','location','prop','style','direction']),a.kind); kind.disabled = Boolean(a.id);
   const description = field(f,'Beschreibung',a.description,'textarea');
+  const locationGroup = locationGroupField(f,a.location_group);
+  function showLocationGroup() { locationGroup.parentElement.style.display = kind.value === 'location' ? '' : 'none'; }
+  kind.addEventListener('change',showLocationGroup); showLocationGroup();
   const active = field(f,'Aktiv',a.active ?? true,'checkbox'), recurring = field(f,'Wiederkehrende Figur',a.recurring,'checkbox');
   const scope = a.id ? null : field(f,'Global verfügbar',false,'checkbox');
   const evidence = details(f,'Stimme und Nachweise');
@@ -336,6 +340,13 @@ async function deleteScene(s) {
   if (!confirm(`Szene „${s.name}“ samt Dialogen und temporären Einträgen endgültig löschen?`)) return;
   await api(`/scenes/${s.id}`,'DELETE'); sid = null; await productions();
 }
+function locationGroupField(parent,value) {
+  const input = field(parent,'Ort / Gruppe',value);
+  input.placeholder = 'z. B. Haus Tom & Lisa'; input.maxLength = 200;
+  return input;
+}
+const locationSearchText = text => text.toLocaleLowerCase('de').replaceAll('ß','ss')
+  .normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 function assetPicker(parent, {kind, label, assets, media, ids, path, changed}) {
   const multiple = kind === 'character';
   const group = node('fieldset',undefined,parent); node('legend',label,group);
@@ -344,7 +355,26 @@ function assetPicker(parent, {kind, label, assets, media, ids, path, changed}) {
   dialog.setAttribute('aria-label',`${label} auswählen`);
   node('h2',`${label} auswählen`,dialog);
   const feedback = node('p',undefined,dialog); feedback.setAttribute('role','status');
+  const scopeOf = a => !a.parent_id ? 'global' : a.parent_id === pid ? 'project' : 'scene';
+  const scopeLabels = {global:'Global',project:'Projekt',scene:'Nur diese Szene'};
+  const available = () => assets.filter(a => a.active && a.kind === kind);
+  let search, source, locationFilter, count;
+  if (!multiple) {
+    const filters = node('div',undefined,dialog); filters.className = 'location-filters';
+    search = field(filters,'Schauplätze suchen','','search');
+    search.placeholder = 'z. B. Tom Lisa Wohnzimmer';
+    source = select(filters,'Quelle',[
+      ['library','Bibliothek (Projekt und global)'],['all','Alle Schauplätze'],
+      ...Object.entries(scopeLabels),
+    ],'library');
+    locationFilter = select(filters,'Ort / Gruppe',[['','Alle Gruppen']],'');
+    count = node('p',undefined,dialog); count.className = 'muted'; count.setAttribute('aria-live','polite');
+    search.addEventListener('input',drawChoices);
+    source.addEventListener('change',drawChoices);
+    locationFilter.addEventListener('change',drawChoices);
+  }
   const choices = node('div',undefined,dialog); choices.className = 'asset-grid';
+  if (!multiple) choices.classList.add('location-grid');
   const add = details(dialog,multiple ? 'Neuen Charakter anlegen' : 'Neuen Schauplatz anlegen');
   const {f,end} = form(add,async () => {
     let imageId = null;
@@ -356,24 +386,27 @@ function assetPicker(parent, {kind, label, assets, media, ids, path, changed}) {
     }
     const asset = await api(global.checked ? '/assets/global' : `${path}/assets`,'POST',{
       kind,name:name.value.trim(),description:description.value,
+      location_group: locationGroup?.value.trim() || '',
       media:imageId ? [{media_id:imageId,role:'Vorschaubild'}] : [],
     });
     assets.push(asset); f.reset(); add.open = false;
+    if (source) { source.value = scopeOf(asset); search.value = locationFilter.value = ''; }
     try { set(multiple ? [...ids,asset.id] : [asset.id]); } finally { draw(); }
   },'Anlegen und auswählen');
   const name = field(f,'Name'); name.required = true; name.maxLength = 200;
   const description = field(f,'Beschreibung');
+  const locationGroup = multiple ? null : locationGroupField(f);
   const image = field(f,'Bild (optional)','','file'); image.accept = 'image/*';
   const global = field(f,'Global in der Bibliothek verfügbar (sonst nur in dieser Szene)',false,'checkbox');
   end();
   button(dialog,'Auswahl abschließen',() => dialog.close());
-  button(group,`${label} auswählen`,() => { feedback.textContent = ''; draw(); dialog.showModal(); });
+  button(group,`${label} auswählen`,() => { feedback.textContent = ''; draw(); dialog.showModal(); search?.focus(); });
   function set(next) {
     changed(next);
     ids.splice(0,ids.length,...next); draw();
   }
   function draw() {
-    selection.replaceChildren(); choices.replaceChildren();
+    selection.replaceChildren();
     if (!ids.length) node('p','Keine Auswahl',selection).className = 'muted';
     for (const id of ids) {
       const asset = assets.find(a => a.id === id);
@@ -382,14 +415,36 @@ function assetPicker(parent, {kind, label, assets, media, ids, path, changed}) {
       const remove = button(chip,'×',() => set(ids.filter(a => a !== id)));
       remove.setAttribute('aria-label',`${asset?.name || id} entfernen`);
     }
-    for (const asset of assets.filter(a => a.active && a.kind === kind)) {
+    drawChoices();
+  }
+  function drawChoices() {
+    let rows = available();
+    if (source) {
+      rows = rows.filter(a => source.value === 'all' || (source.value === 'library' ? scopeOf(a) !== 'scene' : scopeOf(a) === source.value));
+      const selectedGroup = locationFilter.value;
+      const groups = [...new Set(rows.map(a => a.location_group).filter(Boolean))].sort((a,b) => a.localeCompare(b,'de'));
+      locationFilter.replaceChildren(new Option('Alle Gruppen',''),...groups.map(g => new Option(g,g)));
+      locationFilter.value = groups.includes(selectedGroup) ? selectedGroup : '';
+      const terms = locationSearchText(search.value).split(' ').filter(Boolean);
+      rows = rows.filter(a => {
+        const text = locationSearchText([a.name,a.location_group,a.description,a.catalog_id].join(' '));
+        return (!locationFilter.value || a.location_group === locationFilter.value) && terms.every(term => text.includes(term));
+      }).sort((a,b) => (a.location_group || '').localeCompare(b.location_group || '','de') || a.name.localeCompare(b.name,'de'));
+      count.textContent = rows.length ? `${rows.length} ${rows.length === 1 ? 'Schauplatz' : 'Schauplätze'}` : 'Keine passenden Schauplätze. Filter ändern oder einen Schauplatz anlegen.';
+    }
+    const focused = choices.contains(document.activeElement) ? document.activeElement.dataset.assetId : null;
+    choices.replaceChildren();
+    for (const asset of rows) {
       const selected = ids.includes(asset.id);
       const tile = button(choices,undefined,() => set(selected ? ids.filter(a => a !== asset.id) : multiple ? [...ids,asset.id] : [asset.id]));
       tile.setAttribute('aria-pressed',String(selected)); tile.className = 'asset-option';
+      tile.dataset.assetId = asset.id;
       if (asset.media.length) thumbnail(tile,asset.media[0].media_id,'');
       else node('span','Ohne Bild',tile).className = 'asset-placeholder';
       node('strong',asset.name,tile);
-      node('small',!asset.parent_id ? 'Global' : asset.parent_id === pid ? 'Projekt' : 'Nur diese Szene',tile);
+      if (!multiple && asset.location_group) node('span',asset.location_group,tile);
+      node('small',scopeLabels[scopeOf(asset)],tile);
+      if (focused === asset.id) tile.focus();
     }
   }
   draw();

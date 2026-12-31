@@ -105,6 +105,26 @@ def test_scene_assets_are_local_and_remapped_on_duplicate(studio):
     call('PUT', f'/assets/{character}', {'name':'Gone','kind':'character'}, 404)
 
 
+def test_scene_location_from_grouped_library(studio):
+    _, call = studio
+    pid, _, _, sid, body = create(call)
+    project = f'/projects/{pid}'
+    path = f'/scenes/{sid}'
+    png = BytesIO()
+    Image.new('RGB', (512, 512)).save(png, 'PNG')
+    mid = call('POST', project+'/media', code=201, files={'file': ('living.png', png.getvalue(), 'image/png')})['id']
+    room = {'name':'Wohnzimmer','kind':'location','location_group':'Haus Tom & Lisa',
+            'media':[{'media_id':mid,'role':'Vorschaubild'}]}
+    aid = call('POST', project+'/assets', room, 201)['id']
+    bar = call('POST', '/assets/global', {'name':'Kneipe','kind':'location'}, 201)
+    assert bar['location_group'] == ''
+    updated = call('PUT', f'/assets/{aid}', {**room,'name':'Wohnzimmer unten'})
+    entries = {a['id']:a for a in call('GET', path+'/assets')}
+    assert entries[aid] == updated and entries[aid]['location_group'] == room['location_group']
+    assert entries[aid]['media'][0]['media_id'] == mid and bar['id'] in entries
+    assert call('PUT', path, {**body,'location_id':aid})['location_id'] == aid
+
+
 def test_import_and_project_scope(studio):
     _, call = studio
     for _ in range(2):

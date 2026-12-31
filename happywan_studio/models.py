@@ -53,6 +53,7 @@ class Asset(Input):
     kind: Literal['character', 'location', 'prop', 'style', 'direction']
     description: str = ''
     catalog_id: str = ''
+    location_group: str = Field(default='', max_length=200)
     recurring: bool = False
     active: bool = True
     rights_evidence: str = ''
