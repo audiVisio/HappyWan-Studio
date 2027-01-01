@@ -1,5 +1,9 @@
 STONE AIGE – CHARACTER CATALOG
-Version 2.11 | 29.12.2026 | Chief: Referenzmappe v1.0 visuell freigegeben; alle sieben Erwachsenen im Startensemble vollständig referenziert
+Version 2.15 | 31.12.2026 | Nutzungsbestätigung für HappyWan dokumentiert
+
+NUTZUNGSNACHWEIS FÜR HAPPYWAN
+
+Nutzerbestätigung vom 31.12.2026: Die Bildreferenzen wurden mit KI neu erstellt, die angelegten Stimmen in ElevenLabs neu erzeugt. Alle Projektassets dürfen in HappyWan übernommen werden. Diese Bestätigung dokumentiert die Nutzung in HappyWan; sie ersetzt weder die Stimmabnahme noch die Freigabe zur Veröffentlichung. Ältere offene Rechtevermerke zu den Bildreferenzen sind hinsichtlich der HappyWan-Nutzung damit überholt.
 
 1. ZWECK
 
@@ -20,7 +24,7 @@ Produktionsbereit für reguläre Hauptfiguren-Sketche erst nach Freigabe des Cha
 3. FESTES HAUPTENSEMBLE – NEUN FIGUREN, SIEBEN ERWACHSENE IM STARTFOKUS
 
 Die ursprünglichen sieben Figuren stammen aus dem ausgewählten Gruppenbild StoneAige-Core-Cast-Reference.png. Von links nach rechts: Tom, Lisa, Max, Mia, Grandma, Chief, Doc. Das bestehende Bild enthält Ben und Zoe nicht. Für neu hinzukommende Figuren ist eine eigenständige Identitätsvorlage zu entwickeln und zu prüfen; Ben und Zoe besitzen inzwischen jeweils ein eigenständig entwickeltes, ausdrücklich freigegebenes Character Sheet. Die Identität wird durch die freigegebene Bildreferenz bestimmt, nicht allein durch Text. Katalog-IDs SA-C101–109 sind interne Kennungen; die früheren IDs SA-C001–008 bezeichneten andere Entwürfe und werden nicht als bestehende Asset-IDs weiterverwendet.
-Die archetypischen Grundhaltungen der ursprünglichen Figuren folgen dem Gruppenbild; Ben und Zoe erweitern das Konzept nach Nutzerentscheidung vom 29.12.2026. Stimmcharaktere sind unverbindliche Casting-Vorschläge, keine ausgewählten ElevenLabs-Stimmen. Keine konkreten Voice IDs oder registrierten HappyWan-Namen sind nachgewiesen. Für Tom, Lisa, Grandma, Chief, Doc, Ben und Zoe sind die vollständigen individuellen Referenzmappen v1.0 visuell vom Nutzer freigegeben (alle sieben Erwachsenen im Startfokus); Rechte und technische Abnahme sind offen. Für die zurückgestellten Figuren Max und Mia sind individuelle Freigaben nicht nachgewiesen. Die neun früher gesichteten Tom-Kandidaten sind historische, nicht aktive Entwürfe. Der aktuelle Stand und die Dateinachweise stehen unten separat. Beziehungen und Berufe sind keine unveränderlichen Serienbiografien. Die Rule of Funny gilt für alle Figuren.
+Die archetypischen Grundhaltungen der ursprünglichen Figuren folgen dem Gruppenbild; Ben und Zoe erweitern das Konzept nach Nutzerentscheidung vom 29.12.2026. Stimmcharaktere sind unverbindliche Casting-Vorschläge, keine ausgewählten ElevenLabs-Stimmen. Konkrete Voice IDs sind für Tom, Lisa, Grandma, Chief, Doc und Ben dokumentiert; registrierte HappyWan-Namen sind nicht nachgewiesen. Für Tom, Lisa, Grandma, Chief, Doc, Ben und Zoe sind die vollständigen individuellen Referenzmappen v1.0 visuell vom Nutzer freigegeben (alle sieben Erwachsenen im Startfokus); Rechte und technische Abnahme sind offen. Für die zurückgestellten Figuren Max und Mia sind individuelle Freigaben nicht nachgewiesen. Die neun früher gesichteten Tom-Kandidaten sind historische, nicht aktive Entwürfe. Der aktuelle Stand und die Dateinachweise stehen unten separat. Beziehungen und Berufe sind keine unveränderlichen Serienbiografien. Die Rule of Funny gilt für alle Figuren.
 
 Konzeptionelle Dynamik (29.12.2026): Tom und Lisa sowie Ben und Zoe sind Paare, Nachbarn und eng befreundet. Tom und Ben sind beste Freunde trotz gegensätzlicher Grundhaltungen (pragmatisch/eigennützig versus idealistisch/hilfsbereit); Lisa und Zoe verstehen sich hervorragend (strategisch/souverän versus impulsiv/ungehemmt). Beide Freundschaften bestehen unabhängig von den Kontrasten. Wechselnde Allianzen sind ausdrücklich möglich: Tom und Zoe können sich in fragwürdigen Ideen bestärken, während Lisa und Ben versuchen, das Chaos zu kontrollieren; Ben kann Tom unerwartet übertrumpfen. Beziehungen sind eine wiederkehrende Ausgangslage, keine Pflicht für jeden Sketch. Jede Geschichte soll grundsätzlich ohne Vorwissen funktionieren.
 
@@ -44,8 +48,11 @@ HappyWan-Registrierung: OFFEN
 Archetyp: Witziger Alltagsmensch; selbstbewusst, locker, pragmatisch. Geeignet für Beziehungs- und Alltagsgags.
 Visuelle Anker (freigegebenes Character Sheet v1.0): Kräftiger kompakter erwachsener Mann, zerzaustes dunkelbraunes Haar, Bartstoppeln, große rundliche Nase, große braune Augen, breites Gesicht; goldorangene ärmellose Felltunika mit V-Ausschnitt über beiden Schultern, unregelmäßige dunkelbraune Flecken, dunkler Ledergürtel mit heller Knochen-Gürtelschnalle und braune Sandalen. Der frühere einseitige Schnitt ist durch den Nutzerabgleich mit dem Core-Cast-Bild und die Freigabe des Character Sheets überholt.
 Description: Stocky caveman, messy brown hair, stubble, broad face, bone-buckle hide outfit.
-Stimme: OFFEN. Vorschlag: warmer, leicht rauer erwachsener Bariton; trocken und selbstsicher.
-Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Stimme: AUSGEWÄHLT; Stimmfreigabe OFFEN.
+Voice Name: Stone Aige - Tom | Voice ID: ydWNdi3xGkTx7wSKj4Xo
+TTS-Modell und getestete Einstellungen: Eleven v4 (eleven_v4), Stabilität 50 %, Ähnlichkeit 75 %.
+Sprechtest (31.12.2026): BESTANDEN laut Nutzer, mit und ohne Audio-Tags. Tags: [excited], [deadpan]. Kein audiovisueller Test.
+Hörprobe (Voice-Design-Vorschau): assets/voices/StoneAige-Tom-Voice-Preview.mp3
 Visueller Konsistenztest: OFFEN
 Audiovisueller Konsistenztest: OFFEN
 
@@ -69,8 +76,10 @@ HappyWan-Registrierung: OFFEN
 Archetyp: Souveräne, schlagfertige Partnerin; clever, direkt, häufig die ruhigere Gegenfigur.
 Visuelle Anker (freigegebenes Character Sheet v1.0): Schlanke erwachsene Frau mit warmer pfirsichfarbener Haut, runden Wangen mit Sommersprossen, braunen mandelförmigen Augen mit markanten dunklen Wimpern, rotbraunen Augenbrauen und kleiner rundlicher Nase; stark voluminöse rotbraune Hochsteckfrisur mit seitlich geschwungenen losen Locken, großer cremefarbener Knochenhaarspange und großen cremefarbenen Creolen; figurbetontes goldoranges Fellkleid mit schmalen Trägern, unregelmäßigen dunkelbraunen Flecken und gezacktem Saum, dunkler Ledergürtel mit kleinen hellen Knochen-/Zahnornamenten vorn, braune Lederriemensandalen. Neue Frisur und Accessoires haben nach ausdrücklicher Nutzerfreigabe Vorrang vor früherer Core-Cast-Interpretation; Rückseite und Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
 Description: Confident cavewoman, auburn updo, bone hairpin, hoop earrings, spotted hide.
-Stimme: OFFEN. Vorschlag: klare, selbstbewusste erwachsene Frauenstimme; trocken und beweglich.
-Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Stimme: AUSGEWÄHLT; Stimmfreigabe OFFEN.
+Voice Name: Stone Aige Lisa | Voice ID: piuSUfp8PmwpT9BToSXT
+TTS-Modell und übernommene Startwerte: Eleven v4 (eleven_v4), Stabilität 50 %, Ähnlichkeit 75 %.
+Sprechtest und Hörprobe: OFFEN.
 Visueller Konsistenztest: OFFEN
 Audiovisueller Konsistenztest: OFFEN
 
@@ -142,8 +151,10 @@ HappyWan-Registrierung: OFFEN
 Archetyp: Sarkastische, robuste Seniorin; unverblümt, unberechenbar, trocken.
 Visuelle Anker (freigegebenes Character Sheet v1.0): Kompakte ältere Frau mit kurzen kräftigen Beinen und breitem Oberkörper, warme pfirsichfarbene gealterte Knet-Haut und markante Falten, große rundliche Nase, kräftige graue Augenbrauen, braune halbgeschlossene Augen, dunkelbraune eckige Brille; hoher silbergrauer Dutt mit horizontalem vergrößertem elfenbeinfarbenem Knochen und goldorangener Haarbindung, gewellte seitliche Haarpartien, elfenbeinfarbene Tropfenohrringe, abwechselnd braune und elfenbeinfarbene Perlenkette mit Knochenanhänger; ärmelloses goldoranges, dunkelbraun geflecktes Fellkleid mit unregelmäßigem Saum ohne Gürtel, braune Riemensandalen. Zahnform in Expression Sheet plausibel ergänzt und visuell freigegeben; dynamische Konsistenz offen.
 Description: Stocky elderly cavewoman, gray updo, square glasses, spotted hide dress.
-Stimme: OFFEN. Vorschlag: reife, leicht raue Frauenstimme; trocken, pointiert, ohne erzwungenes Zittern.
-Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Stimme: AUSGEWÄHLT; Stimmfreigabe OFFEN.
+Voice Name: Stone Aige Grandma | Voice ID: yc5oelo93ezkW5Hak0tS
+TTS-Modell und übernommene Startwerte: Eleven v4 (eleven_v4), Stabilität 50 %, Ähnlichkeit 75 %.
+Sprechtest und Hörprobe: OFFEN.
 Visueller Konsistenztest: OFFEN
 Audiovisueller Konsistenztest: OFFEN
 
@@ -168,8 +179,10 @@ HappyWan-Registrierung: OFFEN
 Archetyp: Stolze Autoritätsfigur; dominant, dramatisch, anfällig für absurde Machtlogik.
 Visuelle Anker (freigegebenes Character Sheet v1.0): Sehr kräftiger erwachsener Mann mit breitem tonnenförmigem Oberkörper, massiven Armen und kurzen kräftigen Beinen; warmer pfirsichfarbener Hautton, große gerundete orangefarbene Nase, markante dunkle schwere Brauen, dunkelbraune Augen, langes zotteliges dunkelbraunes Haar, dichter voller dunkler Bart und Schnurrbart. Asymmetrischer heller Knochenkopfschmuck: zwei hochstehende Knochenenden auf dem Kopf, ein seitlich tiefer abstehendes drittes Knochenende an der anatomisch rechten Seite. Offene goldorange dunkelbraun gefleckte zottelige Fellweste, behaarte Brust, Halskette mit Knochenperlen und rundem dunklem Medaillon mit hellem sternförmigem Knochenmotiv, breiter brauner Ledergürtel mit vier vorderen hellen Zahn-/Knochenanhängern, passender kurzer Fellrock mit gezacktem Saum, braune Lederwickel an Handgelenken und Knöcheln, braune Riemensandalen. Kopfschmuck etwas größer als Core-Cast-Quelle, vor Freigabe benannt und akzeptiert. Rückseitige Details und Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
 Description (für spätere Registrierung, an Bildfreigabe angepasst): Massive adult bearded caveman with a broad barrel chest, powerful arms, short strong legs, warm peach-tan skin, long shaggy dark brown hair, a full dark beard, heavy eyebrows, a rounded orange nose, asymmetrical three-ended ivory bone headdress, an open gold-orange spotted fur vest, matching hide skirt, round bone-star medallion, four-tooth belt, leather wrist and ankle wraps, and brown sandals.
-Stimme: OFFEN. Vorschlag: tiefe, volle Männerstimme; autoritär, gravitätisch, flexibel.
-Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Stimme: AUSGEWÄHLT; Stimmfreigabe OFFEN.
+Voice Name: Stone Aige Chief | Voice ID: R2yB4EDIYPqLSlMSRsJL
+TTS-Modell und übernommene Startwerte: Eleven v4 (eleven_v4), Stabilität 50 %, Ähnlichkeit 75 %.
+Sprechtest und Hörprobe: OFFEN.
 Visueller Konsistenztest: OFFEN
 Audiovisueller Konsistenztest: OFFEN
 Produktions-/Uploadfreigabe: OFFEN
@@ -194,8 +207,10 @@ HappyWan-Registrierung: OFFEN
 Archetyp: Exzentrischer Steinzeitarzt und Experte; scheinbar kompetent, schräg, absurd sachlich.
 Visuelle Anker (freigegebenes Character Sheet v1.0): Schlanker älter wirkender Mann mit langen schmalen Armen, Beinen und Hals, warmer pfirsichfarbener strukturierter Knet-Haut, länglichem Kinn, großer rundlicher Nase, großen braunen Augen, Ohren und buschigem grauem Schnurrbart ohne Vollbart; voluminöses, wild zerzaustes hellgraues Haar, runder heller Stirnreflektor mit zentraler dunkler Öffnung am braunen Kopfband; goldorangene ärmellose Felltunika mit unregelmäßigen dunkelbraunen Flecken und gezacktem Saum, brauner Gürtel mit Knoten, braune Arzttasche mit hellem Kreuz vorn an der anatomisch rechten Hüfte, U-förmiges Stethoskop mit zwei hellen runden Enden und braune Riemensandalen. Etwas helleres und voluminöseres Haar gegenüber dem Core-Cast-Bild vor Freigabe benannt und mit dem Character Sheet freigegeben. Die Spritze ist eine szenenbezogene Requisite und kein fester Identitätsanker. Rückseite und Mundanatomie gemäß ergänzender freigegebener Referenzmappe v1.0.
 Description: Lean elderly cave doctor, wild light gray hair, gray mustache, round head mirror, spotted hide tunic, stethoscope and medical pouch.
-Stimme: OFFEN. Vorschlag: markante, etwas nasale oder raue Männerstimme; lebhaft, exzentrisch.
-Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Stimme: AUSGEWÄHLT; Stimmfreigabe OFFEN.
+Voice Name: Stone Aige Doc | Voice ID: vFccw1u8puJzkTCn5CBK
+TTS-Modell und übernommene Startwerte: Eleven v4 (eleven_v4), Stabilität 50 %, Ähnlichkeit 75 %.
+Sprechtest und Hörprobe: OFFEN.
 Visueller Konsistenztest: OFFEN
 Audiovisueller Konsistenztest: OFFEN
 
@@ -222,8 +237,11 @@ Komische Dynamik: Nimmt Aussagen wörtlich, vertraut anderen und versucht, auch 
 Typische Beziehungen: Partner von Zoe; Nachbar und enger Freund von Tom und Lisa; bester Freund von Tom trotz unterschiedlicher Moralvorstellungen.
 Visuelle Anker (freigegebenes Character Sheet v1.0, Variante 3): Großer, sehr schlanker erwachsener Mann mit langen Beinen, länglichem Gesicht, ausgeprägtem Kinn, markanter langer gerundeter Nase und großen abstehenden Ohren; glatt rasiert, warmer heller pfirsichfarbener Hautton, blaue Augen, goldblondes ordentlich seitlich gescheiteltes Haar mit differenziert modellierten Strähnen und blonden Brauen. Asymmetrische gold-orange Felltunika über der linken Schulter mit unregelmäßigen dunkelbraunen Flecken, dunkelbrauner Ledergürtel mit ovaler heller Knochenschnalle vorn, braune Lederriemensandalen; keine weiteren Accessoires. Der feinere Materialfinish der Variante 3 ist freigegeben; Rückseite und sichtbare Zahnform gemäß ergänzender freigegebener Referenzmappe v1.0.
 Description (für spätere Registrierung, an Bildfreigabe angepasst): Tall, lanky adult caveman with a long clean-shaven face, prominent chin, long rounded nose, large protruding ears, blue eyes, neat side-parted golden-blond hair, warm peach skin, a one-shoulder gold-orange spotted hide tunic, dark leather belt with a pale oval bone clasp, and brown leather sandals.
-Stimme: OFFEN. Casting-Vorschlag: Freundlicher, aufrichtiger erwachsener Männerklang, tendenziell höher als Toms Bariton.
-Voice Name / Voice ID / Einstellungen / Hörprobe: OFFEN
+Stimme: AUSGEWÄHLT; Stimmfreigabe OFFEN.
+Voice Name: Stone Aige -Ben | Voice ID: v2CaAaQih2Ap9x4HAcWp
+TTS-Modell und getestete Einstellungen: Eleven v4 (eleven_v4), Stabilität 50 %, Ähnlichkeit 75 %.
+Sprechtest (31.12.2026): BESTANDEN laut Nutzer, mit und ohne Audio-Tags. Tags: [excited], [deadpan]. Kein audiovisueller Test.
+Hörprobe (Voice-Design-Vorschau): assets/voices/StoneAige-Ben-Voice-Preview.mp3
 Visueller Konsistenztest: OFFEN
 Audiovisueller Konsistenztest: OFFEN
 Produktions-/Uploadfreigabe: OFFEN
