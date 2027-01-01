@@ -112,17 +112,17 @@ function projectForm(parent, data) {
   // Globale Projektanweisungen (unveränderlich)
   const globalPromptSection = details(f, '📋 Globaler Prompt (unveränderlich)');
   globalPromptSection.open = true;
-  const globalPrompt = field(globalPromptSection, 'StoneAige-Global-Prompt-v2.2.txt', data.global_prompt || '', 'textarea');
+  const globalPrompt = field(globalPromptSection, 'Prompt-Text', data.global_prompt || '', 'textarea');
   const includeGlobalPrompt = field(globalPromptSection, 'Automatisch in alle Szenen-Prompts aufnehmen', data.include_global_prompt ?? true, 'checkbox');
 
   const styleBibleSection = details(f, '🎨 Stil-Bible (visuelle Regeln)');
   styleBibleSection.open = true;
-  const styleBible = field(styleBibleSection, 'StoneAige-Style-Bible.txt', data.style_bible || '', 'textarea');
+  const styleBible = field(styleBibleSection, 'Stilregeln', data.style_bible || '', 'textarea');
   const includeStyleBible = field(styleBibleSection, 'Stilregeln in Szenen-Prompts einbeziehen', data.include_style_bible ?? true, 'checkbox');
 
   const productionGuideSection = details(f, '⚙️ Production Guide (Workflow)');
   productionGuideSection.open = true;
-  const productionGuide = field(productionGuideSection, 'StoneAige-Production-Guide.txt', data.production_guide || '', 'textarea');
+  const productionGuide = field(productionGuideSection, 'Produktionsrichtlinien', data.production_guide || '', 'textarea');
 
   // Szenen-spezifische Vorlagen (individuell)
   const sceneTemplateSection = details(f, '🎬 Szenen-Prompt-Vorlage (individuell)');

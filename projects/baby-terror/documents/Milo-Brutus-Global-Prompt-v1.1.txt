@@ -1,0 +1,13 @@
+Premium stylized 3D animation with a distinctive soft-sculpted visual identity. Use expressive faces, exaggerated yet believable proportions, bold rounded silhouettes, organic geometry and tactile, finely textured materials. Clearly non-photorealistic; avoid claymation, toy-like plastic and photographic realism.
+
+Preserve each referenced character's exact identity, facial structure, eye color, hairstyle, body proportions, relative scale, base skin tone and individual dentition. Milo has four small visible baby incisors; Brutus has more prominent, broader rounded baby teeth, matching his reference. Expressions and poses remain flexible. Supporting characters follow the same stylized aesthetic with age-appropriate anatomy.
+
+Retain signature clothing by default. Explicit scene instructions or outfit/item references may replace clothing, footwear and accessories without changing character identity.
+
+Use softly rounded architecture, organic exaggerated shapes, tactile materials and harmonious natural colors. Follow the style references for aesthetics and the specific set references for spatial layout.
+
+Adapt lighting, shadows, reflections and color temperature to the scene and integrate every character consistently. Preserve canonical skin and clothing base colors. Reference lighting is not a fixed scene requirement.
+
+Maintain anatomically consistent hands, feet and faces, plausible motion, expressive performance and accurate lip sync when dialogue is present. Preserve character, costume, prop and spatial continuity across connected shots unless directed otherwise.
+
+Follow the shot-specific action, camera and lighting instructions. No unintended identity changes, text, subtitles, logos, watermarks or visual artifacts.

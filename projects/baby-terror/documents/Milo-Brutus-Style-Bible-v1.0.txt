@@ -1,0 +1,129 @@
+MILO & BRUTUS — STYLE BIBLE
+Version 1.0 | 2027-01-01
+Status: Produktionsgrundlage zur Freigabe
+Begleitdatei: Milo-Brutus-Global-Prompt-v1.1.txt
+
+1. VISUELLE IDENTITÄT
+
+Die Serie verbindet zwei stark stilisierte Babycharaktere mit einer eigenständigen, hochwertig animierten Alltagswelt. Die verbindliche Stilrichtung heißt Soft-Sculpted 3D: organische, leicht überzeichnete Formen, weiche Übergänge, ausgeprägte Silhouetten und haptisch wirkende Materialien. Die Welt wirkt bewusst gestaltet, nicht wie fotografierte Realität oder eine Spielzeuglandschaft.
+
+Ziel ist eine visuell warme, charmante Kulisse als Kontrast zu trockenem, schwarzem Humor. Der Look darf weder in Fotorealismus noch in einen grellbunten Kleinkinder-Cartoon kippen. Auch ernste, düstere oder klinische Schauplätze müssen innerhalb derselben Formensprache funktionieren.
+
+2. CHARAKTERDESIGN
+
+Milo:
+- Rundliche Babyproportionen, helle rosige Haut, große blaue Augen, häufig halb gesenkte Lider.
+- Feines blondes Haar mit markanter aufwärts geschwungener Stirnlocke; helle Augenbrauen.
+- Charaktertypisch verschmitzter, gelassener Blick; Mimik bleibt frei animierbar.
+- Vier kleine sichtbare Milchschneidezähne (zwei oben, zwei unten) als angestrebtes Zahnprofil gemäß Referenz.
+- Standardkleidung: cremefarbener Body, senfgelbes Lätzchen mit grauem Steinmotiv, barfuß.
+
+Brutus:
+- Kräftig-rundliche Babyproportionen, volle rosige Wangen, dunkle braune Augen.
+- Wilde, stachelige dunkelbraune Haare; kräftige, stark ausgeprägte Augenbrauen.
+- Charaktertypisch grimmiger, trotziger Blick; Mimik bleibt frei animierbar.
+- Deutlich zahlreichere und breitere, abgerundete Milchzähne als Milo; genaue sichtbare Form und Anordnung der Referenz übernehmen. Keine Erwachsenenzähne oder Fangzähne.
+- Standardkleidung: rostrotfarbener Body, cremefarbenes dreieckiges Lätzchen mit rotem Blitzmotiv, barfuß.
+
+Verbindlich sind Gesicht, Augenfarbe, Haarsilhouette, Körperbau, relative Größe, Hautgrundfarbe und Zahnprofil. Die beiden Figuren müssen auch ohne Standardkleidung eindeutig erkennbar bleiben. Gesichtsausdruck, Körperhaltung und Kostüm sind variabel. Keine eigenmächtige Alterung oder Veränderung von Proportionen.
+
+Die genaue relative Körpergröße beider Figuren richtet sich nach der gemeinsamen Paarreferenz, nicht nach der Größe separat gerenderter Character Sheets. Hände und Füße müssen altersgerecht und anatomisch konsistent bleiben (je fünf Finger bzw. Zehen pro sichtbarer Hand bzw. Fuß). Überzeichnete Babyproportionen beibehalten, ohne Deformationen oder zusätzliche Gliedmaßen.
+
+3. NEBENCHARAKTERE UND NEUE FIGUREN
+
+Erwachsene und sonstige Nebenfiguren folgen derselben Soft-Sculpted-3D-Ästhetik: klar lesbare, eigenständige Silhouetten, organische Gesichtszüge, stilisierte, glaubwürdige Anatomie und hochwertige Haut- und Stoffmaterialien. Erwachsene haben erwachsenentypische Proportionen und Zähne; sie übernehmen nicht die Babyproportionen. Keine fotorealistischen Darsteller neben Milo und Brutus.
+
+Die Babys dürfen unterschiedliche Rollen übernehmen, beispielsweise Arzt oder Polizist, ohne ihr Alter, Gesicht, ihre Größe oder ihr Zahnprofil zu verändern. Kleidung und Requisiten können die Rolle verdeutlichen. Die Babyfiguren werden altersgerecht, nicht sexualisiert dargestellt.
+
+4. UMGEBUNGEN UND FORMENSPRACHE
+
+Innenräume:
+- Voluminöse, bauchige Möbel, dicke abgerundete Kanten, organisch geformte Türen und Fenster.
+- Leicht geschwungene Architektur, großzügige Rundungen, stilisierte Alltagsgegenstände.
+- Räume bleiben funktional, räumlich glaubwürdig und für unterschiedliche Perspektiven nutzbar.
+
+Außenräume:
+- Sanft gerundete Fassaden, leicht geschwungene Dächer, kräftige Rahmen und weich geformte Bordsteine.
+- Stilisierte Baumkronen, organische Stämme, plastische Vegetation, vereinfachte Fahrzeug- und Stadtmöbelformen.
+- Zeitgenössische Alltagswelt statt Märchenkulisse; unterschiedliche Orte, Architekturtypen und Regionen sind möglich.
+
+Ein allgemeines Interior- oder Exterior-Bild definiert die Gestaltung, nicht Gebäudegrundriss, Möbelposition, Bildausschnitt oder Tageszeit. Bei wiederkehrenden Orten wird eine separate konkrete Setreferenz angelegt. Deren Raumgeometrie, Türen, Fenster und feste Objekte bleiben über Shots hinweg konsistent.
+
+5. MATERIALIEN
+
+- Haut: weich wirkend, fein texturiert, natürliche Farbübergänge; keine wachsartige Hochglanzoberfläche.
+- Stoff: sichtbares, stilisiertes Gewebe, Nähte und Falten; keine unnötig fotorealistischen Mikrodetails.
+- Holz: vereinfachte, ausdrucksstarke Maserung, abgerundete Formen.
+- Stein, Putz und Keramik: matte, haptische Oberflächen und weiche Kanten.
+- Metall und Glas: physikalisch plausible Reflexe, stilisiert und materialgerecht.
+- Pflanzen: vereinfachte plastische Blattformen; keine fotografisch überladenen Texturen.
+
+Keine Knetfigurenästhetik, Fingerabdrücke, Miniatur-Diorama-Optik oder generischer glänzender Plastiklook. Materialqualität darf realistisch wirken; Formensprache und Gesamteindruck bleiben klar nichtfotorealistisch.
+
+6. FARBE UND LICHT
+
+Die Grundfarbwelt ist harmonisch und leicht gedämpft: Creme, Taupe, Senfgelb, Rostrot, warme Holztöne sowie natürliche Grün- und Blautöne. Senfgelb und Rostrot sind charakterbezogene Wiedererkennungsfarben, aber keine Pflichtfarben jedes Schauplatzes.
+
+Beleuchtung ist cineastisch und szenenabhängig. Charakterreferenzen bleiben vergleichsweise neutral; die warm beleuchteten Szenenreferenzen definieren keine obligatorische Lichtfarbe. Tageszeit, Wetter, kaltes Kliniklicht oder Nachtlicht dürfen frei gewählt werden. Licht, Schatten, Reflexe und Farbtemperatur der Figuren müssen zur jeweiligen Umgebung passen. Dabei dürfen die kanonische Haut- und Kleidungsgrundfarbe nicht dauerhaft umgedeutet werden.
+
+7. KLEIDUNG, ITEMS UND KONTINUITÄT
+
+Standardkleidung bleibt der Ausgangspunkt, sofern kein Kostümwechsel verlangt wird. Schuhe, Uniformen und Accessoires sind ausdrücklich erlaubt. Eine konkrete Outfit- oder Item-Referenz kann die Standardkleidung oder einzelne Bestandteile ersetzen; sie ändert niemals die Identität des Charakters. Nicht betroffene Kleidungsstücke bleiben erhalten. Wiederkehrende Kostüme und Requisiten erhalten eigene Referenzen.
+
+Kostüm, Gegenstände, Positionen, Blickrichtungen, räumliche Orientierung und Licht bleiben zwischen zusammenhängenden Shots konsistent, außer eine Handlung oder der Regieplan verlangt eine Veränderung. Mimik und Bewegung werden individuell festgelegt; Dialogszenen benötigen glaubwürdige Mundbewegungen und konsistentes Zahnprofil.
+
+8. REFERENZ- UND PROMPT-HIERARCHIE
+
+Die Style Bible ist die übergeordnete gestalterische Quelle. Der Global Prompt ist ihre kompakte englische Ableitung und enthält keine konkreten Handlungen, Kameraeinstellungen oder Schauplätze.
+
+Quellen nach Zuständigkeit:
+- Character-Asset: Identität, Anatomie, Haare, Zähne, Standardkleidung.
+- Konkrete Setreferenz: Raumaufteilung und feste visuelle Details des definierten Schauplatzes.
+- Allgemeine Interior-/Exterior-Referenz: Formensprache, Stilisierungsgrad und Materialästhetik.
+- Item-/Outfit-Asset: konkrete Requisiten oder ausdrücklich gewähltes Kostüm.
+- Shot-/Szenenprompt: Handlung, Mimik, Dialog, Kleidungsausnahmen, Kamera, Tageszeit und Lichtstimmung.
+
+Explizite Outfit- und Lichtanweisungen dürfen Standardkleidung und Referenzbeleuchtung überschreiben, nicht aber Identität oder verbindliche Stilregeln. Für jeden Shot nur die tatsächlich benötigten Assets auswählen; eine konkrete Setreferenz soll gegenüber einer allgemeinen, anders aufgebauten Szenenreferenz den Bildaufbau bestimmen. Bei Konflikten widersprüchliche Referenzen entfernen oder ihre jeweilige Funktion im Prompt präzisieren.
+
+HappyWan-Assetbeschreibungen: maximal 200 Zeichen, auf Englisch; concise visuelle Merkmale statt Regieanweisungen. Assetnamen und tatsächliche Referenzsyntax im jeweiligen HappyWan-Projekt verwenden.
+
+9. VERBINDLICHE VISUELLE REFERENZEN (AKTUELLER STAND)
+
+Paarreferenz — Verhältnis, Grundidentität:
+  Milo und Brutus_ Kleine Katastrophen.png
+
+Milo — Character Sheet:
+  Milo im 3D-Charakterturnaround.png
+
+Brutus — Character Sheet:
+  Brutus’ grummeliger Baby-Turnaround.png
+
+Interior — allgemeine Stilreferenz:
+  Samtig gerundetes Wohnzimmer im Animationsstil.png
+
+Exterior — allgemeine Stilreferenz:
+  Soft-skulptierte Vorstadt im warmen Kinolicht.png
+
+Die ursprünglichen, realistischeren Interior-/Exterior-Varianten werden nicht mehr als Stilvorlage verwendet. Character Sheets bleiben unverändert. Neue Sets, Figuren und Items werden gegen diese Referenzen geprüft und erst nach Abnahme in die Produktion übernommen.
+
+10. QUALITÄTSSICHERUNG JE SHOT
+
+[ ] Identität beider Babys bzw. eingesetzter Nebenfiguren stimmt.
+[ ] Silhouette, Proportionen, Augen, Haar und Zahnprofil bleiben konsistent.
+[ ] Hände, Füße und Gesicht sind anatomisch plausibel.
+[ ] Kleidung und Items entsprechen Regie und Referenzen; keine ungewollten Wechsel.
+[ ] Umgebung ist eindeutig Soft-Sculpted 3D statt fotorealistisch.
+[ ] Licht und Schatten integrieren alle Figuren glaubwürdig in die Szene.
+[ ] Mimik und Bewegungen tragen die Handlung; Lip-Sync stimmt bei Dialogen.
+[ ] Bei Anschluss-Shots stimmen Raum, Blickrichtung, Positionen und Requisiten.
+[ ] Keine unbeabsichtigten Schriftzüge, Untertitel, Logos, Wasserzeichen oder generativen Artefakte.
+
+11. PRODUKTIONSVALIDIERUNG
+
+Vor Serienproduktion je einen kurzen Testclip erstellen:
+- Milo und Brutus im warmen Interior (Dialog, Zahn- und Identitätsprüfung).
+- Beide im Exterior bei natürlichem Tageslicht (Stil und Größenverhältnis).
+- Ein Kostümwechsel mit Item-Referenz, inklusive Schuhen (Identität erhalten).
+- Veränderte, kühlere Lichtstimmung (kein Verlust von Figur und Materialstil).
+
+Diese Vorgaben beschreiben das gewünschte Ergebnis, nicht eine Garantie der technischen HappyWan-Umsetzung. Erst die Testclips zeigen, welche Referenzkombinationen und Promptformulierungen zuverlässig funktionieren. Änderungen an übergeordneten Stilregeln zuerst in dieser Datei versionieren, anschließend den Global Prompt synchronisieren.
