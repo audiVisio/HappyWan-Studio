@@ -22,6 +22,34 @@ def studio(tmp_path):
     return client, call
 
 
+def test_delete_media_from_library(studio, tmp_path):
+    _, call = studio
+    pid = call('POST', '/projects', {'name': 'Projekt'}, 201)['id']
+    other = call('POST', '/projects', {'name': 'Anderes Projekt'}, 201)['id']
+    png = BytesIO()
+    Image.new('RGB', (512, 512)).save(png, format='PNG')
+    files = {'file': ('bild.png', png.getvalue(), 'image/png')}
+    library = f'/projects/{pid}/media'
+    local = call('POST', library, code=201, files=files)
+    shared = call('POST', '/media/global', code=201, files=files)
+    production = call('POST', f'/projects/{other}/productions',
+                      {'name': 'Sketch', 'cover_media_id': shared['id']}, 201)
+    local_url, shared_url = (f"/media/{m['id']}" for m in (local, shared))
+
+    assert 'Sketch' in call('DELETE', shared_url, code=409)['detail']
+    call('DELETE', local_url, code=204)
+    assert [m['id'] for m in call('GET', library)] == [shared['id']]
+    call('GET', local_url, code=404)
+    assert call('GET', shared_url) == png.getvalue()
+
+    call('PUT', f"/productions/{production['id']}", {'name': 'Sketch'})
+    call('DELETE', shared_url, code=204)
+    call('DELETE', shared_url, code=404)
+    assert not call('GET', library)
+    assert not call('GET', f'/projects/{other}/media')
+    assert (tmp_path / 'media' / local['sha256']).read_bytes() == png.getvalue()
+
+
 def create(call, speakers=False):
     pid = call('POST','/projects',{'name':'Bluemania'},201)['id']
     rid = call('POST',f'/projects/{pid}/productions',{'name':'Test'},201)['id']

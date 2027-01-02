@@ -142,7 +142,7 @@ function projectForm(parent, data) {
   const points = [['script','Drehbuch'],['dialogue','Dialog'],['package','Paket']].map(([v,label]) => [v,field(f,`Pflichtfreigabe: ${label}`,data.approval_points?.includes(v),'checkbox')]);
   end();
 }
-async function library() {
+async function library(mediaOpen = false) {
   const [assets, media, docs] = await Promise.all(['assets','media','documents'].map(x => api(`/projects/${pid}/${x}`)));
   start('Bibliothek');
   const assetsBox = details(view, `Assets (${assets.length})`); assetsBox.open = true;
@@ -150,8 +150,18 @@ async function library() {
   for (const a of assets) assetForm(details(assetsBox, `${a.name}${a.active ? '' : ' · inaktiv'}${a.parent_id ? '' : ' · global'}${a.catalog_id ? ' · '+a.catalog_id : ''}`), a, media);
   const docsBox = details(view, `Dokumente (${docs.length})`);
   docForm(details(docsBox,'Neues Dokument'), {}); for (const d of docs) docForm(details(docsBox, d.name), d);
-  const mf = details(view,`Medien (${media.length})`); uploadForm(mf, library, true);
-  for (const m of media) showMedia(mf,m);
+  const mf = details(view,`Medien (${media.length})`); mf.open = mediaOpen;
+  uploadForm(mf, () => library(true), true);
+  for (const m of media) {
+    const row = showMedia(mf, m);
+    if (!m.parent_id) node('span', 'Global', row);
+    button(row, 'Medium löschen', async () => {
+      const scope = m.parent_id ? '' : ' Der globale Eintrag verschwindet aus allen Projektbibliotheken.';
+      if (!confirm(`„${m.name}“ aus der Bibliothek löschen?${scope} Die Datei bleibt erhalten.`)) return;
+      await api(`/media/${m.id}`, 'DELETE');
+      if (mf.isConnected) await library(true);
+    }).className = 'danger';
+  }
 }
 function showMedia(parent, m) {
   const row = node('div', undefined, parent); row.className = 'row';
@@ -159,6 +169,7 @@ function showMedia(parent, m) {
   const el = node(m.type === 'image' ? 'img' : 'audio', undefined, row);
   el.src = root + '/media/' + m.id;
   if (m.type === 'image') { el.loading = 'lazy'; el.alt = m.name; } else { el.controls = true; el.preload = 'none'; }
+  return row;
 }
 function uploadForm(parent, reload, global = false) {
   const {f,end} = form(parent, async () => {

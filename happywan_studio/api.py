@@ -173,6 +173,27 @@ def router(store):
             types = {'.png':'image/png', '.jpg':'image/jpeg', '.webp':'image/webp', '.gif':'image/gif', '.bmp':'image/bmp', '.tiff':'image/tiff', '.mp3':'audio/mpeg', '.wav':'audio/wav'}
             return FileResponse(path, media_type=types[row['extension']], headers={'X-Content-Type-Options':'nosniff'})
 
+    @api.delete('/media/{mid}', status_code=204, response_class=Response)
+    def delete_media(mid: str):
+        with store.transaction() as db:
+            get(db, 'media', mid)
+            # Globale Medien können auch außerhalb des aktuellen Projekts verwendet werden.
+            for kind, raw in db.execute("SELECT kind, payload FROM records WHERE kind IN ('asset', 'production', 'scene')"):
+                record = json.loads(raw)
+                if kind == 'asset':
+                    used = any(item['media_id'] == mid for item in record.get('media', []))
+                elif kind == 'production':
+                    used = record.get('cover_media_id') == mid
+                else:
+                    used = record.get('image_media_id') == mid or any(
+                        item['media_id'] == mid for field in ('references', 'tracks') for item in record.get(field, [])
+                    )
+                if used:
+                    label = {'asset': 'Asset', 'production': 'Produktion', 'scene': 'Szene'}[kind]
+                    fail(f'Medium wird noch verwendet: {label} „{record["name"]}“. Bitte zuerst die Verknüpfung entfernen.', 409)
+            # Nur den Eintrag löschen; die Datei kann von anderen Einträgen geteilt werden.
+            db.execute('DELETE FROM records WHERE id=?', (mid,))
+
     @api.get('/projects/{pid}/productions')
     def productions(pid: str):
         with store.transaction(False) as db:
